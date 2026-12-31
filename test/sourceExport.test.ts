@@ -76,7 +76,9 @@ test("source export is private, survives a failed retry and preserves normal ren
       "-",
     ]).toString("base64");
   const jpg = picture("mjpeg"),
-    png = picture("png");
+    // fixed bytes: the ffmpeg for Linux cannot write PNG (the app takes them from the browser)
+    png =
+      "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==";
   let clean = false;
   t.mock.method(chromium, "launch", async () => ({
     close() {},

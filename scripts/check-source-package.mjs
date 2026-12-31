@@ -115,5 +115,9 @@ try {
   }
 } finally {
   process.chdir(cwd);
-  fs.rmSync(tmp, { recursive: true, force: true });
+  try {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  } catch {
+    /* Windows keeps the open database locked; the system clears its temporary folder. A real failure above must stay visible */
+  }
 }

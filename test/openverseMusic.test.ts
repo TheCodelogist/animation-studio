@@ -12,6 +12,7 @@ import { downloadAudio, publicUrl } from "../src/lib/sound/openverse";
 
 const original = process.cwd(),
   root = fs.realpathSync(fs.mkdtempSync(path.join(os.tmpdir(), "openverse-")));
+fs.symlinkSync(path.join(original, "node_modules"), path.join(root, "node_modules"), "junction"); // the app looks for its ffmpeg there
 process.chdir(root);
 after(() => {
   process.chdir(original);
