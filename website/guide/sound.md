@@ -2,7 +2,7 @@
 
 ## The narrator
 
-Add an [ElevenLabs](https://elevenlabs.io) API key in [**Settings**](/screens/settings) and [choose a voice](/screens/create#narrator). You can use your own cloned voice too, if your ElevenLabs account has one.
+Add an [ElevenLabs](https://elevenlabs.io/app/developers/api-keys) API key in [**Settings**](/screens/settings) and [choose a voice](/screens/create#narrator). You can use your own cloned voice too, if your ElevenLabs account has one.
 
 Without a key, the app estimates how long each word takes. You get captions, music and effects, but nobody speaks. You can add a key later and make the voice then.
 

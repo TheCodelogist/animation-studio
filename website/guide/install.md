@@ -88,7 +88,7 @@ If macOS or Windows warns you about the file, see [Problems and answers](./help#
 
 ![The settings with the agent, its models and the test button](/shots/settings.jpg)
 
-A narrator is optional. If you want one, paste an [ElevenLabs](https://elevenlabs.io) API key in **Settings** as well.
+A narrator is optional. If you want one, paste an [ElevenLabs](https://elevenlabs.io/app/developers/api-keys) API key in **Settings** as well.
 
 ## Update
 
