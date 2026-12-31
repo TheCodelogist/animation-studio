@@ -79,6 +79,9 @@ export default defineConfig({
     search: { provider: "local" },
     socialLinks: [{ icon: "github", link: repo }],
     editLink: { pattern: repo + "/edit/main/website/:path", text: "Improve this page" },
-    footer: { message: "Free software under the GNU AGPL-3.0. The videos you make are yours." },
+    footer: {
+      message: "Free software under the GNU AGPL-3.0. The videos you make are yours.",
+      copyright: 'Did it save you time? <a href="https://buymeacoffee.com/thecodelogist">Buy me a coffee</a>',
+    },
   },
 });

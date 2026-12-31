@@ -145,6 +145,10 @@ npm run dev
 
 [CONTRIBUTING.md](.github/CONTRIBUTING.md) describes the folders and how to send a change. Contributors assign the rights to their contribution to the project owner, as set out in [CLA.md](.github/CLA.md).
 
+## Support
+
+Animation Studio is free. If it saved you time, you can [buy me a coffee](https://buymeacoffee.com/thecodelogist). A star helps too.
+
 ## Licence
 
 Animation Studio is released under the [GNU AGPL-3.0](LICENSE). In short:
