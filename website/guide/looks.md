@@ -32,7 +32,7 @@ A good description answers four questions:
 
 ## Use pictures
 
-Under [**Custom**](/screens/create#custom-look), add up to six pictures or a clip of up to 30 seconds. **Analyze references** uses your agent’s plan to describe the style and characters. Edit the description, then press **Use this look**.
+Under [**Custom**](/screens/create#custom-look), add up to six pictures or a clip of up to 30 seconds. **Analyze references** uses your agent's plan to describe the style and characters. Edit the description, then press **Use this look**.
 
 Only use pictures you may use. The agent matches a style. Please don't ask it to copy a character that belongs to someone else.
 

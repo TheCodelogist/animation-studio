@@ -9,7 +9,7 @@ Most AI video tools generate pixels. Animation Studio has an AI agent write a **
 3. **Scene.** The agent writes the scene in [three.js](https://threejs.org): the objects, the light, the movement and the camera. It knows the word timing, so the kettle clicks when the narrator says "clicks". It opens the scene in a browser, looks at pictures of it and corrects what looks wrong.
 4. **Render.** A hidden browser draws the scene frame by frame, 30 frames for every second. The free program ffmpeg joins the frames and the sound into an MP4.
 
-You [approve the script and the look](/screens/create#review-and-look) between steps 1 and 2. Writing a script uses your agent’s plan.
+You [approve the script and the look](/screens/create#review-and-look) between steps 1 and 2. Writing a script uses your agent's plan.
 
 ## Who does what
 

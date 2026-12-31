@@ -1,12 +1,12 @@
 # Your first video
 
-This page follows one video from the question to the MP4. You need the app [installed](./install) and an agent signed in. You’ll review the script before the app builds the scene.
+This page follows one video from the question to the MP4. You need the app [installed](./install) and an agent signed in. You'll review the script before the app builds the scene.
 
 ## 1. Ask one question
 
 Open [**Create Animation**](/screens/create#from-an-idea) and type a topic.
 
-No idea yet? Press [**Inspiration**](/screens/create#inspiration) and type a niche such as “kitchen physics”. **Find niche ideas** gives you ten questions. Each press uses your agent’s plan for a fresh set. Pick one and press **Use this idea** to put it in the box.
+No idea yet? Press [**Inspiration**](/screens/create#inspiration) and type a niche such as "kitchen physics". **Find niche ideas** gives you ten questions. Each press uses your agent's plan for a fresh set. Pick one and press **Use this idea** to put it in the box.
 
 ![The Create page with a question typed in](/shots/create.jpg)
 
@@ -23,7 +23,7 @@ Press **Write the script**.
 
 ## 2. Let the agent write
 
-The agent looks up the facts and writes the narration. Allow about three to five minutes for **Lite**. You can close the page. The work goes on as long as the app is running, and you find the video again under [**Animations**](/screens/library).
+The agent looks up the facts and writes the narration. Allow three to five minutes with **Lite**. You can close the page. The work goes on as long as the app is running, and you find the video again under [**Animations**](/screens/library).
 
 ## 3. Read the script
 
@@ -33,7 +33,7 @@ This is the most important minute of the whole video, because everything after i
 
 - **Read it aloud.** If you stumble over a sentence, the narrator's audience will too.
 - **Check the facts** you are not sure about. The sources are listed in `FACTS.md` in the folder of the video.
-- **Change it** right in the box, one sentence per line, or type “make the first sentence shorter” in **Ask for a change…** and press **Ask**. This uses your agent’s plan. You see the new version before it replaces the old one.
+- **Change it** right in the box, one sentence per line, or type "make the first sentence shorter" in **Ask for a change…** and press **Ask**. This uses your agent's plan. You see the new version before it replaces the old one.
 
 Check the [look and brief](/screens/create#review-and-look) below the script. **Change look** lets you pick another style. The agent can use your plan to suggest a **Brief**. Edit it to describe the setting and the action.
 
@@ -66,7 +66,7 @@ Use **Undo** to go back to the previous scene after a rewrite.
 Press **Render**, choose **1080p** and press **Start**. When the job finishes, choose **Download** and **1080p** to save the MP4.
 
 ::: tip Before you publish
-Watch the finished file once with sound. Check the platform’s rules for labelling AI voices and pictures before you upload.
+Watch the finished file once with sound. Check the platform's rules for labelling AI voices and pictures before you upload.
 :::
 
 ## Where to go from here

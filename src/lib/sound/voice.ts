@@ -1,6 +1,6 @@
 // The narrator -> audio/voice.wav + words.json / words.js (the only timing source of the scene): ElevenLabs with the
 // user's own key, or no voice and an estimated timing (syntheticVoice) when there is no key.
-// Voice: the user's coaster voice (Eric). The reading is directed by the agent from the script (directReading): Eleven v3 / v4 get audio tags, other models livelier settings.
+// Voice: the narrator chosen in Settings (ElevenLabs). The reading is directed by the agent from the script (directReading): Eleven v3 / v4 get audio tags, other models livelier settings.
 import { stopSignal } from "../core/stop";
 import fs from "node:fs";
 import path from "node:path";

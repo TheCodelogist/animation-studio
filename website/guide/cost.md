@@ -1,6 +1,6 @@
 # Time and cost
 
-Animation Studio is free. There is no paid version of it, no account and no credit to buy from us. What you may pay for is the agent and the narrator.
+Animation Studio is free. There is no account and no credit to buy from us. What you may pay for is the agent and the narrator.
 
 ## Money
 
@@ -28,7 +28,7 @@ For a one-minute video with the [default settings](/screens/settings):
 
 |                 |                        |
 | --------------- | ---------------------: |
-| Script          |            4–5 minutes |
+| Script          |            3–5 minutes |
 | Voice           |         Under a minute |
 | Scenes          |       about 15 minutes |
 | Render in 1080p |             2½ minutes |

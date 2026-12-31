@@ -30,8 +30,8 @@ Press **Save as style** on a card or in the editor to take a snapshot of the loo
 
 |     | Control                   | What it does                                                                       |
 | --- | ------------------------- | ---------------------------------------------------------------------------------- |
-| 1   | **Style name**            | Replace the suggested name with one you’ll recognise in the style list.            |
-| 2   | **Look notes (optional)** | Describe details to keep or leave blank to use the video’s notes.                  |
+| 1   | **Style name**            | Replace the suggested name with one you'll recognise in the style list.            |
+| 2   | **Look notes (optional)** | Describe details to keep or leave blank to use the video's notes.                  |
 | 3   | **Cancel**                | Leave without saving, as does **×**.                                               |
 | 4   | **Save style**            | Add the snapshot to [your styles](./styles). Later video edits leave it unchanged. |
 
@@ -54,7 +54,7 @@ Choose **File cleanup** in the left menu to recover disk space. Videos with the 
 | 5   | **Delete selected**             | Check the total size, then choose **Delete** to remove the ticked files or **Cancel** to keep them.               |
 | 6   | **Delete the whole animation…** | Reveal the separate option to erase the project.                                                                  |
 | 7   | Confirmation box                | Type the title shown to enable permanent deletion.                                                                |
-| 8   | **Delete animation**            | Erase the whole project, including its versions and renders. You can’t undo this.                                 |
+| 8   | **Delete animation**            | Erase the whole project, including its versions and renders. You can't undo this.                                 |
 
 Use the arrows or page numbers to browse longer lists. Both delete buttons are disabled while a job runs on that video.
 

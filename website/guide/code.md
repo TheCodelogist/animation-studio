@@ -20,7 +20,7 @@ npm run dev
 | `npm test`                                            | Runs the tests. They use fake agents, so they cost nothing. |
 | `npm run check:render`                                | Renders a short video with sound                            |
 
-GitHub runs them for every pull request, and the render check runs on Windows, Linux and macOS.
+GitHub runs the first two rows for every pull request. The render check is started by hand and runs on Windows, Linux and macOS.
 
 ## Where things are
 

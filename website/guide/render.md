@@ -13,7 +13,7 @@ Press [**Render**](/screens/editor#render) and choose the quality:
 
 All videos have 30 frames per second. Rendering uses your graphics card and costs nothing. You can work on something else meanwhile.
 
-If you close the app during a render, it continues later from where it stopped. If you only changed the sound, the pictures are used again and the new file is ready in seconds.
+If you close the app during a render, the next render continues from where it stopped. If you only changed the sound, the pictures are used again and the new file is ready in seconds.
 
 ::: tip
 Render in 1080p until you are happy with the video. Then do it once in 4K. YouTube gives 4K uploads a better picture quality, even for people who watch in 1080p.

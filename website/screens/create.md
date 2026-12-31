@@ -2,7 +2,7 @@
 
 ## Main menu
 
-Use the left side of the app to start a video or find work you’ve already done.
+Use the left side of the app to start a video or find work you've already done.
 
 ![The six destinations under Create and Manage](/shots/screens/menu.jpg)
 
@@ -26,12 +26,12 @@ Choose **Create Animation** to turn a short prompt into a script you can review.
 | 1   | **From an idea**                | Give the writer a subject or question.                                                                |
 | 2   | **Paste a script**              | Skip writing if you have the words already.                                                           |
 | 3   | Idea box                        | Type 3 to 500 characters. Enter starts writing. Shift+Enter starts a new line.                        |
-| 4   | Character count                 | See how many characters you’ve used out of 500.                                                       |
-| 5   | **No voice** or narrator’s name | [Choose a voice](#narrator). Without an ElevenLabs key you get captions and effects without speech.   |
+| 4   | Character count                 | See how many characters you've used out of 500.                                                       |
+| 5   | **No voice** or narrator's name | [Choose a voice](#narrator). Without an ElevenLabs key you get captions and effects without speech.   |
 | 6   | **Inspiration**                 | [Find questions](#inspiration) about your niche.                                                      |
 | 7   | Format                          | Choose **9:16 · Shorts** for upright video or **16:9 · Long video** for a wide screen.                |
 | 8   | Length                          | Aim for 20, 30, 45 or 55 seconds for Shorts, or 30 seconds to an hour for wide video.                 |
-| 9   | **Write the script**            | Use your agent’s plan to research and draft. Animation waits for your approval.                       |
+| 9   | **Write the script**            | Use your agent's plan to research and draft. Animation waits for your approval.                       |
 | 10  | **Story**                       | Let **Auto (best fit)** decide or pick one of [20 story shapes](/guide/script).                       |
 | 11  | Story info                      | Compare what each shape does before choosing.                                                         |
 | 12  | **Script**                      | Choose **Lite** for one draft, **Fast** to compare openings or **Thorough** to compare whole scripts. |
@@ -48,8 +48,8 @@ Press **Inspiration** under your idea if you know your subject but need a questi
 
 |     | Control              | What it does                                                                                 |
 | --- | -------------------- | -------------------------------------------------------------------------------------------- |
-| 1   | **Type your niche…** | Type a subject such as “kitchen physics”.                                                    |
-| 2   | **Find niche ideas** | Ask for ten new questions. Pressing Enter does the same. Each search uses your agent’s plan. |
+| 1   | **Type your niche…** | Type a subject such as "kitchen physics".                                                    |
+| 2   | **Find niche ideas** | Ask for ten new questions. Pressing Enter does the same. Each search uses your agent's plan. |
 | 3   | Question             | Pick one to highlight it. You can still change your mind.                                    |
 | 4   | **Use this idea**    | Put the chosen question in the idea box for editing.                                         |
 | 5   | **×**                | Leave your original idea alone.                                                              |
@@ -62,12 +62,12 @@ Press the microphone under either text box to hear voices from your ElevenLabs a
 
 |     | Control            | What it does                                                  |
 | --- | ------------------ | ------------------------------------------------------------- |
-| 1   | **Search voices…** | Search by name or tags, such as “warm”.                       |
+| 1   | **Search voices…** | Search by name or tags, such as "warm".                       |
 | 2   | Play triangle      | Listen to a sample before choosing. Press the square to stop. |
 | 3   | **Use**            | Save this narrator in Settings and close the window.          |
 | 4   | **Selected**       | Check which voice is in use.                                  |
 
-Close with **×**. A grey play button means there’s no sample. If the voices can’t load, **Open Settings** takes you to the key. Recording speech uses ElevenLabs credit.
+Close with **×**. A grey play button means there's no sample. If the voices can't load, **Open Settings** takes you to the key. Recording speech uses ElevenLabs credit.
 
 ## Paste a script
 
@@ -117,7 +117,7 @@ Choose **Custom** in **Look** when you have a particular picture in mind.
 |     | Control                | What it does                                                                             |
 | --- | ---------------------- | ---------------------------------------------------------------------------------------- |
 | 1   | **Add image/video**    | [Attach examples](#style-references) of the materials, colours or characters you want.   |
-| 2   | **Analyze references** | Spend part of your agent’s plan on a written description of the examples.                |
+| 2   | **Analyze references** | Spend part of your agent's plan on a written description of the examples.                |
 | 3   | **Describe your look** | Write your own notes or refine the analysis. Try naming the light, colours and textures. |
 | 4   | **Use this look**      | Apply your description. The matching button in the footer does the same.                 |
 
@@ -172,7 +172,7 @@ After **Write the script**, follow the progress, estimated minutes left and list
 
 ## Review and look
 
-After writing or **Review the script**, read the words aloud and check the pictures you’re asking for.
+After writing or **Review the script**, read the words aloud and check the pictures you're asking for.
 
 ![Script review with blueprint, look preview and expanded brief](/shots/screens/review.jpg)
 
@@ -182,25 +182,25 @@ After writing or **Review the script**, read the words aloud and check the pictu
 | 2   | Sentence count and time | Check the estimated length after edits.                                                                         |
 | 3   | Narration box           | Edit what the narrator will say, one sentence per line.                                                         |
 | 4   | **Ask for a change…**   | Describe a revision, such as a shorter opening. Press Enter or **Ask** to send it.                              |
-| 5   | **Ask**                 | Use your agent’s plan to propose a rewrite. Read it before choosing **Apply** or **Discard**.                   |
+| 5   | **Ask**                 | Use your agent's plan to propose a rewrite. Read it before choosing **Apply** or **Discard**.                   |
 | 6   | **Look** thumbnail      | Enlarge the preview to check details.                                                                           |
 | 7   | **Change look**         | Revisit the [look choices](#look). If the app keeps your style notes, check they still fit.                     |
 | 8   | **Brief**               | Expand or hide optional directions for the pictures.                                                            |
 | 9   | **Regenerate all**      | Use your plan to ask the agent for new style, setting and story notes.                                          |
 | 10  | **Add image/video**     | Attach visual references for the scene.                                                                         |
-| 11  | **Regenerate**          | Use the agent’s plan to rewrite just the neighbouring field.                                                    |
+| 11  | **Regenerate**          | Use the agent's plan to rewrite just the neighbouring field.                                                    |
 | 12  | **Style**               | Set colours, drawing style, light and movement.                                                                 |
 | 13  | **Setting**             | Describe recurring places, characters and props.                                                                |
 | 14  | **Story**               | Explain how the pictures unfold and where the camera goes.                                                      |
 | 15  | **New idea**            | Return to the start for another topic.                                                                          |
-| 16  | **Generate animation**  | Approve the script and start the build. Scene work uses your agent’s plan and narration uses ElevenLabs credit. |
+| 16  | **Generate animation**  | Approve the script and start the build. Scene work uses your agent's plan and narration uses ElevenLabs credit. |
 
-On review, the app can use your agent’s plan to fill an empty brief unless you chose **Build it myself**. You can paste pictures into **Style**.
+On review, the app can use your agent's plan to fill an empty brief unless you chose **Build it myself**. You can paste pictures into **Style**.
 
 For a custom look, **Edit description and references in the brief** takes you to those fields. If a check flags lines, expand **Gate report** to read them. With **Build it myself**, **Start with an empty scene** lets you build in the editor.
 
 ## Animation being built
 
-After approval, follow the voice or timing, scene build, browser test, the agent’s picture checks and sound effects. ElevenLabs effects use credit if selected.
+After approval, follow the voice or timing, scene build, browser test, the agent's picture checks and sound effects. ElevenLabs effects use credit if selected.
 
 **Go to Animations** leaves the build running. **Stop** ends it. After an error, **Try again** restarts the build. If the voice still matches the script, the app keeps it. Stay here and [the editor](./editor) opens when the scene is ready.

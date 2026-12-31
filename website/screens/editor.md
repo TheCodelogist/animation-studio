@@ -2,7 +2,7 @@
 
 ## Video and look
 
-Open a ready video from **Animations** or **Samples**. The left end of the top bar tells you which video and look you’re working on.
+Open a ready video from **Animations** or **Samples**. The left end of the top bar tells you which video and look you're working on.
 
 ![Back arrow, video title, look, save and remix buttons](/shots/screens/editor-bar-1.jpg)
 
@@ -23,7 +23,7 @@ Use the right end of the top bar to check your edits before making a file.
 | --- | --------------------------- | --------------------------------------------------------------------------- |
 | 1   | Undo                        | Step back from a change, including a scene rewrite.                         |
 | 2   | Redo                        | Reapply a change you undid.                                                 |
-| 3   | **Saved** and scene version | Check whether edits have been saved and which scene version you’re viewing. |
+| 3   | **Saved** and scene version | Check whether edits have been saved and which scene version you're viewing. |
 | 4   | **Download**                | [Choose a file](#download) to keep or edit elsewhere.                       |
 | 5   | **Render**                  | [Make an MP4](#render) from the saved scene.                                |
 | 6   | Sun or moon                 | Switch between light and dark.                                              |
@@ -42,7 +42,7 @@ Choose **Download** in the top bar to get a finished video or the parts you need
 | 2   | **4K**                  | Download the higher resolution MP4 for extra detail.                                                           |
 | 3   | **Project files (ZIP)** | Make an archive with scene code, an offline player, clean video, available audio tracks, subtitles and stills. |
 
-A download gives you the last render. If **Steps** warns that it’s out of date, render again before sharing. If a size hasn’t been made, choosing it takes you to **Render**. **Last ZIP** downloads the previous archive. Make a new one after editing to replace it.
+A download gives you the last render. If **Steps** warns that it's out of date, render again before sharing. If a size hasn't been made, choosing it takes you to **Render**. **Last ZIP** downloads the previous archive. Make a new one after editing to replace it.
 
 ## Steps
 
@@ -54,11 +54,11 @@ Choose **Steps** on the left to redo one part of a video. Green ticks show which
 | --- | ------------------------------------ | --------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | **Steps**                            | Return to progress and actions for each part.                                                                                           |
 | 2   | **Files**                            | [Inspect the project files](#files).                                                                                                    |
-| 3   | **Write script again**               | [Choose a new draft](#rewrite-the-script) using your agent’s plan. This replaces manual edits too.                                      |
+| 3   | **Write script again**               | [Choose a new draft](#rewrite-the-script) using your agent's plan. This replaces manual edits too.                                      |
 | 4   | **SCRIPT.md**                        | Read the full script file. **show text** returns to the editable narration.                                                             |
 | 5   | **Text to voice**                    | Change the words the narrator reads. Leave the box to save.                                                                             |
 | 6   | **Make timing again**                | Estimate word times without speech. With a key, **Make voice again** offers [recording options](#voice-and-timing) at ElevenLabs rates. |
-| 7   | **Build scenes again**               | Use your agent’s plan to rewrite the scene from the brief, script and timing, then test it in a browser.                                |
+| 7   | **Build scenes again**               | Use your agent's plan to rewrite the scene from the brief, script and timing, then test it in a browser.                                |
 | 8   | **Make music**                       | [Choose a soundtrack](#background-music) and check its cost.                                                                            |
 | 9   | **Upload a file**                    | Use your own MP3, WAV or M4A up to 60 MB.                                                                                               |
 | 10  | **Make new** under **Sound effects** | [Make another set of sounds](#sound-effects). For a first set, choose **Add sound effects**.                                            |
@@ -70,7 +70,7 @@ Once you have music, **Lower the music while the narrator speaks** keeps speech 
 
 **Make new** replaces the track. To switch to your own file, choose **Upload**, then **Replace**. Confirm **Remove** to clear the track. Follow the track title and licence links to check the source. For CC BY, copy the credit line into your video description.
 
-Below the steps you may see reference pictures, the last job’s status, errors and recent log lines.
+Below the steps you may see reference pictures, the last job's status, errors and recent log lines.
 
 ## Files
 
@@ -97,7 +97,7 @@ Pause where you want a different view and press **Camera angle** above the pictu
 |     | Control             | What it does                                                                     |
 | --- | ------------------- | -------------------------------------------------------------------------------- |
 | 1   | **Camera angle**    | Frame a view to hold around the current time.                                    |
-| 2   | **Captions**        | [Change the words’ appearance](#captions).                                       |
+| 2   | **Captions**        | [Change the words' appearance](#captions).                                       |
 | 3   | **Mark for Claude** | [Point out a change](#marks) to the current agent. The name follows your choice. |
 | 4   | **Take screenshot** | Attach this frame to [chat](#chat) so the agent can see it.                      |
 | 5   | **Gentle drift**    | Set how much the camera moves during the hold. Use zero for a fixed view.        |
@@ -155,7 +155,7 @@ The guide never appears in the render.
 
 ## Chat
 
-Use the panel on the right to ask for a scene edit. Give a time and a clear change, such as “At 0:06 move the label to the right.”
+Use the panel on the right to ask for a scene edit. Give a time and a clear change, such as "At 0:06 move the label to the right."
 
 ![Chat message with agent tabs, model and effort menus, attachment and send buttons](/shots/screens/editor-chat.jpg)
 
@@ -166,7 +166,7 @@ Use the panel on the right to ask for a scene edit. Give a time and a clear chan
 | 3   | Model              | Choose which model handles the edit.                                                                    |
 | 4   | Effort             | Set how much reasoning to use or let **Auto** decide.                                                   |
 | 5   | **Upload image**   | Attach a PNG, JPEG or WebP as a reference.                                                              |
-| 6   | **Send to Claude** | Send to the named agent with Cmd+Enter or Ctrl+Enter, or press the button. This uses that agent’s plan. |
+| 6   | **Send to Claude** | Send to the named agent with Cmd+Enter or Ctrl+Enter, or press the button. This uses that agent's plan. |
 
 You can also paste a picture into the message. Include some text to enable **Send**. Use **×** on an attachment to remove it before sending. **Take screenshot** above the picture adds the current frame.
 
@@ -200,14 +200,14 @@ Click a clip on **Effects** to see where it starts and set its level. Hover over
 
 |     | Control            | What it does                                                                                                                    |
 | --- | ------------------ | ------------------------------------------------------------------------------------------------------------------------------- |
-| 1   | Copy               | Repeat the sound at the playhead. If that’s within 0.3 seconds of the start, the copy goes one second after the original start. |
+| 1   | Copy               | Repeat the sound at the playhead. If that's within 0.3 seconds of the start, the copy goes one second after the original start. |
 | 2   | **×**              | Choose **Remove** to delete this sound or **Cancel** to keep it.                                                                |
 | 3   | Left edge          | Drag to cut the start of the sound.                                                                                             |
 | 4   | Right edge         | Drag to set how long it plays.                                                                                                  |
 | 5   | Volume             | Set 0% for silence or raise the level up to 200%.                                                                               |
 | 6   | **Standard level** | Set 100%, the measured standard for this kind of sound.                                                                         |
 
-After setting a separate level, **Follow the lane** puts the clip or sentence back under the lane’s volume control. **×** on the volume panel closes it.
+After setting a separate level, **Follow the lane** puts the clip or sentence back under the lane's volume control. **×** on the volume panel closes it.
 
 ## Camera hold
 
@@ -219,7 +219,7 @@ Select a block on **Camera** to fine-tune a view you saved above the picture.
 | --- | ---------------- | ------------------------------------------------------------------------------- |
 | 1   | **Camera hold**  | Check the start and end times as you drag the block or either edge.             |
 | 2   | **Gentle drift** | Set a little movement or choose zero to hold still.                             |
-| 3   | **Delete**       | Remove this hold to let the scene’s camera take over. The Delete key works too. |
+| 3   | **Delete**       | Remove this hold to let the scene's camera take over. The Delete key works too. |
 
 ## Rewrite the script
 
@@ -229,25 +229,25 @@ Choose **Write script again** in **Steps**. Check what will change and the time 
 
 |     | Control      | What it does                                                                                                          |
 | --- | ------------ | --------------------------------------------------------------------------------------------------------------------- |
-| 1   | **Lite**     | Research, write one draft and check it. This uses the least of your agent’s plan.                                     |
+| 1   | **Lite**     | Research, write one draft and check it. This uses the least of your agent's plan.                                     |
 | 2   | **Fast**     | Test openings with simulated viewers and compare them in blind rounds.                                                |
 | 3   | **Thorough** | Compare full drafts and have a fresh reader review the winner. This uses the most of your plan.                       |
 | 4   | **Story**    | Let **Auto** choose a method or pick a [story shape](/guide/script).                                                  |
 | 5   | **Cancel**   | Keep your script and leave the job window. **×** also closes it before starting.                                      |
-| 6   | **Start**    | Use your agent’s plan to replace the script, including hand edits, then return to [review](./create#review-and-look). |
+| 6   | **Start**    | Use your agent's plan to replace the script, including hand edits, then return to [review](./create#review-and-look). |
 
 The old voice, scene and render will be out of date. When rebuilding scenes, check the [look and brief](./create#review-and-look) before starting.
 
 ## Voice and timing
 
-Choose **Make voice again** in **Steps** to decide how new words should fit an existing scene. Without a key, **Make timing again** estimates word times only when they’re missing or out of date. If the timing still fits, the app asks for a key.
+Choose **Make voice again** in **Steps** to decide how new words should fit an existing scene. Without a key, **Make timing again** estimates word times only when they're missing or out of date. If the timing still fits, the app asks for a key.
 
 ![Voice job with four ways to fit narration to the pictures](/shots/screens/job-voice.jpg)
 
 |     | Control                                 | What it does                                                                                        |
 | --- | --------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| 1   | **Natural pace**                        | Keep the reading natural and stretch or shorten each sentence’s pictures to match.                  |
-| 2   | **Fit the voice to the scene**          | Keep the pictures and adjust each sentence’s speed by up to 20%.                                    |
+| 1   | **Natural pace**                        | Keep the reading natural and stretch or shorten each sentence's pictures to match.                  |
+| 2   | **Fit the voice to the scene**          | Keep the pictures and adjust each sentence's speed by up to 20%.                                    |
 | 3   | **Only some sentences**                 | With an existing recording, replace selected lines in their old slots.                              |
 | 4   | **Rebuild the scene for the new voice** | Have the agent rewrite the whole scene to match. This uses a large share of your plan.              |
 | 5   | **Cancel**                              | Keep the current take.                                                                              |
@@ -255,9 +255,9 @@ Choose **Make voice again** in **Steps** to decide how new words should fit an e
 
 For the first two choices, keep the same number of sentences. Retiming alone uses no agent calls.
 
-**Only some sentences** is hidden when the voice is out of date. Tick individual lines or use **Select all**. The button shows how many you picked. **If there’s no recording yet, even one tick records the whole script.** Selecting every line also makes a full recording at natural pace.
+**Only some sentences** is hidden when the voice is out of date. Tick individual lines or use **Select all**. The button shows how many you picked. **If there's no recording yet, even one tick records the whole script.** Selecting every line also makes a full recording at natural pace.
 
-For Eleven v3 and v4, type a tone such as “warm” beside each selected line. The agent can use your plan to choose missing directions. Other voice models ignore these notes.
+For Eleven v3 and v4, type a tone such as "warm" beside each selected line. The agent can use your plan to choose missing directions. Other voice models ignore these notes.
 
 Check camera holds and effects against the new timing afterwards.
 
@@ -270,14 +270,14 @@ Choose **Make music** or **Make new** under **Background music** in **Steps**. S
 |     | Control                    | What it does                                                                 |
 | --- | -------------------------- | ---------------------------------------------------------------------------- |
 | 1   | **Music source**           | Choose an offline loop, an Openverse recording or a fitted ElevenLabs score. |
-| 2   | **Suggest with Claude**    | Use the named agent’s plan to suggest music notes from the script.           |
+| 2   | **Suggest with Claude**    | Use the named agent's plan to suggest music notes from the script.           |
 | 3   | **Music notes (optional)** | Describe instruments, mood and changes for an instrumental ElevenLabs track. |
 | 4   | **Cancel**                 | Keep the current soundtrack.                                                 |
 | 5   | **Start**                  | Make or find the track, then adjust it on **Music** in the timeline.         |
 
 **Offline sound library** is free. Pick **Warm**, **Wonder**, **Night**, **Tense**, **Bright** or **Ambient** under **Mood**. **Openverse** uses up to two agent calls to find free music and falls back to an offline loop if needed.
 
-**ElevenLabs** uses the agent’s plan for theme and timing and ElevenLabs credit per take. Check the seconds shown. If there are too many or too few notes, the app makes one more paid take.
+**ElevenLabs** uses the agent's plan for theme and timing and ElevenLabs credit per take. Check the seconds shown. If there are too many or too few notes, the app makes one more paid take.
 
 ## Sound effects
 
@@ -288,7 +288,7 @@ Choose **Add sound effects** or **Make new** under **Sound effects** to match so
 |     | Control                       | What it does                                                                                                |
 | --- | ----------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | 1   | **Openverse free recordings** | Combine free recordings with offline sounds.                                                                |
-| 2   | **Offline sound library**     | Make common sounds locally for free. Skip sounds the library can’t match.                                   |
+| 2   | **Offline sound library**     | Make common sounds locally for free. Skip sounds the library can't match.                                   |
 | 3   | **ElevenLabs**                | Generate effects from descriptions using credit. Offline sounds cover gaps when the service is unavailable. |
 | 4   | **Cancel**                    | Keep the current clips.                                                                                     |
 | 5   | **Start**                     | Place sounds on **Effects** for editing and include them in the next render.                                |

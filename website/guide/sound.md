@@ -13,7 +13,7 @@ If you make the voice again for a finished scene, the app asks what should happe
 |                                         |                                                                                                             |
 | --------------------------------------- | ----------------------------------------------------------------------------------------------------------- |
 | **Natural pace** (recommended)          | The voice is read at its own speed, and the scene is stretched or squeezed to follow it. Takes seconds.     |
-| **Fit the voice to the scene**          | Each sentence is made up to 20 % faster or slower, so that it fits its old place. The scene doesn't change. |
+| **Fit the voice to the scene**          | Each sentence is made up to 20% faster or slower, so that it fits its old place. The scene doesn't change. |
 | **Only some sentences**                 | You tick the sentences and can give each one a tone, such as "serious" or "warm".                           |
 | **Rebuild the scene for the new voice** | The agent writes the scene again. This takes a while and uses your plan.                                    |
 
@@ -45,4 +45,4 @@ Some Openverse tracks must be credited. The editor then shows the line you shoul
 
 ## Volume
 
-Click the volume of a lane to change all its clips, or a single clip to change only that one. 100 % is the usual loudness for that kind of sound, because the app measures every file. So you rarely need to touch it.
+Click the volume of a lane to change all its clips, or a single clip to change only that one. 100% is the usual loudness for that kind of sound, because the app measures every file. So you rarely need to touch it.

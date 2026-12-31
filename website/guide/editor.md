@@ -15,7 +15,7 @@
 
 1. Go to the moment you want to change.
 2. Press **Camera angle**. Drag to turn, hold Shift or use the right button to move sideways, and use the wheel to zoom.
-3. **Gentle drift** adds a slow sway, so the picture doesn't freeze. At 0 % the camera stands still.
+3. **Gentle drift** adds a slow sway, so the picture doesn't freeze. At 0% the camera stands still.
 4. Press **Use this angle**.
 
 The angle appears as a blue bar on the **Camera** lane. Drag its ends to change how long it stays. The camera glides into the angle and out of it by itself. This costs nothing, because the agent isn't involved.

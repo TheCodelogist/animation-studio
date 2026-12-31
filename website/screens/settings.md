@@ -2,7 +2,7 @@
 
 ## Agents and sound
 
-Choose **Settings** in the left menu to decide who writes and builds, and where your sound comes from.
+Choose **Settings** in the left menu to decide who writes and builds, and where your sound comes from. The page opens on **API keys**. The [brand kit](#brand-kit) has its own tab next to it.
 
 ![Agent tabs, model and effort menus, review rounds, sound source and ElevenLabs key](/shots/screens/settings.jpg)
 
@@ -22,13 +22,13 @@ Choose **Settings** in the left menu to decide who writes and builds, and where 
 | 12  | **ElevenLabs** key                       | Paste your API key to enable narration and paid sound options. Without it you still have captions and offline sound.           |
 | 13  | **Save**                                 | Store the key on this computer. Only its last four characters are shown afterwards.                                            |
 
-The agent and sound menus save each choice as you make it. If an agent isn’t ready, **How to fix** shows sign-in steps and a link to the **official installation guide**. Use **Check again** after following the instructions or **Close** to go back. [Editor chat](./editor#chat) can override the agent, model and effort for a message.
+The agent and sound menus save each choice as you make it. If an agent isn't ready, **How to fix** shows sign-in steps and a link to the **official installation guide**. Use **Check again** after following the instructions or **Close** to go back. [Editor chat](./editor#chat) can override the agent, model and effort for a message.
 
 With a key saved, **Voice model** picks the speech model available to your account. Paste a replacement and press **Save**, or press the bin and choose **Remove** to delete the key.
 
 ## Brand kit
 
-Scroll down in **Settings** to give new videos a shared identity.
+Choose **Brand kit** in **Settings** to give new videos a shared identity.
 
 ![Logo area, brand description, colour roles and last-shot logo switch](/shots/screens/brand.jpg)
 
@@ -36,7 +36,7 @@ Scroll down in **Settings** to give new videos a shared identity.
 | --- | ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | **Upload**                         | Choose a PNG, JPG or WebP logo, or drop it in the square. A transparent background works best.                                                             |
 | 2   | **Name**                           | Enter up to 80 characters. Press Enter or leave the field to save it.                                                                                      |
-| 3   | **About you and your videos**      | In up to 2,000 characters, say who watches and what you want them to do. It reads this before ideas, scripts and scenes.                                   |
+| 3   | **About you and your videos**      | In up to 2,000 characters, say who watches and what you want them to do. The agent reads this before ideas, scripts and scenes.                                   |
 | 4   | Colour swatch                      | Pick a colour by eye.                                                                                                                                      |
 | 5   | Hex code                           | Type an exact colour such as `#2563EB`.                                                                                                                    |
 | 6   | Role                               | Use **Primary** for main shapes, **Secondary** for supporting ones, **Accent** for highlights, **Background** for the backdrop and **Text** for lettering. |
@@ -48,4 +48,4 @@ Scroll down in **Settings** to give new videos a shared identity.
 
 Logo changes save straight away. **Replace** swaps the logo and **Remove** clears it.
 
-**Take colours from the logo** replaces the swatches with up to five colours. Check the small preview before pressing **Save brand kit**. If you can’t save, check that each code starts with `#` followed by six hex digits.
+**Take colours from the logo** replaces the swatches with up to five colours. Check the small preview before pressing **Save brand kit**. If you can't save, check that each code starts with `#` followed by six hex digits.

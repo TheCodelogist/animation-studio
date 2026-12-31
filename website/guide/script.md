@@ -56,7 +56,7 @@ With **Auto**, the writer picks the shape that your topic has real material for.
 
 |                    | Agent calls | What happens                                                                                     |
 | ------------------ | ----------: | ------------------------------------------------------------------------------------------------ |
-| **Lite** (default) |     about 2 | Research and one draft, 4–5 minutes                                                              |
+| **Lite** (default) |     about 2 | Research and one draft, 3–5 minutes                                                              |
 | **Fast**           |    about 18 | Several openings, checked by four simulated viewers and compared in blind tests before the draft |
 | **Thorough**       |    about 26 | The same, plus several full drafts, a final comparison and a revision by a fresh reader          |
 
