@@ -219,7 +219,7 @@ const agents: AgentSettings = {
     referenceEffort: "low",
   },
   gemini: {
-    scriptModel: "gemini-4-hydrogen",
+    scriptModel: "gemini-helium",
     scriptEffort: "auto",
     animationModel: "gemini-4-neon",
     animationEffort: "auto",
@@ -1199,7 +1199,7 @@ process.exit(bad ? 3 : 0);
     prompt: "ok",
   });
   assert.deepEqual([r.data, r.session], [{ a: 1 }, { agent: "gemini", id: "g1" }]);
-  assert.deepEqual([flag("--model"), flag("--effort"), flag("--mode")], ["gemini-4-hydrogen", "low", "accept-edits"]);
+  assert.deepEqual([flag("--model"), flag("--effort"), flag("--mode")], ["gemini-helium", "low", "accept-edits"]);
   for (const rule of ["command(*)", "mcp(*)", "read_url(*)", "write_file(*)", "read_file(*)"])
     assert.ok(deny().includes(rule), rule);
   assert.ok(!last().cwd.startsWith(ROOT) && !fs.existsSync(last().cwd));

@@ -1,5 +1,5 @@
 import type { Config } from "tailwindcss";
-// Tokens copied from video-studio/frontend so both apps look the same.
+// The design tokens: colours, corners and fonts.
 const hsl = (v: string) => `hsl(var(--${v}))`;
 export default {
   darkMode: ["class"],

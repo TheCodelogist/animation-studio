@@ -14,13 +14,14 @@ export const CLAUDE_MODELS = [
   { id: "claude-fable-5-2", name: "Fable 5.2", note: "" },
 ];
 export const CLAUDE_EFFORTS = ["auto", "low", "medium", "high", "xhigh", "max"];
-export const CODEX_MODELS = ["gpt-6.3-astra", "gpt-6.2-sol", "gpt-6.2-astra"];
+export const CODEX_MODELS = ["gpt-6.3-astra", "gpt-6.2-sol", "gpt-6.1-terra", "gpt-6-luna", "gpt-6.2-astra"];
 export const CODEX_EFFORTS = ["auto", "low", "medium", "high"];
-// Base slugs from `agy models` 1.6.1; the effort goes in its own flag. All three accept low, medium and high.
+// Base slugs from `agy models` 1.6.6; the effort goes in its own flag. All of them accept low, medium and high.
 export const GEMINI_MODELS = [
   { id: "gemini-4-neon", name: "Gemini 4 Neon", note: "Best quality, needs a paid Google AI plan" },
   { id: "gemini-4-carbon", name: "Gemini 4 Carbon", note: "Needs a paid Google AI plan" },
-  { id: "gemini-4-hydrogen", name: "Gemini 4 Hydrogen", note: "Works on every plan" },
+  { id: "gemini-helium", name: "Gemini Helium", note: "Fast, works on every plan" },
+  { id: "gemini-4-hydrogen", name: "Gemini 4 Hydrogen", note: "Older, works on every plan" },
 ];
 export const GEMINI_EFFORTS = ["auto", "low", "medium", "high"];
 
@@ -83,7 +84,7 @@ export const scriptEfforts = chatEfforts;
 const defaultModels: Record<Agent, { script: string; animation: string }> = {
   claude: { script: SCRIPT_MODEL, animation: CLAUDE_MODEL },
   codex: { script: CODEX_MODELS[0], animation: CODEX_MODELS[0] },
-  gemini: { script: "gemini-4-hydrogen", animation: "gemini-4-neon" },
+  gemini: { script: "gemini-helium", animation: "gemini-4-neon" },
 };
 // "Analyze references" is one short call, so it has no Auto: a level is always chosen.
 export const referenceEfforts = {
