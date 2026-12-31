@@ -1,0 +1,93 @@
+{
+ "id": "why-we-can-see-the-far-side-of-a-black-h",
+ "title": "Why we can see the far side of a black hole's disc",
+ "topic": "Why we can see the far side of a black hole's disc",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-bent-starlight"
+ },
+ "style": "newgen-bent-starlight",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Black Hole Halo in three.js. Rough dark meshes, thin rim light, fine glowing lines. Warp stars around a dark disc. Curve its bright belt overhead. Ease forward beneath small spaced capitals. Use #090519 #56245E #FF5321 #FFBF52 #3865FC #8EEBFF #FFFDEB #FF1015.",
+ "setting": "A dark observatory with a girl, her glowing sketchpad and a floating black hole model. A flat orange gas disc circles the shadow against a field of blue stars. Fine gold lines trace the paths of light.",
+ "editNotes": "Push in on her drawn arch as she hesitates. Cut overhead and the arch vanishes. Tilt sideways to show the flat gas disc. Stars shift as light from the far side bends overhead. Follow a ray toward us. Return to her opening sketch and hold on the matching arch.",
+ "created": "2026-12-20T08:15:58.625Z",
+ "stage": "scene",
+ "stale": {
+  "video": true,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx2",
+   "t": 2.933333333333333,
+   "eventId": "turn-pencil",
+   "syncOffset": 0,
+   "len": 0.57,
+   "name": "soft wooden flick",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx3",
+   "t": 5.050000000000001,
+   "eventId": "overhead",
+   "syncOffset": 0.35,
+   "len": 1.33,
+   "name": "deep airy sweep",
+   "file": "03.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx9",
+   "t": 16.936666666666667,
+   "eventId": "cross-crown",
+   "syncOffset": 0.23,
+   "len": 1.23,
+   "name": "high silk whoosh",
+   "file": "09.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx10",
+   "t": 18.520000000000003,
+   "eventId": "reach-eye",
+   "syncOffset": 0.08,
+   "len": 1.65,
+   "name": "warm bell bloom",
+   "file": "10.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx11",
+   "t": 19.433333333333334,
+   "eventId": "withdraw",
+   "syncOffset": 0,
+   "len": 0.54,
+   "name": "quick wooden flick",
+   "file": "11.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx13",
+   "t": 21.466666666666665,
+   "eventId": "match",
+   "syncOffset": 0,
+   "len": 1.42,
+   "name": "soft harmonic sparkle",
+   "file": "13.wav",
+   "source": "procedural"
+  }
+ ],
+ "sample": true
+}

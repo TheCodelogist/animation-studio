@@ -1,0 +1,402 @@
+[
+ {
+  "word": "This",
+  "start": 0.1,
+  "end": 0.4
+ },
+ {
+  "word": "dog",
+  "start": 0.46,
+  "end": 0.715
+ },
+ {
+  "word": "is",
+  "start": 0.775,
+  "end": 0.985
+ },
+ {
+  "word": "sleeping",
+  "start": 1.045,
+  "end": 1.525
+ },
+ {
+  "word": "at",
+  "start": 1.585,
+  "end": 1.795
+ },
+ {
+  "word": "the",
+  "start": 1.855,
+  "end": 2.11
+ },
+ {
+  "word": "bottom",
+  "start": 2.17,
+  "end": 2.56
+ },
+ {
+  "word": "of",
+  "start": 2.62,
+  "end": 2.83
+ },
+ {
+  "word": "a",
+  "start": 2.89,
+  "end": 3.055
+ },
+ {
+  "word": "lock.",
+  "start": 3.115,
+  "end": 3.46
+ },
+ {
+  "word": "Soon",
+  "start": 3.86,
+  "end": 4.16
+ },
+ {
+  "word": "it",
+  "start": 4.22,
+  "end": 4.43
+ },
+ {
+  "word": "will",
+  "start": 4.49,
+  "end": 4.79
+ },
+ {
+  "word": "be",
+  "start": 4.85,
+  "end": 5.06
+ },
+ {
+  "word": "about",
+  "start": 5.12,
+  "end": 5.465
+ },
+ {
+  "word": "two",
+  "start": 5.525,
+  "end": 5.78
+ },
+ {
+  "word": "metres",
+  "start": 5.84,
+  "end": 6.23
+ },
+ {
+  "word": "higher.",
+  "start": 6.29,
+  "end": 6.725
+ },
+ {
+  "word": "The",
+  "start": 7.125,
+  "end": 7.38
+ },
+ {
+  "word": "engine",
+  "start": 7.44,
+  "end": 7.83
+ },
+ {
+  "word": "is",
+  "start": 7.89,
+  "end": 8.1
+ },
+ {
+  "word": "off,",
+  "start": 8.16,
+  "end": 8.46
+ },
+ {
+  "word": "and",
+  "start": 8.61,
+  "end": 8.865
+ },
+ {
+  "word": "the",
+  "start": 8.925,
+  "end": 9.18
+ },
+ {
+  "word": "lock",
+  "start": 9.24,
+  "end": 9.54
+ },
+ {
+  "word": "has",
+  "start": 9.6,
+  "end": 9.855
+ },
+ {
+  "word": "no",
+  "start": 9.915,
+  "end": 10.125
+ },
+ {
+  "word": "pump.",
+  "start": 10.185,
+  "end": 10.53
+ },
+ {
+  "word": "So",
+  "start": 10.93,
+  "end": 11.14
+ },
+ {
+  "word": "the",
+  "start": 11.2,
+  "end": 11.455
+ },
+ {
+  "word": "owner",
+  "start": 11.515,
+  "end": 11.86
+ },
+ {
+  "word": "turns",
+  "start": 11.92,
+  "end": 12.265
+ },
+ {
+  "word": "a",
+  "start": 12.325,
+  "end": 12.49
+ },
+ {
+  "word": "handle",
+  "start": 12.55,
+  "end": 12.94
+ },
+ {
+  "word": "at",
+  "start": 13,
+  "end": 13.21
+ },
+ {
+  "word": "the",
+  "start": 13.27,
+  "end": 13.525
+ },
+ {
+  "word": "top",
+  "start": 13.585,
+  "end": 13.84
+ },
+ {
+  "word": "end",
+  "start": 13.9,
+  "end": 14.155
+ },
+ {
+  "word": "of",
+  "start": 14.215,
+  "end": 14.425
+ },
+ {
+  "word": "the",
+  "start": 14.485,
+  "end": 14.74
+ },
+ {
+  "word": "lock.",
+  "start": 14.8,
+  "end": 15.145
+ },
+ {
+  "word": "Water",
+  "start": 15.545,
+  "end": 15.89
+ },
+ {
+  "word": "from",
+  "start": 15.95,
+  "end": 16.25
+ },
+ {
+  "word": "the",
+  "start": 16.31,
+  "end": 16.565
+ },
+ {
+  "word": "higher",
+  "start": 16.625,
+  "end": 17.015
+ },
+ {
+  "word": "canal",
+  "start": 17.075,
+  "end": 17.42
+ },
+ {
+  "word": "flows",
+  "start": 17.48,
+  "end": 17.825
+ },
+ {
+  "word": "in,",
+  "start": 17.885,
+  "end": 18.14
+ },
+ {
+  "word": "and",
+  "start": 18.29,
+  "end": 18.545
+ },
+ {
+  "word": "the",
+  "start": 18.605,
+  "end": 18.86
+ },
+ {
+  "word": "boat",
+  "start": 18.92,
+  "end": 19.22
+ },
+ {
+  "word": "rises.",
+  "start": 19.28,
+  "end": 19.67
+ },
+ {
+  "word": "But",
+  "start": 20.07,
+  "end": 20.325
+ },
+ {
+  "word": "the",
+  "start": 20.385,
+  "end": 20.64
+ },
+ {
+  "word": "higher",
+  "start": 20.7,
+  "end": 21.09
+ },
+ {
+  "word": "water",
+  "start": 21.15,
+  "end": 21.495
+ },
+ {
+  "word": "pushes",
+  "start": 21.555,
+  "end": 21.945
+ },
+ {
+  "word": "the",
+  "start": 22.005,
+  "end": 22.26
+ },
+ {
+  "word": "top",
+  "start": 22.32,
+  "end": 22.575
+ },
+ {
+  "word": "gates",
+  "start": 22.635,
+  "end": 22.98
+ },
+ {
+  "word": "shut.",
+  "start": 23.04,
+  "end": 23.385
+ },
+ {
+  "word": "When",
+  "start": 23.785,
+  "end": 24.085
+ },
+ {
+  "word": "both",
+  "start": 24.145,
+  "end": 24.445
+ },
+ {
+  "word": "water",
+  "start": 24.505,
+  "end": 24.85
+ },
+ {
+  "word": "levels",
+  "start": 24.91,
+  "end": 25.3
+ },
+ {
+  "word": "are",
+  "start": 25.36,
+  "end": 25.615
+ },
+ {
+  "word": "the",
+  "start": 25.675,
+  "end": 25.93
+ },
+ {
+  "word": "same,",
+  "start": 25.99,
+  "end": 26.335
+ },
+ {
+  "word": "the",
+  "start": 26.485,
+  "end": 26.74
+ },
+ {
+  "word": "owner",
+  "start": 26.8,
+  "end": 27.145
+ },
+ {
+  "word": "opens",
+  "start": 27.205,
+  "end": 27.55
+ },
+ {
+  "word": "the",
+  "start": 27.61,
+  "end": 27.865
+ },
+ {
+  "word": "gates.",
+  "start": 27.925,
+  "end": 28.315
+ },
+ {
+  "word": "The",
+  "start": 28.715,
+  "end": 28.97
+ },
+ {
+  "word": "dog",
+  "start": 29.03,
+  "end": 29.285
+ },
+ {
+  "word": "wakes,",
+  "start": 29.345,
+  "end": 29.735
+ },
+ {
+  "word": "about",
+  "start": 29.885,
+  "end": 30.23
+ },
+ {
+  "word": "two",
+  "start": 30.29,
+  "end": 30.545
+ },
+ {
+  "word": "metres",
+  "start": 30.605,
+  "end": 30.995
+ },
+ {
+  "word": "higher.",
+  "start": 31.055,
+  "end": 31.49
+ }
+]

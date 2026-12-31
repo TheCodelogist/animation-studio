@@ -1,0 +1,64 @@
+{
+ "id": "how-a-stapler-bends-the-staple",
+ "title": "How a stapler bends the staple",
+ "topic": "How a stapler bends the staple",
+ "style": "x-ray",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Ghost stapler shell: near-clear, pale cyan fresnel rim on a deep navy scanner grid. Solid warm insides: orange spring, yellow anvil plate, red-orange staples, soft glow, light bloom. A slow scan line brightens what it passes. Small labels with leader lines. Calm, smooth motion.",
+ "setting": "One desk stapler on a scanner-grid desk, with a school report and a small slip on top. Inside: blade, spring, staple strip, and the round anvil plate under the paper whose two grooves turn inward or outward. A parent's hand, also ghosted, reaches in to turn the plate.",
+ "editNotes": "Open close on one staple in the slip, its legs bent outward. Pull back to the solid stapler, and the shell fades to x-ray. Push in under the paper as the plate turns its grooves outward. The blade drives down and the legs slide along the grooves. The hand turns the plate back. End on the first close-up.",
+ "created": "2026-12-11T16:59:40.785Z",
+ "stage": "done",
+ "manual": false,
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 6.8,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "finger taps slip",
+   "file": "01.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx2",
+   "t": 11.7,
+   "syncOffset": 0,
+   "len": 0.7,
+   "name": "paper slides back scrape",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx3",
+   "t": 14.2,
+   "syncOffset": 0,
+   "len": 1.4,
+   "name": "metal plate turns engage",
+   "file": "03.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 23.8,
+   "syncOffset": 0,
+   "len": 1.8,
+   "name": "next report slides in scrape",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 28.4,
+   "syncOffset": 0,
+   "len": 0.6,
+   "name": "stapler punches staple click",
+   "file": "06.wav",
+   "source": "procedural"
+  }
+ ]
+}

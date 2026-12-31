@@ -1,0 +1,165 @@
+{
+ "id": "how-pulses-of-light-cross-the-atlantic-u",
+ "title": "How pulses of light cross the Atlantic underwater",
+ "topic": "How pulses of light cross the Atlantic underwater",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-ocean-relay"
+ },
+ "style": "newgen-ocean-relay",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Subsea Signal in three.js. Rough dark meshes, narrow rim light, fine glowing contours. Use #142235, #344A61, #ECF2F6, #1761AB, #65CEDD, #FFAD52. Ease the perspective camera forward under small spaced capitals. Time motion to each line and hold the final view.",
+ "setting": "A raised relief globe centred on the Atlantic. The girl and Dad appear in video windows on the US and Spanish coasts. Between them runs MAREA, with a laser, nested cable sleeves, steel wires, a glass fibre, repeaters and a receiver.",
+ "editNotes": "Open wide on the globe. Follow the girl’s amber laser pulses into the cable sleeves, past steel wires to glass. Track the light bouncing, fading and brightening at each repeater. Cut wide for the crossing. Push in as Spain’s receiver turns light into an electric wave. Return to the opening view with Dad watching.",
+ "created": "2026-12-20T03:17:10.241Z",
+ "stage": "done",
+ "stale": {
+  "video": false,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 1.9,
+   "eventId": "send",
+   "syncOffset": 0,
+   "len": 0.68,
+   "name": "gentle message pop",
+   "file": "01.wav",
+   "source": "procedural",
+   "lufs": -31.85
+  },
+  {
+   "id": "fx2",
+   "t": 1.9333333333333333,
+   "eventId": "enter-sea",
+   "syncOffset": 0,
+   "len": 1.32,
+   "name": "soft underwater rush",
+   "file": "02.wav",
+   "source": "procedural",
+   "lufs": -33.51
+  },
+  {
+   "id": "fx5",
+   "t": 6,
+   "eventId": "peel",
+   "syncOffset": 0,
+   "len": 0.82,
+   "name": "metal sleeve slide",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -28.97
+  },
+  {
+   "id": "fx6",
+   "t": 6.366666666666666,
+   "eventId": "wires",
+   "syncOffset": 0,
+   "len": 0.59,
+   "name": "muted steel click",
+   "file": "06.wav",
+   "source": "procedural",
+   "lufs": -28.75
+  },
+  {
+   "id": "fx7",
+   "t": 7.4,
+   "eventId": "dive",
+   "syncOffset": 0,
+   "len": 0.94,
+   "name": "soft air sweep",
+   "file": "07.wav",
+   "source": "procedural",
+   "lufs": -32.66
+  },
+  {
+   "id": "fx8",
+   "t": 9.333333333333334,
+   "eventId": "reflection",
+   "syncOffset": 0,
+   "len": 0.67,
+   "name": "clear glass tap",
+   "file": "08.wav",
+   "source": "procedural",
+   "lufs": -31.05
+  },
+  {
+   "id": "fx9",
+   "t": 10.533333333333333,
+   "eventId": "reflection-return",
+   "syncOffset": 0,
+   "len": 0.53,
+   "name": "high glass tap",
+   "file": "09.wav",
+   "source": "procedural",
+   "lufs": -31.73
+  },
+  {
+   "id": "fx10",
+   "t": 13.8,
+   "eventId": "first-boost",
+   "syncOffset": 0,
+   "len": 0.84,
+   "name": "warm electric ping",
+   "file": "10.wav",
+   "source": "procedural",
+   "lufs": -31.74
+  },
+  {
+   "id": "fx11",
+   "t": 14.733333333333333,
+   "eventId": "second-boost",
+   "syncOffset": 0,
+   "len": 0.89,
+   "name": "bright electric ping",
+   "file": "11.wav",
+   "source": "procedural",
+   "lufs": -31.84
+  },
+  {
+   "id": "fx12",
+   "t": 18.6,
+   "eventId": "crossing",
+   "syncOffset": 0,
+   "len": 1.09,
+   "name": "soft sonar ping",
+   "file": "12.wav",
+   "source": "procedural",
+   "lufs": -31.72
+  },
+  {
+   "id": "fx13",
+   "t": 20.5,
+   "eventId": "detection",
+   "syncOffset": 0,
+   "len": 0.6,
+   "name": "optical click",
+   "file": "13.wav",
+   "source": "procedural",
+   "lufs": -30.45
+  },
+  {
+   "id": "fx15",
+   "t": 23.033333333333335,
+   "eventId": "incoming-call",
+   "syncOffset": 0,
+   "len": 1.28,
+   "name": "gentle video call chime",
+   "file": "15.wav",
+   "source": "procedural",
+   "lufs": -34.12
+  }
+ ],
+ "sample": true
+}

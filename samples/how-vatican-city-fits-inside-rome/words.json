@@ -1,0 +1,372 @@
+[
+ {
+  "word": "This",
+  "start": 0.04,
+  "end": 0.25
+ },
+ {
+  "word": "step",
+  "start": 0.273,
+  "end": 0.483
+ },
+ {
+  "word": "takes",
+  "start": 0.506,
+  "end": 0.751
+ },
+ {
+  "word": "you",
+  "start": 0.778,
+  "end": 0.953
+ },
+ {
+  "word": "out",
+  "start": 0.972,
+  "end": 1.147
+ },
+ {
+  "word": "of",
+  "start": 1.167,
+  "end": 1.307
+ },
+ {
+  "word": "Italy.",
+  "start": 1.322,
+  "end": 1.602
+ },
+ {
+  "word": "See",
+  "start": 1.843,
+  "end": 2.029
+ },
+ {
+  "word": "the",
+  "start": 2.05,
+  "end": 2.235
+ },
+ {
+  "word": "border?",
+  "start": 2.256,
+  "end": 2.591
+ },
+ {
+  "word": "You",
+  "start": 2.838,
+  "end": 3.036
+ },
+ {
+  "word": "normally",
+  "start": 3.058,
+  "end": 3.454
+ },
+ {
+  "word": "cross",
+  "start": 3.498,
+  "end": 3.775
+ },
+ {
+  "word": "without",
+  "start": 3.806,
+  "end": 4.163
+ },
+ {
+  "word": "a",
+  "start": 4.202,
+  "end": 4.321
+ },
+ {
+  "word": "passport",
+  "start": 4.334,
+  "end": 4.731
+ },
+ {
+  "word": "check.",
+  "start": 4.775,
+  "end": 5.092
+ },
+ {
+  "word": "You",
+  "start": 5.327,
+  "end": 5.495
+ },
+ {
+  "word": "could",
+  "start": 5.514,
+  "end": 5.75
+ },
+ {
+  "word": "follow",
+  "start": 5.776,
+  "end": 6.045
+ },
+ {
+  "word": "the",
+  "start": 6.075,
+  "end": 6.244
+ },
+ {
+  "word": "walls",
+  "start": 6.262,
+  "end": 6.498
+ },
+ {
+  "word": "to",
+  "start": 6.524,
+  "end": 6.659
+ },
+ {
+  "word": "find",
+  "start": 6.674,
+  "end": 6.876
+ },
+ {
+  "word": "the",
+  "start": 6.899,
+  "end": 7.067
+ },
+ {
+  "word": "border.",
+  "start": 7.086,
+  "end": 7.389
+ },
+ {
+  "word": "But",
+  "start": 7.633,
+  "end": 7.808
+ },
+ {
+  "word": "the",
+  "start": 7.828,
+  "end": 8.003
+ },
+ {
+  "word": "walls",
+  "start": 8.023,
+  "end": 8.269
+ },
+ {
+  "word": "mark",
+  "start": 8.296,
+  "end": 8.507
+ },
+ {
+  "word": "only",
+  "start": 8.53,
+  "end": 8.741
+ },
+ {
+  "word": "part",
+  "start": 8.764,
+  "end": 8.975
+ },
+ {
+  "word": "of",
+  "start": 8.998,
+  "end": 9.138
+ },
+ {
+  "word": "it.",
+  "start": 9.154,
+  "end": 9.33
+ },
+ {
+  "word": "So",
+  "start": 9.549,
+  "end": 9.703
+ },
+ {
+  "word": "trace",
+  "start": 9.72,
+  "end": 9.989
+ },
+ {
+  "word": "the",
+  "start": 10.019,
+  "end": 10.212
+ },
+ {
+  "word": "border",
+  "start": 10.233,
+  "end": 10.541
+ },
+ {
+  "word": "on",
+  "start": 10.575,
+  "end": 10.729
+ },
+ {
+  "word": "the",
+  "start": 10.746,
+  "end": 10.938
+ },
+ {
+  "word": "treaty",
+  "start": 10.959,
+  "end": 11.267
+ },
+ {
+  "word": "map.",
+  "start": 11.301,
+  "end": 11.532
+ },
+ {
+  "word": "But",
+  "start": 11.768,
+  "end": 11.949
+ },
+ {
+  "word": "the",
+  "start": 11.969,
+  "end": 12.151
+ },
+ {
+  "word": "line",
+  "start": 12.171,
+  "end": 12.389
+ },
+ {
+  "word": "crosses",
+  "start": 12.413,
+  "end": 12.74
+ },
+ {
+  "word": "the",
+  "start": 12.776,
+  "end": 12.958
+ },
+ {
+  "word": "entrance",
+  "start": 12.978,
+  "end": 13.341
+ },
+ {
+  "word": "to",
+  "start": 13.382,
+  "end": 13.527
+ },
+ {
+  "word": "a",
+  "start": 13.543,
+  "end": 13.652
+ },
+ {
+  "word": "square.",
+  "start": 13.664,
+  "end": 13.991
+ },
+ {
+  "word": "A",
+  "start": 14.237,
+  "end": 14.342
+ },
+ {
+  "word": "strip",
+  "start": 14.354,
+  "end": 14.6
+ },
+ {
+  "word": "of",
+  "start": 14.627,
+  "end": 14.767
+ },
+ {
+  "word": "stone",
+  "start": 14.783,
+  "end": 15.029
+ },
+ {
+  "word": "marks",
+  "start": 15.056,
+  "end": 15.302
+ },
+ {
+  "word": "the",
+  "start": 15.329,
+  "end": 15.504
+ },
+ {
+  "word": "border",
+  "start": 15.524,
+  "end": 15.804
+ },
+ {
+  "word": "there.",
+  "start": 15.836,
+  "end": 16.116
+ },
+ {
+  "word": "Rome",
+  "start": 16.358,
+  "end": 16.589
+ },
+ {
+  "word": "surrounds",
+  "start": 16.614,
+  "end": 17.038
+ },
+ {
+  "word": "the",
+  "start": 17.085,
+  "end": 17.277
+ },
+ {
+  "word": "world's",
+  "start": 17.299,
+  "end": 17.645
+ },
+ {
+  "word": "smallest",
+  "start": 17.683,
+  "end": 18.068
+ },
+ {
+  "word": "country",
+  "start": 18.111,
+  "end": 18.458
+ },
+ {
+  "word": "by",
+  "start": 18.496,
+  "end": 18.65
+ },
+ {
+  "word": "area.",
+  "start": 18.667,
+  "end": 18.937
+ },
+ {
+  "word": "That",
+  "start": 19.177,
+  "end": 19.409
+ },
+ {
+  "word": "step",
+  "start": 19.435,
+  "end": 19.667
+ },
+ {
+  "word": "takes",
+  "start": 19.693,
+  "end": 19.964
+ },
+ {
+  "word": "you",
+  "start": 19.994,
+  "end": 20.188
+ },
+ {
+  "word": "into",
+  "start": 20.21,
+  "end": 20.442
+ },
+ {
+  "word": "Vatican",
+  "start": 20.468,
+  "end": 20.816
+ },
+ {
+  "word": "City.",
+  "start": 20.855,
+  "end": 21.126
+ }
+]

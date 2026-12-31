@@ -1,0 +1,31 @@
+{
+ "format": "short",
+ "loop": "Last shot: the same lever and the same camera as frame 0, now with the plug in the wall; the lever and the golden toast rise, and the cut goes back to the push in frame 0",
+ "allowed_words": ["toaster", "toast", "lever"],
+ "beats": [
+  {"role": "hook", "text": "This toaster just refused to hold the bread down.",
+   "visual": "Kitchen counter, mid shot from behind a child: a hand pushes the toaster lever down, the lever springs straight back up with the raw bread; the plug lies on the counter at the edge of the frame, not lit. Text: WON'T STAY DOWN",
+   "facts": ["F2"], "replay": null},
+  {"role": "naive", "text": "So the child holds the lever down by hand.",
+   "visual": "Same camera: the child's hand presses the lever to the bottom and stays on it",
+   "facts": ["F1"], "replay": 0},
+  {"role": "problem", "text": "But when the hand lifts, a hidden spring pulls the bread up.",
+   "visual": "The hand lifts away; the toaster side becomes see-through: a stretched spring pulls the bread carriage and the lever up",
+   "facts": ["F2", "F4"], "replay": null},
+  {"role": "solution", "text": "With the plug in, the lever stays down.",
+   "visual": "The child's hand pushes the plug into the wall socket; same lever push and same camera as frame 0, and this time the lever stays at the bottom",
+   "facts": ["F1", "F2"], "replay": 0},
+  {"role": "mechanism", "text": "A magnet holds it there, but only with power.",
+   "visual": "See-through side: a small magnet at the bottom glows blue and holds the metal plate of the lever; the wires begin to glow red",
+   "facts": ["F2", "F11"], "replay": null},
+  {"role": "complication", "text": "But then what makes the lever rise?",
+   "visual": "Close view: the slices turn golden in the red glow, the lever still at the bottom",
+   "facts": ["F3"], "replay": null},
+  {"role": "mechanism", "text": "A timer waits, then cuts the power to the magnet.",
+   "visual": "See-through side: a ring of light on a small timer box beside the magnet fills up, then the magnet's blue glow goes out",
+   "facts": ["F3", "F5"], "replay": null},
+  {"role": "payoff", "text": "And the spring pulls the toast up.",
+   "visual": "Same camera as frame 0: the lever rises and the golden toast rises with it in front of the child; = frame 0 with one change: plugged in, toast golden",
+   "facts": ["F3", "F4"], "replay": 0}
+ ]
+}

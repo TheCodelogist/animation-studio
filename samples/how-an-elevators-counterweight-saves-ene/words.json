@@ -1,0 +1,437 @@
+[
+ {
+  "word": "In",
+  "start": 0.1,
+  "end": 0.245
+ },
+ {
+  "word": "this",
+  "start": 0.289,
+  "end": 0.449
+ },
+ {
+  "word": "elevator,",
+  "start": 0.521,
+  "end": 1.16
+ },
+ {
+  "word": "when",
+  "start": 1.218,
+  "end": 1.421
+ },
+ {
+  "word": "you",
+  "start": 1.45,
+  "end": 1.537
+ },
+ {
+  "word": "go",
+  "start": 1.61,
+  "end": 1.726
+ },
+ {
+  "word": "up,",
+  "start": 1.813,
+  "end": 2.074
+ },
+ {
+  "word": "a",
+  "start": 2.118,
+  "end": 2.205
+ },
+ {
+  "word": "heavy",
+  "start": 2.306,
+  "end": 2.552
+ },
+ {
+  "word": "hidden",
+  "start": 2.611,
+  "end": 2.873
+ },
+ {
+  "word": "block",
+  "start": 2.93,
+  "end": 3.235
+ },
+ {
+  "word": "goes",
+  "start": 3.307,
+  "end": 3.525
+ },
+ {
+  "word": "down.",
+  "start": 3.584,
+  "end": 4.019
+ },
+ {
+  "word": "Just",
+  "start": 5.345,
+  "end": 5.606
+ },
+ {
+  "word": "you",
+  "start": 5.665,
+  "end": 5.766
+ },
+ {
+  "word": "and",
+  "start": 5.824,
+  "end": 5.911
+ },
+ {
+  "word": "your",
+  "start": 5.955,
+  "end": 6.085
+ },
+ {
+  "word": "dog",
+  "start": 6.144,
+  "end": 6.462
+ },
+ {
+  "word": "should",
+  "start": 6.535,
+  "end": 6.768
+ },
+ {
+  "word": "be",
+  "start": 6.811,
+  "end": 6.899
+ },
+ {
+  "word": "easy",
+  "start": 6.971,
+  "end": 7.247
+ },
+ {
+  "word": "to",
+  "start": 7.305,
+  "end": 7.364
+ },
+ {
+  "word": "lift.",
+  "start": 7.45,
+  "end": 7.885
+ },
+ {
+  "word": "But",
+  "start": 9.105,
+  "end": 9.279
+ },
+ {
+  "word": "the",
+  "start": 9.308,
+  "end": 9.395
+ },
+ {
+  "word": "block",
+  "start": 9.439,
+  "end": 9.729
+ },
+ {
+  "word": "is",
+  "start": 9.801,
+  "end": 9.889
+ },
+ {
+  "word": "heavier",
+  "start": 9.975,
+  "end": 10.383
+ },
+ {
+  "word": "than",
+  "start": 10.455,
+  "end": 10.585
+ },
+ {
+  "word": "your",
+  "start": 10.643,
+  "end": 10.803
+ },
+ {
+  "word": "nearly",
+  "start": 10.89,
+  "end": 11.268
+ },
+ {
+  "word": "empty",
+  "start": 11.34,
+  "end": 11.645
+ },
+ {
+  "word": "car,",
+  "start": 11.731,
+  "end": 12.313
+ },
+ {
+  "word": "so",
+  "start": 12.443,
+  "end": 12.588
+ },
+ {
+  "word": "the",
+  "start": 12.66,
+  "end": 12.748
+ },
+ {
+  "word": "motor",
+  "start": 12.805,
+  "end": 13.11
+ },
+ {
+  "word": "mostly",
+  "start": 13.183,
+  "end": 13.56
+ },
+ {
+  "word": "works",
+  "start": 13.633,
+  "end": 13.909
+ },
+ {
+  "word": "as",
+  "start": 13.953,
+  "end": 14.054
+ },
+ {
+  "word": "a",
+  "start": 14.111,
+  "end": 14.14
+ },
+ {
+  "word": "brake.",
+  "start": 14.199,
+  "end": 14.706
+ },
+ {
+  "word": "On",
+  "start": 16.06,
+  "end": 16.205
+ },
+ {
+  "word": "purpose,",
+  "start": 16.277,
+  "end": 16.857
+ },
+ {
+  "word": "the",
+  "start": 17.134,
+  "end": 17.25
+ },
+ {
+  "word": "block",
+  "start": 17.307,
+  "end": 17.599
+ },
+ {
+  "word": "is",
+  "start": 17.671,
+  "end": 17.757
+ },
+ {
+  "word": "usually",
+  "start": 17.845,
+  "end": 18.222
+ },
+ {
+  "word": "the",
+  "start": 18.28,
+  "end": 18.367
+ },
+ {
+  "word": "empty",
+  "start": 18.44,
+  "end": 18.73
+ },
+ {
+  "word": "car's",
+  "start": 18.802,
+  "end": 19.107
+ },
+ {
+  "word": "weight",
+  "start": 19.18,
+  "end": 19.5
+ },
+ {
+  "word": "plus",
+  "start": 19.876,
+  "end": 20.152
+ },
+ {
+  "word": "about",
+  "start": 20.196,
+  "end": 20.414
+ },
+ {
+  "word": "40",
+  "start": 20.501,
+  "end": 20.776
+ },
+ {
+  "word": "to",
+  "start": 20.835,
+  "end": 20.892
+ },
+ {
+  "word": "50",
+  "start": 20.98,
+  "end": 21.255
+ },
+ {
+  "word": "percent",
+  "start": 21.327,
+  "end": 21.734
+ },
+ {
+  "word": "of",
+  "start": 21.764,
+  "end": 21.821
+ },
+ {
+  "word": "a",
+  "start": 21.88,
+  "end": 21.922
+ },
+ {
+  "word": "full",
+  "start": 21.995,
+  "end": 22.242
+ },
+ {
+  "word": "load.",
+  "start": 22.315,
+  "end": 22.851
+ },
+ {
+  "word": "When",
+  "start": 23.69,
+  "end": 23.907
+ },
+ {
+  "word": "the",
+  "start": 23.951,
+  "end": 24.039
+ },
+ {
+  "word": "car",
+  "start": 24.083,
+  "end": 24.27
+ },
+ {
+  "word": "is",
+  "start": 24.314,
+  "end": 24.386
+ },
+ {
+  "word": "partly",
+  "start": 24.459,
+  "end": 24.807
+ },
+ {
+  "word": "full,",
+  "start": 24.895,
+  "end": 25.402
+ },
+ {
+  "word": "the",
+  "start": 25.679,
+  "end": 25.809
+ },
+ {
+  "word": "two",
+  "start": 25.867,
+  "end": 26.055
+ },
+ {
+  "word": "sides",
+  "start": 26.143,
+  "end": 26.549
+ },
+ {
+  "word": "almost",
+  "start": 26.606,
+  "end": 26.94
+ },
+ {
+  "word": "match,",
+  "start": 27.027,
+  "end": 27.622
+ },
+ {
+  "word": "and",
+  "start": 28,
+  "end": 28.275
+ },
+ {
+  "word": "the",
+  "start": 28.334,
+  "end": 28.421
+ },
+ {
+  "word": "motor",
+  "start": 28.479,
+  "end": 28.797
+ },
+ {
+  "word": "only",
+  "start": 28.856,
+  "end": 29.045
+ },
+ {
+  "word": "moves",
+  "start": 29.117,
+  "end": 29.35
+ },
+ {
+  "word": "the",
+  "start": 29.392,
+  "end": 29.48
+ },
+ {
+  "word": "extra",
+  "start": 29.537,
+  "end": 29.857
+ },
+ {
+  "word": "weight.",
+  "start": 29.915,
+  "end": 30.336
+ },
+ {
+  "word": "That",
+  "start": 31.275,
+  "end": 31.542
+ },
+ {
+  "word": "energy-saving",
+  "start": 31.623,
+  "end": 32.478
+ },
+ {
+  "word": "hidden",
+  "start": 32.558,
+  "end": 32.865
+ },
+ {
+  "word": "block",
+  "start": 32.933,
+  "end": 33.293
+ },
+ {
+  "word": "is",
+  "start": 33.374,
+  "end": 33.467
+ },
+ {
+  "word": "the",
+  "start": 33.52,
+  "end": 33.601
+ },
+ {
+  "word": "counterweight.",
+  "start": 33.654,
+  "end": 34.59
+ }
+]

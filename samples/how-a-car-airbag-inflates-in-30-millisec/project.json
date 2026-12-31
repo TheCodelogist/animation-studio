@@ -1,0 +1,64 @@
+{
+ "id": "how-a-car-airbag-inflates-in-30-millisec",
+ "title": "How a car airbag inflates in 30 milliseconds",
+ "topic": "How a car airbag inflates in 30 milliseconds",
+ "style": "photoreal",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Cinematic game-engine realism: dim car cabin at dusk, cool blue window light against a warm amber burn glow, physically based worn leather, brushed metal, coated nylon and glass, soft shadows, 50 mm lens look, shallow focus on close-ups, slow weighty motion, muted colours, light grain.",
+ "setting": "One car interior seen from the side: a crash-test driver in a seatbelt, a steering wheel with an airbag module, the dashboard and the windshield. Inside the module are a sensor chip, a small canister of solid pellets and a folded nylon bag with vent holes. A millisecond counter sits in a corner.",
+ "editNotes": "Open close on the folded bag inside the wheel. Cut wide: the car hits a barrier and the driver lurches forward. Push into the module: the sensor sparks, pellets glow and turn to gas, the bag bursts out by 30 ms. Side view: the driver meets the full bag at 40 ms, vents puff gas, it softens. End on the first close-up.",
+ "created": "2026-12-11T14:45:19.560Z",
+ "stage": "done",
+ "manual": false,
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 5.13,
+   "syncOffset": 0,
+   "len": 2,
+   "name": "Car barrier crash thud",
+   "file": "01.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx2",
+   "t": 9.87,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "Sensor spark click",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx4",
+   "t": 15.8,
+   "syncOffset": 0,
+   "len": 1.5,
+   "name": "Airbag burst whoosh",
+   "file": "04.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 22.66,
+   "syncOffset": 0,
+   "len": 0.9,
+   "name": "Driver hits bag thud",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 25.2,
+   "syncOffset": 0,
+   "len": 2.5,
+   "name": "Vent gas hiss whoosh",
+   "file": "06.wav",
+   "source": "procedural"
+  }
+ ]
+}

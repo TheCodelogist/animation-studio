@@ -1,0 +1,82 @@
+{
+ "id": "how-a-beehive-keeps-itself-cool",
+ "title": "How a beehive keeps itself cool",
+ "topic": "How a beehive keeps itself cool",
+ "style": "hand-painted",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Hand-painted indie look: brush-stroke textures with baked light, chunky wobbly shapes. Warm honey-gold foreground against cool teal-blue sky, deep violet-brown shadows. Painted sun shafts, drifting pollen motes, heat shimmer. Bobbing bees, glowing pulses on water drops.",
+ "setting": "A sunny backyard: a chunky blue dog bowl of water on painted grass, a sleepy floppy-eared dog beside it, a wooden hive box nearby. Inside the hive: golden hexagon comb with pale larvae cells. Round fuzzy bees with oversized wings carry glowing water drops.",
+ "editNotes": "Open on bees landing at the dog's bowl. Follow one to the hive and push in to the comb and larvae. Cut to a dry hive glowing red-hot. Back inside, bees spread water; cool wisps rise as wings fan. Pull out to a stream of bees flying home, ending on the bowl and dog again.",
+ "created": "2026-12-11T15:18:36.791Z",
+ "stage": "done",
+ "manual": false,
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 0.9,
+   "syncOffset": 0,
+   "len": 1.6,
+   "name": "Bees landing",
+   "file": "01.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx3",
+   "t": 12.13,
+   "syncOffset": 0,
+   "len": 0.7,
+   "name": "Heat lamp on click",
+   "file": "03.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx4",
+   "t": 14.8,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "Empty dish pops ping",
+   "file": "04.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 20.9,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "Water drop handed",
+   "file": "06.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx7",
+   "t": 23.1,
+   "syncOffset": 0,
+   "len": 2,
+   "name": "Water evaporates",
+   "file": "07.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx8",
+   "t": 30.2,
+   "syncOffset": 0,
+   "len": 0.9,
+   "name": "Water jug lands",
+   "file": "08.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx9",
+   "t": 33.87,
+   "syncOffset": 0,
+   "len": 1.2,
+   "name": "Dog laps water",
+   "file": "09.wav",
+   "source": "procedural"
+  }
+ ]
+}

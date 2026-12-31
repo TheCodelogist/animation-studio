@@ -1,0 +1,31 @@
+{
+  "format": "short",
+  "loop": "Last shot is the same low patio shot as frame 0: the dog's water bowl with bees on its rim, the dog lying beside it; now the dog lifts its head and drinks.",
+  "allowed_words": ["comb", "hive", "hives", "celsius", "evaporates", "gallon"],
+  "beats": [
+    {"role": "hook", "text": "These bees just found your dog's water bowl. It is for their hive.",
+     "visual": "Low camera at bowl height: a dog's water bowl on a sunny patio, a dozen honey bees on its rim drinking, the dog lying beside it.",
+     "facts": ["F7", "F8"], "replay": null},
+    {"role": "stakes", "text": "The young bees inside do best at about 34 to 36 degrees Celsius.",
+     "visual": "Bees lift off the rim and fly to a hive at the edge of the patio; cut-away of that hive: young bees in the comb cells, a thermometer on the comb reading 35 °C.",
+     "facts": ["F1"], "replay": null},
+    {"role": "problem", "text": "In one test, scientists heated some hives and gave their bees no water.",
+     "visual": "A separate labelled scene, text TEST: the same cut-away hive model under a bright light bulb, no water anywhere near it.",
+     "facts": ["F6"], "replay": null},
+    {"role": "problem", "text": "Those hives reached about 44 degrees Celsius.",
+     "visual": "Same TEST scene: the thermometer on the comb climbs from 35 °C to 44 °C.",
+     "facts": ["F6"], "replay": null},
+    {"role": "solution", "text": "So bees with water spread it on the comb.",
+     "visual": "REPLAY of beat 1, the patio hive cut-away, one change: a bee hands a drop of water to a hive bee, who spreads it in a thin wet layer over the comb.",
+     "facts": ["F5"], "replay": 1},
+    {"role": "mechanism", "text": "The water evaporates, and that cools the nest.",
+     "visual": "Same cut-away: the wet layer thins and faint vapour rises; the thermometer stays at 35 °C.",
+     "facts": ["F5"], "replay": null},
+    {"role": "complication", "text": "On very hot days, one hive may bring home nearly a gallon a day.",
+     "visual": "Wide shot of the patio: a steady line of bees flying between the hive and the bowl; a one-gallon jug appears beside the hive as a size guide.",
+     "facts": ["F9"], "replay": null},
+    {"role": "payoff", "text": "Some of it comes from your dog's bowl.",
+     "visual": "Back to frame 0: the same low patio shot of the bowl with bees on its rim; the dog lifts its head and drinks from the near side.",
+     "facts": ["F7", "F8"], "replay": 0}
+  ]
+}

@@ -1,0 +1,107 @@
+{
+ "format": "short",
+ "method": "mystery",
+ "answer_words": [
+  "gravity",
+  "bends",
+  "light",
+  "gravitational",
+  "lensing"
+ ],
+ "loop": "The girl moves her eraser away from the arch and returns her pencil to the exact position where the opening drawing begins.",
+ "term": "gravitational lensing",
+ "allowed_words": [
+  "disc",
+  "arch",
+  "gravity",
+  "bends",
+  "gravitational",
+  "lensing"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "Why does this girl draw an arch above a black hole?",
+   "visual": "A girl at a desk completes a bright arch on dark paper. Her screen shows a glowing belt around a black shadow with the same arch overhead.",
+   "facts": [
+    "F1",
+    "F7"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "She thinks the arch might be a mistake.",
+   "visual": "The girl lowers an eraser toward the arch and pauses just above the paper. The bright belt remains visible beneath her hand.",
+   "facts": [
+    "F7",
+    "F9"
+   ]
+  },
+  {
+   "role": "clue",
+   "text": "From above, there’s no arch.",
+   "visual": "The camera enters her screen and moves above the black hole. The luminous arch merges into a flat circular disc against the stars.",
+   "facts": [
+    "F9",
+    "F10"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "Maybe hot gas rises above the disc.",
+   "visual": "A side view of the model shows a dotted outline of gas rising from the back of the disc to match the apparent arch. A question mark marks the guess.",
+   "facts": [
+    "F1",
+    "F9"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But the model shows the gas stays flat.",
+   "visual": "Repeat the side view with the actual gas surface visible instead of the dotted guess. The hot gas circles the black hole in a thin flat layer.",
+   "facts": [
+    "F1",
+    "F9"
+   ],
+   "replay": 3
+  },
+  {
+   "role": "clue",
+   "text": "Even the stars seem to move near the shadow.",
+   "visual": "Return to the simulated view. Faint fixed markers show the original star positions as the visible stars shift around the dark shadow.",
+   "facts": [
+    "F6"
+   ]
+  },
+  {
+   "role": "reveal",
+   "text": "The black hole’s gravity bends light.",
+   "visual": "The camera moves beside the black hole. Bright paths from distant stars curve around the dark sphere toward the viewing position.",
+   "facts": [
+    "F5",
+    "F6"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Some light from the far side passes above the black hole toward us.",
+   "visual": "A gold pulse leaves the upper surface of the far side and follows a curved path outside the black hole. The camera returns to the viewing position as the upper arch appears.",
+   "facts": [
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "Her drawing shows an effect called gravitational lensing.",
+   "visual": "Return to the opening desk view. The girl moves her eraser away and completes the arch with her pencil. The drawing matches the glowing belt and curved star field on her screen.",
+   "facts": [
+    "F5",
+    "F6",
+    "F7",
+    "F9"
+   ],
+   "replay": 0
+  }
+ ]
+}

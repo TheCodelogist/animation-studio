@@ -1,0 +1,210 @@
+{
+ "format": "long",
+ "method": "standard",
+ "loop": "Return to the opening camera position as the doors reverse. Fade the visible beams away to match the opening frame exactly.",
+ "term": "light curtain",
+ "allowed_words": [
+  "elevator",
+  "colleague",
+  "infrared",
+  "beam",
+  "beams",
+  "receiver",
+  "controller",
+  "doorway",
+  "curtain",
+  "gap"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "This hand can make the elevator doors open again.",
+   "visual": "At frame zero, a woman in a yellow jacket reaches into the gap between closing elevator doors. The doors immediately reverse. A wide side view shows her whole body and the passengers inside.",
+   "facts": [
+    "F2",
+    "F10"
+   ]
+  },
+  {
+   "role": "flip",
+   "text": "One press calls the elevator for everyone.",
+   "visual": "Cut back to the bright office hall. A man presses the hall button while his coworkers wait beside him. The woman in yellow approaches from the far end of the hall.",
+   "facts": [
+    "F1"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "Their colleague arrives as the doors close.",
+   "visual": "The group enters the elevator. The woman in yellow approaches the narrowing gap, and the man inside turns toward her.",
+   "facts": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "Does someone inside have to press a button?",
+   "visual": "From inside the elevator, bring the button with the outward arrows into focus. The passengers stand clear of the panel. The woman remains visible through the gap.",
+   "facts": [
+    "F8",
+    "F9",
+    "F10",
+    "F12"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "No, the doors can open on their own.",
+   "visual": "Keep the panel and doorway in the same shot. As the woman's hand enters the gap, the doors reverse. The passengers keep their hands away from the panel.",
+   "facts": [
+    "F2",
+    "F8",
+    "F9",
+    "F10"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "How do they sense her hand without touching it?",
+   "visual": "An overhead view pauses at the narrowest gap. Clear space remains between her hand and each metal door edge.",
+   "facts": [
+    "F2",
+    "F8"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "This elevator uses invisible light.",
+   "visual": "The camera moves toward the door edges. A thin red line appears across the gap as a visual representation of the invisible light.",
+   "facts": [
+    "F2",
+    "F4",
+    "F8"
+   ]
+  },
+  {
+   "role": "complication",
+   "text": "How does the light reach different heights?",
+   "visual": "Return to a front view of the doorway just before the hand enters. Follow the woman's raised hand, then tilt down to the floor and back up along the door edge.",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "One strip sends infrared beams.",
+   "visual": "The camera tracks along a narrow strip on the left door edge. Small lights along its length emit red lines across the opening.",
+   "facts": [
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "A receiver across the gap checks each beam.",
+   "visual": "Follow the lines across the gap to a matching vertical strip. Small cells inside the strip glow where the beams arrive.",
+   "facts": [
+    "F3",
+    "F8"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Some go straight across at different heights.",
+   "visual": "Pull back to show horizontal lines across the doorway from near the floor to above the passengers' shoulders.",
+   "facts": [
+    "F5",
+    "F7"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Others cross at an angle.",
+   "visual": "Diagonal lines appear between the horizontal lines. The camera moves slightly sideways to reveal the complete pattern between the strips.",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Her hand blocks one beam.",
+   "visual": "Repeat the front view with the pattern visible. Highlight one beam at the height of her palm and fade the other lines. As her hand enters the gap, the highlighted line stops at her palm.",
+   "facts": [
+    "F2",
+    "F5",
+    "F8"
+   ],
+   "replay": 7
+  },
+  {
+   "role": "mechanism",
+   "text": "Cells in the receiver detect the missing light.",
+   "visual": "Move close to the receiver. The cell waiting for the highlighted beam goes dark as her hand blocks its path.",
+   "facts": [
+    "F8"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "One missing beam can trigger a signal.",
+   "visual": "Isolate a blocked beam and its dark cell. A small electrical switch inside the receiver changes position.",
+   "facts": [
+    "F8",
+    "F9"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "The receiver sends it to the controller.",
+   "visual": "A bright pulse follows a wire from the receiver to a control box above the doors. The box becomes visible through a transparent cover.",
+   "facts": [
+    "F9"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "The controller opens the doors again.",
+   "visual": "The control box lights briefly. The door panels reverse, and the gap widens around the woman's hand.",
+   "facts": [
+    "F10"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "Pressing and holding this button keeps the doors open.",
+   "visual": "Show the man demonstrating how to press and hold the button with the outward arrows. The woman lowers her hand and walks through the fully open doorway.",
+   "facts": [
+    "F12"
+   ]
+  },
+  {
+   "role": "aside",
+   "text": "Never use your hand to stop closing doors.",
+   "visual": "Show the woman approaching the closing doors again in a separate safety demonstration. She keeps her hands beside her body and stops clear of the doorway.",
+   "facts": [
+    "F11"
+   ]
+  },
+  {
+   "role": "aside",
+   "text": "Wait for the next elevator.",
+   "visual": "The woman waits beside the hall button as the doors close completely. She remains safely outside the doorway.",
+   "facts": [
+    "F11"
+   ]
+  },
+  {
+   "role": "name",
+   "text": "Those invisible beams form a light curtain.",
+   "visual": "Return to the opening shot in slow motion. Reveal the complete pattern of beams around the woman's hand as the doors reverse, then fade the lines away to restore the opening frame.",
+   "facts": [
+    "F2",
+    "F4",
+    "F5",
+    "F10"
+   ],
+   "replay": 0
+  }
+ ]
+}

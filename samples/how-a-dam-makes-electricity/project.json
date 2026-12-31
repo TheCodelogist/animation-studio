@@ -1,0 +1,73 @@
+{
+ "id": "how-a-dam-makes-electricity",
+ "title": "How a dam makes electricity",
+ "topic": "How a dam makes electricity",
+ "style": "voxel",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Equal 0.2-unit cubes with baked corner AO and ±5% brightness jitter per cube. Stone-grey dam, snowy grass, dirt layers, translucent blue water cubes, copper-orange wire, warm yellow window accents. Low winter-dusk sun with crisp shadows. Water falls cube by cube and parts snap.",
+ "setting": "Floating voxel valley cut-out: a concrete dam between snowy hills, a reservoir behind it and a river below. A small blocky town sits downstream. The dam's cut face shows the deep intake gate, penstock pipe, turbine, a ring of red magnets inside copper coils and the power line to town.",
+ "editNotes": "Open three-quarter over the dam at dusk as water spills over the top. Town windows go dark and more water spills past the turbine. Push into the cutaway: the gate opens, water drops down the pipe, the turbine and magnets spin. Follow the water into the river, then return to the opening shot with the town lit.",
+ "created": "2026-12-11T15:42:23.495Z",
+ "stage": "done",
+ "manual": false,
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 0.1,
+   "syncOffset": 0,
+   "len": 3,
+   "name": "Water over crest",
+   "file": "01.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx3",
+   "t": 12.7,
+   "syncOffset": 0,
+   "len": 2,
+   "name": "Extra water spills",
+   "file": "03.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx4",
+   "t": 18.8,
+   "syncOffset": 0,
+   "len": 1.2,
+   "name": "Steel gate opens scrape",
+   "file": "04.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 20,
+   "syncOffset": 0,
+   "len": 1.8,
+   "name": "Water down pipe",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx7",
+   "t": 29.4,
+   "syncOffset": 0,
+   "len": 2,
+   "name": "Water joins river",
+   "file": "07.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx8",
+   "t": 32.5,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "Windows light up click",
+   "file": "08.wav",
+   "source": "procedural"
+  }
+ ]
+}

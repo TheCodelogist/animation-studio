@@ -1,0 +1,110 @@
+{
+ "id": "why-the-smaller-team-can-win-a-tug-of-wa",
+ "title": "Why the smaller team can win a tug of war",
+ "topic": "Why a small player can beat a big one in a tug of war: grip on the ground decides",
+ "pasted": true,
+ "style": "block-buddies",
+ "seconds": 30,
+ "format": "shorts",
+ "depth": "lite",
+ "notes": "",
+ "styleNotes": "",
+ "setting": "A sunny blocky school sports day: a green field with one darker, shiny wet patch on Bo's side, a dry side for Pip, a white middle line, a red flag on the rope, plain bunting, block trees and a few buddies watching from low benches.",
+ "editNotes": "Two new characters of our own design. Pip: small, orange hoodie, two short black hair buns, determined. Bo: about 1.6 times her scale, teal tracksuit, short blond hair, very sure of himself but never mean, at the end he laughs at himself and waves to her. They never touch each other, only the rope. Hands stay exactly on the rope in every pull; the rope is straight and tight while they pull. Close-ups on the feet are the heart of the film: Bo's smooth boots slide and leave two streaks on the wet grass, Pip's spikes bite and stay. Show the equal pull with one simple arrow at each end of the rope, same size. The flag starts over the middle line, moves a little to Bo, stops, then crosses to Pip. Start in frame 0 with the watching buddies laughing while Pip lifts the rope.",
+ "created": "2026-12-31T00:04:15.972Z",
+ "stage": "done",
+ "manual": false,
+ "sfx": [
+  {
+   "id": "fx3",
+   "t": 6.7,
+   "eventId": "cup-raise",
+   "syncOffset": 0,
+   "len": 1.4,
+   "name": "trophy chime",
+   "file": "03.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 9,
+   "eventId": "arrows-grow",
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "soft pop",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx7",
+   "t": 16.6,
+   "eventId": "boots-shine",
+   "syncOffset": 0,
+   "len": 1,
+   "name": "sparkle chime",
+   "file": "07.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx8",
+   "t": 18.1,
+   "eventId": "boot-splash",
+   "syncOffset": 0,
+   "len": 0.8,
+   "name": "small water splash",
+   "file": "08.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx9",
+   "t": 20.4,
+   "eventId": "shoe-on",
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "shoe thump",
+   "file": "09.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx10",
+   "t": 21.466666666666665,
+   "eventId": "spikes-shine",
+   "syncOffset": 0,
+   "len": 0.7,
+   "name": "metal clink",
+   "file": "10.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx13",
+   "t": 30.2,
+   "eventId": "boots-slide",
+   "syncOffset": 0,
+   "len": 1.6,
+   "name": "long wet slide",
+   "file": "13.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx14",
+   "t": 32.1,
+   "eventId": "bo-sits",
+   "syncOffset": 0,
+   "len": 1.2,
+   "name": "big water splash",
+   "file": "14.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx15",
+   "t": 33.333333333333336,
+   "eventId": "spike-tap",
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "grass tap",
+   "file": "15.wav",
+   "source": "procedural"
+  }
+ ],
+ "sample": true
+}

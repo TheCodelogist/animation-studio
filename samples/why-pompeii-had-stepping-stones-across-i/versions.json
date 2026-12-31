@@ -1,0 +1,123 @@
+{
+ "current": 1,
+ "list": [
+  {
+   "n": 1,
+   "label": "Scene created",
+   "audio": {
+    "frames": 727,
+    "cues": [
+     {
+      "eventId": "rain-on-tiles",
+      "frame": 0,
+      "name": "light rain on tile roofs",
+      "seconds": 4,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "test-step",
+      "frame": 31,
+      "name": "soft leather sandal scuff",
+      "seconds": 0.7,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "run-along-curb",
+      "frame": 112,
+      "name": "rain flowing down stone gutter",
+      "seconds": 3,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "step-back",
+      "frame": 234,
+      "name": "sandal on paving",
+      "seconds": 0.65,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "drain-opens",
+      "frame": 264,
+      "name": "small drain water gurgle",
+      "seconds": 1.8,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "turn-to-cross",
+      "frame": 318,
+      "name": "quick steps on pavement",
+      "seconds": 1.2,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "first-stone",
+      "frame": 360,
+      "name": "light sandal footstep on stone",
+      "seconds": 0.55,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "middle-stone",
+      "frame": 380,
+      "name": "leather step on stone",
+      "seconds": 0.5,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "last-stone",
+      "frame": 400,
+      "name": "sandal taps rock",
+      "seconds": 0.6,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "approach",
+      "frame": 424,
+      "name": "creaky wooden handcart rolling",
+      "seconds": 2.3,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "pass-gap",
+      "frame": 510,
+      "name": "wooden wheel clacks on cobbles",
+      "seconds": 1.6,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "depart",
+      "frame": 565,
+      "name": "cart rolling away on stone",
+      "seconds": 1.8,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "dry-landing",
+      "frame": 640,
+      "name": "soft dry leather footfall",
+      "seconds": 0.7,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "reach-curb",
+      "frame": 669,
+      "name": "footstep on paving slab",
+      "seconds": 0.62,
+      "syncOffset": 0.045
+     },
+     {
+      "eventId": "return-eaves",
+      "frame": 710,
+      "name": "gentle rain on clay tiles",
+      "seconds": 0.6,
+      "syncOffset": 0.045
+     }
+    ],
+    "silences": []
+   },
+   "duration": 24.233333333333334,
+   "logo": null,
+   "at": "2026-12-20T09:24:16.464Z"
+  }
+ ]
+}

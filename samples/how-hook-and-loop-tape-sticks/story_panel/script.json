@@ -1,0 +1,16 @@
+{
+  "format": "short",
+  "loop": "the last shot is the same jacket cuff on the chair as frame 0, now closed and clean; on replay it lifts open again",
+  "term": "",
+  "allowed_words": ["lint", "cuff"],
+  "beats": [
+    {"role": "hook", "text": "This jacket strap just opened by itself.", "visual": "frame 0: a jacket sleeve on a chair, camera close on the cuff; the cuff strap slowly lifts open by itself, its hook side grey with lint; text WHY?", "facts": ["F11"], "replay": null},
+    {"role": "problem", "text": "Between its hooks, the strap is packed with lint.", "visual": "a microscope circle opens on the hook side: grey lint fibres packed in the spaces between the hooks", "facts": ["F11"], "replay": null},
+    {"role": "problem", "text": "The soft loops do not touch the hooks.", "visual": "inside the circle, the soft loop side presses down and stops on top of the lint; no loop touches a hook", "facts": ["F3", "F11"], "replay": null},
+    {"role": "solution", "text": "So you clean the hooks with a small brush.", "visual": "a small brush moves along the hook side of the cuff; in the circle the lint comes away and the hooks stand free", "facts": ["F11"], "replay": null},
+    {"role": "mechanism", "text": "Now the hooks can catch the soft loops again.", "visual": "REPLAY of beat 2: the same microscope circle, the loop side presses down; one change - no lint, so the hooks go into the loops and catch them", "facts": ["F3", "F11"], "replay": 2},
+    {"role": "complication", "text": "But in the washing machine, an open strap can fill with lint again.", "visual": "the jacket turns in a washing machine with the cuff strap open; lint fibres drift onto the hook side", "facts": ["F11"], "replay": null},
+    {"role": "solution", "text": "So you close the strap before you wash the jacket.", "visual": "two hands press the cuff strap shut and put the jacket into the washing machine", "facts": ["F11"], "replay": null},
+    {"role": "payoff", "text": "Then less lint gets in, and the soft loops can reach the hooks.", "visual": "= frame 0: the same jacket sleeve on the same chair, camera close on the cuff, the strap now closed and clean", "facts": ["F3", "F11"], "replay": 0}
+  ]
+}

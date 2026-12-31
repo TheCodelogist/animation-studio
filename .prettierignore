@@ -1,0 +1,10 @@
+# the agents read these while they build a video: wrapped lines would cost more of the plan every time
+/kit/
+/styles/
+/story/
+# generated or private
+/projects/
+/samples/
+/data/
+*.md
+/package-lock.json

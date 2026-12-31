@@ -1,0 +1,95 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "The girl draws the same line that she erases in the opening frame. The camera returns to the same angle above her map.",
+ "term": "cosmic web",
+ "allowed_words": [
+  "galaxy",
+  "galaxies",
+  "clusters",
+  "telescopes",
+  "strands",
+  "cosmic"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "These four galaxy clusters share a hidden link.",
+   "visual": "A girl moves a digital eraser across her tablet. A pale line disappears between two pairs of luminous galaxy clusters as a spiral rotates beneath her hand.",
+   "facts": [
+    "F9"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "Two clusters sit at each end of it.",
+   "visual": "The girl places her tablet beside a picture of the night sky. The camera moves toward the rotating spiral on her map, with two clusters visible at either end of the erased line.",
+   "facts": [
+    "F9",
+    "F10"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "Look closely at the space between the pairs.",
+   "visual": "The camera drifts away from the spiral toward the distant clusters. A faint guide on the map marks the space between the two pairs.",
+   "facts": [
+    "F9"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But our eyes miss the link.",
+   "visual": "The guide fades. The bright clusters remain separated by an apparently dark stretch of space.",
+   "facts": [
+    "F6"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "On a map, galaxies trace long strands around huge gaps.",
+   "visual": "The girl selects the dot tool. Luminous particles appear at galaxy positions across the map and reveal long strands around broad gaps.",
+   "facts": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "role": "complication",
+   "text": "Those strands also contain dark matter and gas.",
+   "visual": "The camera follows a sparse strand toward the clusters. A faint layer of blue particles appears around the brighter galaxy dots to represent gas.",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "X-ray telescopes reveal hot gas between the clusters.",
+   "visual": "The camera repeats the earlier drift between the clusters. An X-ray data layer now reveals a faint blue band of gas along the missing line.",
+   "facts": [
+    "F9"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "mechanism",
+   "text": "The gas connects them across millions of light-years.",
+   "visual": "The camera travels along the blue gas particles and retreats to reveal the full span between the pairs of clusters.",
+   "facts": [
+    "F9",
+    "F10"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "Together, these strands form the cosmic web.",
+   "visual": "The camera pulls back to reveal a network of luminous particle strands. The strands recede into the tablet. The girl draws the pale line along the gas band and returns her hand to the opening position.",
+   "facts": [
+    "F1",
+    "F5",
+    "F9"
+   ],
+   "replay": 0
+  }
+ ]
+}

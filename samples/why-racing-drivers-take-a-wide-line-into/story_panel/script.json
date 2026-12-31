@@ -1,0 +1,100 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "Return to the opening camera position as the driver moves left before the right turn. Her curved tyre tracks remain visible until the opening frame repeats.",
+ "term": "racing line",
+ "allowed_words": [
+  "tyres",
+  "grip",
+  "bend",
+  "tighter",
+  "gentler",
+  "racing"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "This racing driver moves left to turn right.",
+   "visual": "A blue race car with a visible helmeted driver moves towards the left edge of a flat track. The camera rises to reveal a sharp right bend ahead.",
+   "facts": [
+    "F1"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "That lets her take the bend faster.",
+   "visual": "The camera follows the blue car towards the bend. A speed gauge beside the car holds steady as the inside edge approaches.",
+   "facts": [
+    "F8"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "The inside line has a tighter curve.",
+   "visual": "An amber replay of the same car approaches along the inside edge. A narrow amber curve follows the inside of the bend.",
+   "facts": [
+    "F2",
+    "F3"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But at this speed, her tyres slide.",
+   "visual": "The amber car attempts the tight curve at a speed above its grip limit. Its tyre tracks depart from the planned curve towards the outside. Freeze the car safely on the track.",
+   "facts": [
+    "F6",
+    "F8"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "So she starts wide, passes close to the inside and finishes wide.",
+   "visual": "Replay the approach with the blue car at the same speed. It enters from the left, passes close to the inside edge and returns to the outside. Blue tyre traces preserve its path.",
+   "facts": [
+    "F1",
+    "F2",
+    "F8"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "complication",
+   "text": "But her tyres have the same grip.",
+   "visual": "Place the identical blue and amber cars in separate overhead replays. Match their speed gauges and suspend both cars above their tyre traces just before the amber car slides. Show identical grip limits beside them.",
+   "facts": [
+    "F5",
+    "F6",
+    "F8"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "The extra space gives her a gentler curve.",
+   "visual": "Align the overhead views of the bend. Raise both cars slightly higher to expose the sweeping blue curve beside the tight amber curve.",
+   "facts": [
+    "F2",
+    "F3"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "At the same speed, that curve needs less grip.",
+   "visual": "Draw inward arrows from the tyre contact points towards each curve's centre. The blue arrow is shorter. The amber arrow exceeds its grip limit while the blue arrow stays within its identical limit.",
+   "facts": [
+    "F4",
+    "F5",
+    "F6"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "She can go faster on this racing line.",
+   "visual": "Lower the blue car onto its traces and resume motion. The driver completes the bend at the speed that defeated the tight path. Return to the opening view of her move towards the left edge.",
+   "facts": [
+    "F1",
+    "F8"
+   ],
+   "replay": 0
+  }
+ ]
+}

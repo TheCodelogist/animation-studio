@@ -1,0 +1,8 @@
+This mouse just split into pieces, and there is a tiny camera inside it.
+On a mouse pad, the cursor moves.
+On clear glass, the cursor moves badly, or not at all.
+The camera takes more than 1000 pictures a second and compares each one with the one before.
+Clear glass has almost no marks, so the pictures do not change.
+So we put paper under the mouse.
+But some mice need no paper on glass.
+Their camera sees dust and tiny scratches on the glass.

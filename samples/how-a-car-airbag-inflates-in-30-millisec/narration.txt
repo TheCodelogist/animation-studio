@@ -1,0 +1,7 @@
+The gas in this airbag was a solid a moment ago.
+When the car crashes, the driver keeps moving toward the wheel.
+So a sensor detects the crash and starts a tiny burn.
+Its heat changes a solid into gas, and the bag fills in about 30 milliseconds.
+But the driver can reach the full bag at about 40 milliseconds.
+Small holes allow the gas to escape, so the bag becomes soft.
+The driver stops against gas that was a solid a moment ago.

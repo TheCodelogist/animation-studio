@@ -1,0 +1,73 @@
+{
+ "id": "what-is-inside-a-computer-mouse",
+ "title": "What is inside a computer mouse",
+ "topic": "What is inside a computer mouse",
+ "style": "exploded-view",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Exploded-view product look on a seamless light-grey studio sweep. Matte white plastic, brushed metal and a green circuit board. Soft even studio light, gentle contact shadows. Parts slide apart in tidy steps, with thin leader lines, small sans-serif labels and simple arrows. Slow turntable camera.",
+ "setting": "One studio sweep with a white optical mouse floating at the centre. Its parts are the shell, buttons, scroll wheel, circuit board, red LED, lens and a tiny camera chip. Reusable props: a dark fabric mouse pad, a clear glass sheet, a sheet of paper and a small screen showing a cursor.",
+ "editNotes": "Open on the floating mouse. It splits apart and a label marks the camera chip. Cut to the mouse on the pad while the cursor glides on the screen. Swap in the glass: the cursor jitters and stops. Push in on the camera as frames flash by with compare arrows. The glass frames look identical. Paper slides under the mouse. A second mouse sits on bare glass, and a push-in shows the dust and scratches it sees. End back on the first exploded shot.",
+ "created": "2026-12-11T12:42:13.004Z",
+ "stage": "done",
+ "manual": false,
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 1.2,
+   "syncOffset": 0,
+   "len": 1.6,
+   "name": "mouse splits apart snap",
+   "file": "01.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx2",
+   "t": 6.65,
+   "syncOffset": 0,
+   "len": 1.5,
+   "name": "mouse on pad scrape",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx3",
+   "t": 8.7,
+   "syncOffset": 0,
+   "len": 0.9,
+   "name": "glass slides in scrape",
+   "file": "03.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 20.05,
+   "syncOffset": 0,
+   "len": 0.8,
+   "name": "glass replaces pad scrape",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 25.5,
+   "syncOffset": 0,
+   "len": 0.9,
+   "name": "paper slides under scrape",
+   "file": "06.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx7",
+   "t": 27.7,
+   "syncOffset": 0,
+   "len": 1.5,
+   "name": "mouse on glass scrape",
+   "file": "07.wav",
+   "source": "procedural"
+  }
+ ]
+}

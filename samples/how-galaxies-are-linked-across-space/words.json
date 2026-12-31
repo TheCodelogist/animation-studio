@@ -1,0 +1,357 @@
+[
+ {
+  "word": "These",
+  "start": 0.04,
+  "end": 0.314
+ },
+ {
+  "word": "four",
+  "start": 0.345,
+  "end": 0.58
+ },
+ {
+  "word": "galaxy",
+  "start": 0.606,
+  "end": 0.92
+ },
+ {
+  "word": "clusters",
+  "start": 0.955,
+  "end": 1.347
+ },
+ {
+  "word": "share",
+  "start": 1.391,
+  "end": 1.665
+ },
+ {
+  "word": "a",
+  "start": 1.696,
+  "end": 1.813
+ },
+ {
+  "word": "hidden",
+  "start": 1.826,
+  "end": 2.14
+ },
+ {
+  "word": "link.",
+  "start": 2.175,
+  "end": 2.449
+ },
+ {
+  "word": "Two",
+  "start": 2.7,
+  "end": 2.872
+ },
+ {
+  "word": "clusters",
+  "start": 2.891,
+  "end": 3.234
+ },
+ {
+  "word": "sit",
+  "start": 3.272,
+  "end": 3.444
+ },
+ {
+  "word": "at",
+  "start": 3.463,
+  "end": 3.6
+ },
+ {
+  "word": "each",
+  "start": 3.616,
+  "end": 3.822
+ },
+ {
+  "word": "end",
+  "start": 3.845,
+  "end": 4.016
+ },
+ {
+  "word": "of",
+  "start": 4.035,
+  "end": 4.173
+ },
+ {
+  "word": "it.",
+  "start": 4.188,
+  "end": 4.36
+ },
+ {
+  "word": "Look",
+  "start": 4.589,
+  "end": 4.821
+ },
+ {
+  "word": "closely",
+  "start": 4.847,
+  "end": 5.196
+ },
+ {
+  "word": "at",
+  "start": 5.235,
+  "end": 5.39
+ },
+ {
+  "word": "the",
+  "start": 5.407,
+  "end": 5.601
+ },
+ {
+  "word": "space",
+  "start": 5.623,
+  "end": 5.894
+ },
+ {
+  "word": "between",
+  "start": 5.924,
+  "end": 6.273
+ },
+ {
+  "word": "the",
+  "start": 6.312,
+  "end": 6.506
+ },
+ {
+  "word": "pairs.",
+  "start": 6.528,
+  "end": 6.838
+ },
+ {
+  "word": "But",
+  "start": 7.092,
+  "end": 7.241
+ },
+ {
+  "word": "our",
+  "start": 7.257,
+  "end": 7.405
+ },
+ {
+  "word": "eyes",
+  "start": 7.422,
+  "end": 7.6
+ },
+ {
+  "word": "miss",
+  "start": 7.62,
+  "end": 7.797
+ },
+ {
+  "word": "the",
+  "start": 7.817,
+  "end": 7.965
+ },
+ {
+  "word": "link.",
+  "start": 7.982,
+  "end": 8.19
+ },
+ {
+  "word": "On",
+  "start": 8.433,
+  "end": 8.625
+ },
+ {
+  "word": "a",
+  "start": 8.646,
+  "end": 8.791
+ },
+ {
+  "word": "map,",
+  "start": 8.807,
+  "end": 8.99
+ },
+ {
+  "word": "galaxies",
+  "start": 9.017,
+  "end": 9.499
+ },
+ {
+  "word": "trace",
+  "start": 9.552,
+  "end": 9.889
+ },
+ {
+  "word": "long",
+  "start": 9.926,
+  "end": 10.215
+ },
+ {
+  "word": "strands",
+  "start": 10.247,
+  "end": 10.68
+ },
+ {
+  "word": "around",
+  "start": 10.728,
+  "end": 11.113
+ },
+ {
+  "word": "huge",
+  "start": 11.155,
+  "end": 11.444
+ },
+ {
+  "word": "gaps.",
+  "start": 11.476,
+  "end": 11.813
+ },
+ {
+  "word": "Those",
+  "start": 12.05,
+  "end": 12.342
+ },
+ {
+  "word": "strands",
+  "start": 12.374,
+  "end": 12.749
+ },
+ {
+  "word": "also",
+  "start": 12.791,
+  "end": 13.041
+ },
+ {
+  "word": "contain",
+  "start": 13.069,
+  "end": 13.444
+ },
+ {
+  "word": "dark",
+  "start": 13.486,
+  "end": 13.736
+ },
+ {
+  "word": "matter",
+  "start": 13.764,
+  "end": 14.097
+ },
+ {
+  "word": "and",
+  "start": 14.134,
+  "end": 14.342
+ },
+ {
+  "word": "gas.",
+  "start": 14.366,
+  "end": 14.616
+ },
+ {
+  "word": "X-ray",
+  "start": 14.853,
+  "end": 15.179
+ },
+ {
+  "word": "telescopes",
+  "start": 15.215,
+  "end": 15.774
+ },
+ {
+  "word": "reveal",
+  "start": 15.836,
+  "end": 16.208
+ },
+ {
+  "word": "hot",
+  "start": 16.25,
+  "end": 16.482
+ },
+ {
+  "word": "gas",
+  "start": 16.508,
+  "end": 16.741
+ },
+ {
+  "word": "between",
+  "start": 16.767,
+  "end": 17.186
+ },
+ {
+  "word": "the",
+  "start": 17.232,
+  "end": 17.465
+ },
+ {
+  "word": "clusters.",
+  "start": 17.491,
+  "end": 18.003
+ },
+ {
+  "word": "The",
+  "start": 18.269,
+  "end": 18.467
+ },
+ {
+  "word": "gas",
+  "start": 18.489,
+  "end": 18.687
+ },
+ {
+  "word": "connects",
+  "start": 18.709,
+  "end": 19.105
+ },
+ {
+  "word": "them",
+  "start": 19.149,
+  "end": 19.387
+ },
+ {
+  "word": "across",
+  "start": 19.413,
+  "end": 19.73
+ },
+ {
+  "word": "millions",
+  "start": 19.765,
+  "end": 20.161
+ },
+ {
+  "word": "of",
+  "start": 20.205,
+  "end": 20.364
+ },
+ {
+  "word": "light-years.",
+  "start": 20.381,
+  "end": 20.936
+ },
+ {
+  "word": "Together,",
+  "start": 21.207,
+  "end": 21.681
+ },
+ {
+  "word": "these",
+  "start": 21.73,
+  "end": 21.975
+ },
+ {
+  "word": "strands",
+  "start": 22.009,
+  "end": 22.397
+ },
+ {
+  "word": "form",
+  "start": 22.44,
+  "end": 22.698
+ },
+ {
+  "word": "the",
+  "start": 22.727,
+  "end": 22.942
+ },
+ {
+  "word": "cosmic",
+  "start": 22.966,
+  "end": 23.311
+ },
+ {
+  "word": "web.",
+  "start": 23.349,
+  "end": 23.607
+ }
+]

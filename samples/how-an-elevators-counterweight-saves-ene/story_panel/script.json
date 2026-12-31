@@ -1,0 +1,12 @@
+{"format": "short",
+ "loop": "the last shot is the frame 0 cut-away again: car rising, grey block going down on the other end of the ropes, now with the dog and owner inside",
+ "term": "counterweight",
+ "allowed_words": ["counterweight", "elevator"],
+ "beats": [
+  {"role": "hook", "text": "In this elevator, when you go up, a heavy hidden block goes down.", "visual": "cut-away brick elevator shaft, side view: a car rises while a large grey block goes down on the other end of the same ropes; on-screen text SOMETHING HEAVY", "facts": ["F1"]},
+  {"role": "naive", "text": "Just you and your dog should be easy to lift.", "visual": "inside the car from behind: a brick owner and dog ride up; a wall meter beside the car is labelled LIGHT LOAD", "facts": ["F7"]},
+  {"role": "problem", "text": "But the block is heavier than your nearly empty car, so the motor mostly works as a brake.", "visual": "pull back to the roof: the motor wheel turns slowly, a red arrow on the block side shows the motor braking it; the wall meter climbs (labelled demonstration)", "facts": ["F2", "F5"]},
+  {"role": "solution", "text": "On purpose, the block is usually the empty car's weight plus about 40 to 50 percent of a full load.", "visual": "the empty car and the grey block on a brick balance scale: the block side holds the car plus a stack of brick passengers about half the car's limit", "facts": ["F2"]},
+  {"role": "mechanism", "text": "When the car is partly full, the two sides almost match, and the motor only moves the extra weight.", "visual": "REPLAY of beat 1, one change: the same car rides up partly full of brick riders; car and block level, the motor wheel turns easily, the wall meter barely moves", "facts": ["F3"], "replay": 1},
+  {"role": "name", "text": "That energy-saving hidden block is the counterweight.", "visual": "= frame 0: same cut-away shot, the owner and dog ride up while the grey block goes down on the other end of the ropes", "facts": ["F1", "F4"], "replay": 0}
+ ]}

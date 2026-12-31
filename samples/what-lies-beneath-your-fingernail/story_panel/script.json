@@ -1,0 +1,99 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "The clippers close on the white tip again from the opening camera angle. The loose piece follows the same path as in frame 0.",
+ "term": "nail bed",
+ "allowed_words": [
+  "fingernail",
+  "clippers",
+  "fingertip",
+  "vessels"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "Why can you clip the white tip without drawing blood?",
+   "visual": "A curved white piece falls from closed steel clippers on a person's index finger. The camera moves toward the pink surface beside the cut.",
+   "facts": [
+    "F1",
+    "F9"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "Blood gives your fingernail its pink color.",
+   "visual": "The smooth nail plate rises vertically from the anatomical model. A thin pink layer lifts next and holds above a field of tiny red vessel loops.",
+   "facts": [
+    "F7",
+    "F8",
+    "F9"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "Do the blood vessels reach the white tip?",
+   "visual": "The camera turns to a side view of the separated layers. A translucent outline projects the vessel loops beneath the white tip as a possible continuation.",
+   "facts": [
+    "F1",
+    "F9"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "No. The tissue around them ends before the tip.",
+   "visual": "The projected loops fade from the same side view. The actual pink layer and red loops stop together beneath the nail, leaving an open gap under the tip.",
+   "facts": [
+    "F1",
+    "F7",
+    "F9"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "solution",
+   "text": "So you clip only the part with air below.",
+   "visual": "The layers settle into place. In side section, the lower blade enters the air gap and the blades close beyond the pink tissue.",
+   "facts": [
+    "F1"
+   ]
+  },
+  {
+   "role": "complication",
+   "text": "But the white tip returns.",
+   "visual": "The clippers withdraw. In accelerated time, a narrow white edge appears again beyond the end of the pink tissue.",
+   "facts": [
+    "F2",
+    "F5",
+    "F6"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "New nail grows from the base toward your fingertip.",
+   "visual": "The skin fold at the base lifts on the model. Fresh nail material forms there and the plate advances with the surface of the tissue beneath it.",
+   "facts": [
+    "F3",
+    "F5",
+    "F6"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Air beneath the tip makes it look white.",
+   "visual": "The camera follows the advancing plate past the pink tissue. Light rays bend at the exposed underside, and the projecting edge appears white.",
+   "facts": [
+    "F2"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "The tissue you leave alone is your nail bed.",
+   "visual": "The pink layer holds briefly in side section. The camera returns to the opening view of the same hand as the clippers close on the white tip and the piece falls.",
+   "facts": [
+    "F1",
+    "F7"
+   ],
+   "replay": 0
+  }
+ ]
+}

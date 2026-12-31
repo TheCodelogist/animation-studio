@@ -1,0 +1,99 @@
+{
+ "id": "how-hannibal-surrounded-the-romans-at-ca",
+ "title": "How Hannibal surrounded the Romans at Cannae",
+ "topic": "How Hannibal surrounded the Romans at Cannae",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-crescent-board"
+ },
+ "style": "newgen-crescent-board",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Battle Counters in three.js. Painted ranks slide over grainy paper in shallow relief. Low side light, crisp ink borders, serif labels. Pan overhead, time moves to speech and hold each result. Use #E5CB99, #9F192C, #184C98, #F5C765, #FFF4D7, #488F91, #312016.",
+ "setting": "One parchment map of Cannae beside the Aufidus River. Red Roman counters face Hannibal’s curved blue center and teal African wings. Horse symbols mark both sides’ riders. Fine ink lines trace the river and battlefield.",
+ "editNotes": "Open overhead as Rome advances. Push in on packed rows bending Hannibal’s center back. Hold the African wings still. Cut wider as they turn inward. Pan to fleeing Roman riders, then follow Hannibal’s riders closing the rear. Return to the opening view and hold the ring.",
+ "created": "2026-12-20T03:31:10.494Z",
+ "stage": "done",
+ "stale": {
+  "video": false,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 0.6799999999999999,
+   "eventId": "advance",
+   "syncOffset": 0.32,
+   "len": 0.98,
+   "name": "wood pieces slide on paper",
+   "file": "01.wav",
+   "source": "procedural",
+   "lufs": -25.62
+  },
+  {
+   "id": "fx4",
+   "t": 6.8133333333333335,
+   "eventId": "bow-reverses",
+   "syncOffset": 0.62,
+   "len": 1.62,
+   "name": "low wood scrape",
+   "file": "04.wav",
+   "source": "procedural",
+   "lufs": -27.24
+  },
+  {
+   "id": "fx5",
+   "t": 11.27,
+   "eventId": "into-gap",
+   "syncOffset": 0.73,
+   "len": 1.72,
+   "name": "many counters sliding",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -27.77
+  },
+  {
+   "id": "fx10",
+   "t": 21.006666666666668,
+   "eventId": "rear-impact",
+   "syncOffset": 0.06,
+   "len": 0.92,
+   "name": "solid wooden thud",
+   "file": "10.wav",
+   "source": "procedural",
+   "lufs": -33.67
+  },
+  {
+   "id": "fx11",
+   "t": 22.911655328798183,
+   "eventId": "encircle",
+   "syncOffset": 0.055011337868480725,
+   "len": 1.8,
+   "name": "deep drum hit",
+   "file": "11.wav",
+   "source": "procedural",
+   "lufs": -33.92
+  },
+  {
+   "id": "fx12",
+   "t": 24.05,
+   "eventId": "packed",
+   "syncOffset": 0.05,
+   "len": 0.59,
+   "name": "soft wood click",
+   "file": "12.wav",
+   "source": "procedural",
+   "lufs": -31.55
+  }
+ ],
+ "sample": true
+}

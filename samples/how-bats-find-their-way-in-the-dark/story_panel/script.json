@@ -1,0 +1,28 @@
+{
+  "format": "short",
+  "loop": "last shot is the frame-0 porch: same chair, same lamp, the bat changes direction a hand-width from her head again and she stays calm",
+  "allowed_words": ["flew", "moth"],
+  "beats": [
+    {"role": "hook", "text": "This bat just flew toward her head, and changed direction.",
+     "visual": "Night, back porch under one lamp; woman in a chair in silhouette, side view; a bat flies straight toward her head and changes direction a hand-width from her hair. Text: TOO CLOSE",
+     "facts": ["F3"], "replay": null},
+    {"role": "flip", "text": "It was hunting the moth at her lamp.",
+     "visual": "Same porch shot slowed down: the bat passes her hair and snaps the moth circling the lamp above her",
+     "facts": ["F3"], "replay": 0},
+    {"role": "naive", "text": "People say bats are blind, but even bats that can't see avoid things.",
+     "visual": "Close side view of the bat silhouette against the lamp glow, its small eye visible; text BLIND? appears, then is crossed out",
+     "facts": ["F1", "F2", "F10"], "replay": null},
+    {"role": "solution", "text": "So it makes short sounds, mostly too high in pitch for her to hear, and listens to the echo.",
+     "visual": "REPLAY of beat 0 with one change: rings go out from the bat, small rings come back from the moth, labelled 'sound shown'; the woman does not move",
+     "facts": ["F3", "F4"], "replay": 0},
+    {"role": "complication", "text": "But how far away is the moth?",
+     "visual": "Freeze on the bat and the moth near the lamp, a dotted line between them with a '?' on it",
+     "facts": ["F5"], "replay": null},
+    {"role": "mechanism", "text": "The longer the echo takes to return, the further away the moth is.",
+     "visual": "Two passes side by side in the same porch: a moth far from the bat, its returning ring arrives late; a moth close to the bat, its ring arrives early",
+     "facts": ["F5"], "replay": null},
+    {"role": "payoff", "text": "Her head made an echo too, so the bat changed direction.",
+     "visual": "= frame 0: same porch side view, a ring returns from her head, the bat changes direction a hand-width from her hair; she stays calm in the chair",
+     "facts": ["F3", "F10"], "replay": 0}
+  ]
+}

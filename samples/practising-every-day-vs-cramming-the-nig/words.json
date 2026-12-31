@@ -1,0 +1,457 @@
+[
+ {
+  "word": "Your",
+  "start": 0.1,
+  "end": 0.4
+ },
+ {
+  "word": "exam",
+  "start": 0.46,
+  "end": 0.76
+ },
+ {
+  "word": "is",
+  "start": 0.82,
+  "end": 1.03
+ },
+ {
+  "word": "tomorrow,",
+  "start": 1.09,
+  "end": 1.615
+ },
+ {
+  "word": "and",
+  "start": 1.765,
+  "end": 2.02
+ },
+ {
+  "word": "you're",
+  "start": 2.08,
+  "end": 2.47
+ },
+ {
+  "word": "only",
+  "start": 2.53,
+  "end": 2.83
+ },
+ {
+  "word": "now",
+  "start": 2.89,
+  "end": 3.145
+ },
+ {
+  "word": "opening",
+  "start": 3.205,
+  "end": 3.64
+ },
+ {
+  "word": "your",
+  "start": 3.7,
+  "end": 4
+ },
+ {
+  "word": "notes.",
+  "start": 4.06,
+  "end": 4.45
+ },
+ {
+  "word": "On",
+  "start": 4.85,
+  "end": 5.06
+ },
+ {
+  "word": "top,",
+  "start": 5.12,
+  "end": 5.42
+ },
+ {
+  "word": "you",
+  "start": 5.57,
+  "end": 5.825
+ },
+ {
+  "word": "study",
+  "start": 5.885,
+  "end": 6.23
+ },
+ {
+  "word": "all",
+  "start": 6.29,
+  "end": 6.545
+ },
+ {
+  "word": "night.",
+  "start": 6.605,
+  "end": 6.995
+ },
+ {
+  "word": "Below,",
+  "start": 7.395,
+  "end": 7.785
+ },
+ {
+  "word": "a",
+  "start": 7.935,
+  "end": 8.1
+ },
+ {
+  "word": "friend",
+  "start": 8.16,
+  "end": 8.55
+ },
+ {
+  "word": "went",
+  "start": 8.61,
+  "end": 8.91
+ },
+ {
+  "word": "through",
+  "start": 8.97,
+  "end": 9.405
+ },
+ {
+  "word": "the",
+  "start": 9.465,
+  "end": 9.72
+ },
+ {
+  "word": "same",
+  "start": 9.78,
+  "end": 10.08
+ },
+ {
+  "word": "cards",
+  "start": 10.14,
+  "end": 10.485
+ },
+ {
+  "word": "a",
+  "start": 10.545,
+  "end": 10.71
+ },
+ {
+  "word": "little",
+  "start": 10.77,
+  "end": 11.16
+ },
+ {
+  "word": "each",
+  "start": 11.22,
+  "end": 11.52
+ },
+ {
+  "word": "day.",
+  "start": 11.58,
+  "end": 11.88
+ },
+ {
+  "word": "In",
+  "start": 12.28,
+  "end": 12.49
+ },
+ {
+  "word": "one",
+  "start": 12.55,
+  "end": 12.805
+ },
+ {
+  "word": "study,",
+  "start": 12.865,
+  "end": 13.255
+ },
+ {
+  "word": "after",
+  "start": 13.405,
+  "end": 13.75
+ },
+ {
+  "word": "a",
+  "start": 13.81,
+  "end": 13.975
+ },
+ {
+  "word": "night",
+  "start": 14.035,
+  "end": 14.38
+ },
+ {
+  "word": "without",
+  "start": 14.44,
+  "end": 14.875
+ },
+ {
+  "word": "sleep,",
+  "start": 14.935,
+  "end": 15.325
+ },
+ {
+  "word": "people",
+  "start": 15.475,
+  "end": 15.865
+ },
+ {
+  "word": "remembered",
+  "start": 15.925,
+  "end": 16.495
+ },
+ {
+  "word": "newly",
+  "start": 16.555,
+  "end": 16.9
+ },
+ {
+  "word": "learned",
+  "start": 16.96,
+  "end": 17.395
+ },
+ {
+  "word": "things",
+  "start": 17.455,
+  "end": 17.845
+ },
+ {
+  "word": "worse.",
+  "start": 17.905,
+  "end": 18.295
+ },
+ {
+  "word": "In",
+  "start": 18.695,
+  "end": 18.905
+ },
+ {
+  "word": "experiments,",
+  "start": 18.965,
+  "end": 19.625
+ },
+ {
+  "word": "over",
+  "start": 19.775,
+  "end": 20.075
+ },
+ {
+  "word": "80",
+  "start": 20.135,
+  "end": 20.345
+ },
+ {
+  "word": "percent",
+  "start": 20.405,
+  "end": 20.84
+ },
+ {
+  "word": "felt",
+  "start": 20.9,
+  "end": 21.2
+ },
+ {
+  "word": "studying",
+  "start": 21.26,
+  "end": 21.74
+ },
+ {
+  "word": "all",
+  "start": 21.8,
+  "end": 22.055
+ },
+ {
+  "word": "at",
+  "start": 22.115,
+  "end": 22.325
+ },
+ {
+  "word": "once",
+  "start": 22.385,
+  "end": 22.685
+ },
+ {
+  "word": "worked",
+  "start": 22.745,
+  "end": 23.135
+ },
+ {
+  "word": "as",
+  "start": 23.195,
+  "end": 23.405
+ },
+ {
+  "word": "well",
+  "start": 23.465,
+  "end": 23.765
+ },
+ {
+  "word": "or",
+  "start": 23.825,
+  "end": 24.035
+ },
+ {
+  "word": "better.",
+  "start": 24.095,
+  "end": 24.53
+ },
+ {
+  "word": "Only",
+  "start": 24.93,
+  "end": 25.23
+ },
+ {
+  "word": "15",
+  "start": 25.29,
+  "end": 25.5
+ },
+ {
+  "word": "percent",
+  "start": 25.56,
+  "end": 25.995
+ },
+ {
+  "word": "actually",
+  "start": 26.055,
+  "end": 26.535
+ },
+ {
+  "word": "did",
+  "start": 26.595,
+  "end": 26.85
+ },
+ {
+  "word": "better",
+  "start": 26.91,
+  "end": 27.3
+ },
+ {
+  "word": "with",
+  "start": 27.36,
+  "end": 27.66
+ },
+ {
+  "word": "it.",
+  "start": 27.72,
+  "end": 27.975
+ },
+ {
+  "word": "Spreading",
+  "start": 28.375,
+  "end": 28.9
+ },
+ {
+  "word": "the",
+  "start": 28.96,
+  "end": 29.215
+ },
+ {
+  "word": "same",
+  "start": 29.275,
+  "end": 29.575
+ },
+ {
+  "word": "cards",
+  "start": 29.635,
+  "end": 29.98
+ },
+ {
+  "word": "over",
+  "start": 30.04,
+  "end": 30.34
+ },
+ {
+  "word": "several",
+  "start": 30.4,
+  "end": 30.835
+ },
+ {
+  "word": "days",
+  "start": 30.895,
+  "end": 31.195
+ },
+ {
+  "word": "worked",
+  "start": 31.255,
+  "end": 31.645
+ },
+ {
+  "word": "better.",
+  "start": 31.705,
+  "end": 32.14
+ },
+ {
+  "word": "But",
+  "start": 32.54,
+  "end": 32.795
+ },
+ {
+  "word": "you",
+  "start": 32.855,
+  "end": 33.11
+ },
+ {
+  "word": "have",
+  "start": 33.17,
+  "end": 33.47
+ },
+ {
+  "word": "one",
+  "start": 33.53,
+  "end": 33.785
+ },
+ {
+  "word": "night.",
+  "start": 33.845,
+  "end": 34.235
+ },
+ {
+  "word": "So",
+  "start": 34.635,
+  "end": 34.845
+ },
+ {
+  "word": "next",
+  "start": 34.905,
+  "end": 35.205
+ },
+ {
+  "word": "time,",
+  "start": 35.265,
+  "end": 35.61
+ },
+ {
+  "word": "start",
+  "start": 35.76,
+  "end": 36.105
+ },
+ {
+  "word": "days",
+  "start": 36.165,
+  "end": 36.465
+ },
+ {
+  "word": "earlier,",
+  "start": 36.525,
+  "end": 37.005
+ },
+ {
+  "word": "and",
+  "start": 37.155,
+  "end": 37.41
+ },
+ {
+  "word": "be",
+  "start": 37.47,
+  "end": 37.68
+ },
+ {
+  "word": "the",
+  "start": 37.74,
+  "end": 37.995
+ },
+ {
+  "word": "one",
+  "start": 38.055,
+  "end": 38.31
+ },
+ {
+  "word": "below.",
+  "start": 38.37,
+  "end": 38.76
+ }
+]

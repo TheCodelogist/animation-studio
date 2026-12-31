@@ -1,0 +1,29 @@
+{
+ "format": "short",
+ "loop": "Last shot uses the frame-0 camera: the same dog on the same boat roof, now awake and level with the upper canal; replaying cuts back to it sleeping at the bottom of the lock.",
+ "term": "",
+ "allowed_words": ["canal"],
+ "beats": [
+  {"role": "hook", "text": "This dog is sleeping at the bottom of a lock. Soon it will be about two metres higher.",
+   "visual": "A dog sleeping on a narrowboat roof at the bottom of a deep lock, wet stone walls high above it, gates shut at both ends.",
+   "facts": ["F2", "F9"], "replay": null},
+  {"role": "problem", "text": "The engine is off, and the lock has no pump.",
+   "visual": "Close on the still engine at the back of the boat, then a slow pan along bare stone walls and wooden gates: no pump, no machine.",
+   "facts": ["F4"], "replay": null},
+  {"role": "solution", "text": "So the owner turns a handle at the top end of the lock.",
+   "visual": "The owner, standing on the lockside and seen from behind, turns a handle at the upper end of the lock; a flat panel lifts under the water.",
+   "facts": ["F1", "F7"], "replay": null},
+  {"role": "mechanism", "text": "Water from the higher canal flows in, and the boat rises.",
+   "visual": "Side cut-away of the lock: water runs from the upper canal through the opening into the chamber; the water line climbs the walls and the boat with the sleeping dog rises on it.",
+   "facts": ["F3", "F4", "F7"], "replay": null},
+  {"role": "complication", "text": "But the higher water pushes the top gates shut.",
+   "visual": "Arrows on the upper side press the two top gates together, labelled SHOWN EXAGGERATED; the arrows shrink as the levels get closer.",
+   "facts": ["F8"], "replay": null},
+  {"role": "solution", "text": "When both water levels are the same, the owner opens the gates.",
+   "visual": "Water inside and outside the top gates is level; the owner, on the lockside, pushes the long wooden beam and the gates swing open.",
+   "facts": ["F5"], "replay": null},
+  {"role": "payoff", "text": "The dog wakes, about two metres higher.",
+   "visual": "= frame 0 camera: the dog on the same roof lifts its head, now level with the upper canal ahead.",
+   "facts": ["F9"], "replay": 0}
+ ]
+}

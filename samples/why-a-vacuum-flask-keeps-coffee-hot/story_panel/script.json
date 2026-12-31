@@ -1,0 +1,29 @@
+{
+ "format": "short",
+ "loop": "Last shot is the same kitchen counter at counter height in the thermal view, as in frame 0: the two identical flasks side by side, coffee orange, juice blue, the lunch box behind them; one change: the plain cup beside them has faded to the colour of the room.",
+ "term": "",
+ "allowed_words": ["shiny", "juice"],
+ "beats": [
+  {"role": "hook", "text": "Hot coffee and cold juice were poured into two of the same bottle.",
+   "visual": "@0.0 s Thermal view of a kitchen counter at counter height: two identical flasks, still open, one just filled with steaming orange coffee, one with blue cold juice; a lunch box behind them; a parent's hands set the coffee pot down at the edge of the frame. Text on screen: HOT OR COLD?",
+   "facts": ["F11"], "replay": null},
+  {"role": "problem", "text": "Heat leaves a normal cup through its walls and its open top.",
+   "visual": "Same counter: a plain cup of coffee beside the two flasks. Thermal cut-away of the cup: orange heat arrows pass through its solid wall into the room air and rise from the open top; the coffee fades from orange toward the colour of the room.",
+   "facts": ["F7"], "replay": null},
+  {"role": "solution", "text": "This bottle has two walls, with almost no air between them.",
+   "visual": "Cut-away of the coffee flask: inner and outer wall joined only at the neck; a few air dots in the gap are drawn out until the gap is almost empty.",
+   "facts": ["F1", "F2"], "replay": null},
+  {"role": "mechanism", "text": "So almost no heat moves through it by touch or by moving air.",
+   "visual": "Split cut-away of both flasks: orange heat arrows from the coffee stop at the gap; orange heat arrows from the room air stop at the gap of the juice flask.",
+   "facts": ["F2", "F3", "F11"], "replay": 2},
+  {"role": "complication", "text": "But heat can also move through empty space as invisible light.",
+   "visual": "Same coffee-flask cut-away: thin red wavy rays leave the hot inner wall and cross the empty gap toward the outer wall.",
+   "facts": ["F4"], "replay": null},
+  {"role": "mechanism", "text": "The shiny walls reflect most of this light back inside.",
+   "visual": "The walls facing the gap turn mirror-bright; most red rays bounce back toward the coffee, a few pass through.",
+   "facts": ["F4"], "replay": null},
+  {"role": "payoff", "text": "So the coffee stays hot, and the juice stays cold.",
+   "visual": "= frame 0: the same kitchen counter at counter height in the thermal view, the two flasks side by side, coffee orange, juice blue; the plain cup beside them has faded to the colour of the room.",
+   "facts": ["F11", "F9"], "replay": 0}
+ ]
+}

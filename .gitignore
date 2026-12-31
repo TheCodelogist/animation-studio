@@ -1,0 +1,23 @@
+node_modules/
+node_modules
+.next/
+# what the user makes. The ready-made animations are in samples/ (code and text only: no sound, no pictures of a render, no video)
+/projects/
+# never a video file, anywhere in the repo
+*.mp4
+*.mov
+*.webm
+*.m4v
+*.mkv
+settings.local.json
+*.log
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# the app database (settings, costs), the logo and the copies of saved styles: private data
+data/
+
+# local settings
+.env*.local
+
+.DS_Store

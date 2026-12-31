@@ -1,0 +1,6 @@
+In this elevator, when you go up, a heavy hidden block goes down.
+Just you and your dog should be easy to lift.
+But the block is heavier than your nearly empty car, so the motor mostly works as a brake.
+On purpose, the block is usually the empty car's weight plus about 40 to 50 percent of a full load.
+When the car is partly full, the two sides almost match, and the motor only moves the extra weight.
+That energy-saving hidden block is the counterweight.

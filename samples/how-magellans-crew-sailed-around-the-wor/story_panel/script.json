@@ -1,0 +1,116 @@
+{
+ "format": "short",
+ "method": "journey",
+ "answer_words": [
+  "return",
+  "starting",
+  "port",
+  "world"
+ ],
+ "loop": "The completed route fades into the engraved map of Spain. The ship turns toward the sea and the opening fleet appears beside it.",
+ "term": "around the world",
+ "allowed_words": [
+  "Magellan",
+  "Elcano",
+  "Pacific",
+  "Spice",
+  "leak",
+  "eighteen"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "How far west can this ship sail?",
+   "visual": "An engraved wooden ship leaves the Spanish coast at frame zero. A gold outline marks Victoria among the ships. Sailors stand along its rail.",
+   "facts": [
+    "F1",
+    "F7",
+    "F12"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "Magellan leads five ships toward the Spice Islands.",
+   "visual": "Etched profiles of the sailors dissolve into an Atlantic map. Five ship models move west from Spain as a gold route extends behind them.",
+   "facts": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "This channel might lead west.",
+   "visual": "The camera follows the gold route south along the engraved coast of South America. The route pauses at the entrance to a winding channel.",
+   "facts": [
+    "F2",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "A boat crew confirms it reaches the Pacific.",
+   "visual": "A boat follows the channel between the engraved shores of southern South America. The camera reveals the open Pacific beyond the channel. The boat returns along its gold track.",
+   "facts": [
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "The crew crosses the Pacific.",
+   "visual": "Victoria follows the channel into open water. Gold arcs extend across the map through the Mariana Islands to the Philippines.",
+   "facts": [
+    "F4",
+    "F5"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "After Magellan dies, two ships reach the Spice Islands.",
+   "visual": "The map shifts south from the Philippines. Victoria and Trinidad approach the engraved islands and stop beside each other.",
+   "facts": [
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But a leak stops one ship.",
+   "visual": "The same pair of ships appears beside the islands. A cutaway of Trinidad reveals water entering through its wooden hull while Victoria remains intact.",
+   "facts": [
+    "F8"
+   ],
+   "replay": 5
+  },
+  {
+   "role": "stage",
+   "text": "So Elcano sails the other west around Africa.",
+   "visual": "Wind fills Victoria's sails from the east. The gold route crosses the Indian Ocean and curves around the southern tip of Africa into the Atlantic.",
+   "facts": [
+    "F9",
+    "F10"
+   ]
+  },
+  {
+   "role": "reveal",
+   "text": "Eighteen men return to their starting port in Spain.",
+   "visual": "Victoria moves north along Africa. Its gold route meets the original departure mark in Spain. Eighteen engraved sailors appear in rows beside the ship.",
+   "facts": [
+    "F1",
+    "F11",
+    "F12"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "They complete the first journey around the world.",
+   "visual": "The opening view returns with Victoria and its sailors beside the Spanish coast. The camera pulls back to reveal the complete gold route around a rotating engraved globe.",
+   "facts": [
+    "F11",
+    "F12"
+   ],
+   "replay": 0
+  }
+ ]
+}

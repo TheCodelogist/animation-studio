@@ -1,0 +1,392 @@
+[
+ {
+  "word": "Something",
+  "start": 0.1,
+  "end": 0.625
+ },
+ {
+  "word": "just",
+  "start": 0.685,
+  "end": 0.985
+ },
+ {
+  "word": "passed",
+  "start": 1.045,
+  "end": 1.435
+ },
+ {
+  "word": "under",
+  "start": 1.495,
+  "end": 1.84
+ },
+ {
+  "word": "your",
+  "start": 1.9,
+  "end": 2.2
+ },
+ {
+  "word": "paddleboard,",
+  "start": 2.26,
+  "end": 2.92
+ },
+ {
+  "word": "and",
+  "start": 3.07,
+  "end": 3.325
+ },
+ {
+  "word": "it",
+  "start": 3.385,
+  "end": 3.595
+ },
+ {
+  "word": "does",
+  "start": 3.655,
+  "end": 3.955
+ },
+ {
+  "word": "not",
+  "start": 4.015,
+  "end": 4.27
+ },
+ {
+  "word": "stop.",
+  "start": 4.33,
+  "end": 4.675
+ },
+ {
+  "word": "From",
+  "start": 5.075,
+  "end": 5.375
+ },
+ {
+  "word": "above,",
+  "start": 5.435,
+  "end": 5.825
+ },
+ {
+  "word": "you",
+  "start": 5.975,
+  "end": 6.23
+ },
+ {
+  "word": "still",
+  "start": 6.29,
+  "end": 6.635
+ },
+ {
+  "word": "do",
+  "start": 6.695,
+  "end": 6.905
+ },
+ {
+  "word": "not",
+  "start": 6.965,
+  "end": 7.22
+ },
+ {
+  "word": "see",
+  "start": 7.28,
+  "end": 7.535
+ },
+ {
+  "word": "where",
+  "start": 7.595,
+  "end": 7.94
+ },
+ {
+  "word": "it",
+  "start": 8,
+  "end": 8.21
+ },
+ {
+  "word": "ends.",
+  "start": 8.27,
+  "end": 8.615
+ },
+ {
+  "word": "It",
+  "start": 9.015,
+  "end": 9.225
+ },
+ {
+  "word": "is",
+  "start": 9.285,
+  "end": 9.495
+ },
+ {
+  "word": "a",
+  "start": 9.555,
+  "end": 9.72
+ },
+ {
+  "word": "blue",
+  "start": 9.78,
+  "end": 10.08
+ },
+ {
+  "word": "whale,",
+  "start": 10.14,
+  "end": 10.53
+ },
+ {
+  "word": "the",
+  "start": 10.68,
+  "end": 10.935
+ },
+ {
+  "word": "largest",
+  "start": 10.995,
+  "end": 11.43
+ },
+ {
+  "word": "animal",
+  "start": 11.49,
+  "end": 11.88
+ },
+ {
+  "word": "on",
+  "start": 11.94,
+  "end": 12.15
+ },
+ {
+  "word": "Earth.",
+  "start": 12.21,
+  "end": 12.6
+ },
+ {
+  "word": "An",
+  "start": 13,
+  "end": 13.21
+ },
+ {
+  "word": "official",
+  "start": 13.27,
+  "end": 13.75
+ },
+ {
+  "word": "basketball",
+  "start": 13.81,
+  "end": 14.38
+ },
+ {
+  "word": "court",
+  "start": 14.44,
+  "end": 14.785
+ },
+ {
+  "word": "is",
+  "start": 14.845,
+  "end": 15.055
+ },
+ {
+  "word": "28",
+  "start": 15.115,
+  "end": 15.325
+ },
+ {
+  "word": "meters",
+  "start": 15.385,
+  "end": 15.775
+ },
+ {
+  "word": "long.",
+  "start": 15.835,
+  "end": 16.18
+ },
+ {
+  "word": "The",
+  "start": 16.58,
+  "end": 16.835
+ },
+ {
+  "word": "biggest",
+  "start": 16.895,
+  "end": 17.33
+ },
+ {
+  "word": "blue",
+  "start": 17.39,
+  "end": 17.69
+ },
+ {
+  "word": "whales,",
+  "start": 17.75,
+  "end": 18.185
+ },
+ {
+  "word": "in",
+  "start": 18.335,
+  "end": 18.545
+ },
+ {
+  "word": "the",
+  "start": 18.605,
+  "end": 18.86
+ },
+ {
+  "word": "Antarctic,",
+  "start": 18.92,
+  "end": 19.49
+ },
+ {
+  "word": "grow",
+  "start": 19.64,
+  "end": 19.94
+ },
+ {
+  "word": "to",
+  "start": 20,
+  "end": 20.21
+ },
+ {
+  "word": "about",
+  "start": 20.27,
+  "end": 20.615
+ },
+ {
+  "word": "33.5",
+  "start": 20.675,
+  "end": 20.975
+ },
+ {
+  "word": "meters.",
+  "start": 21.035,
+  "end": 21.47
+ },
+ {
+  "word": "But",
+  "start": 21.87,
+  "end": 22.125
+ },
+ {
+  "word": "that",
+  "start": 22.185,
+  "end": 22.485
+ },
+ {
+  "word": "is",
+  "start": 22.545,
+  "end": 22.755
+ },
+ {
+  "word": "only",
+  "start": 22.815,
+  "end": 23.115
+ },
+ {
+  "word": "its",
+  "start": 23.175,
+  "end": 23.43
+ },
+ {
+  "word": "length.",
+  "start": 23.49,
+  "end": 23.925
+ },
+ {
+  "word": "The",
+  "start": 24.325,
+  "end": 24.58
+ },
+ {
+  "word": "biggest",
+  "start": 24.64,
+  "end": 25.075
+ },
+ {
+  "word": "have",
+  "start": 25.135,
+  "end": 25.435
+ },
+ {
+  "word": "a",
+  "start": 25.495,
+  "end": 25.66
+ },
+ {
+  "word": "weight",
+  "start": 25.72,
+  "end": 26.11
+ },
+ {
+  "word": "of",
+  "start": 26.17,
+  "end": 26.38
+ },
+ {
+  "word": "about",
+  "start": 26.44,
+  "end": 26.785
+ },
+ {
+  "word": "150",
+  "start": 26.845,
+  "end": 27.1
+ },
+ {
+  "word": "metric",
+  "start": 27.16,
+  "end": 27.55
+ },
+ {
+  "word": "tons.",
+  "start": 27.61,
+  "end": 27.955
+ },
+ {
+  "word": "Then",
+  "start": 28.355,
+  "end": 28.655
+ },
+ {
+  "word": "the",
+  "start": 28.715,
+  "end": 28.97
+ },
+ {
+  "word": "tail",
+  "start": 29.03,
+  "end": 29.33
+ },
+ {
+  "word": "passes",
+  "start": 29.39,
+  "end": 29.78
+ },
+ {
+  "word": "under",
+  "start": 29.84,
+  "end": 30.185
+ },
+ {
+  "word": "your",
+  "start": 30.245,
+  "end": 30.545
+ },
+ {
+  "word": "board,",
+  "start": 30.605,
+  "end": 30.995
+ },
+ {
+  "word": "and",
+  "start": 31.145,
+  "end": 31.4
+ },
+ {
+  "word": "it",
+  "start": 31.46,
+  "end": 31.67
+ },
+ {
+  "word": "is",
+  "start": 31.73,
+  "end": 31.94
+ },
+ {
+  "word": "gone.",
+  "start": 32,
+  "end": 32.345
+ }
+]

@@ -1,0 +1,693 @@
+{
+ "about": "Script methods: story shapes that each run on one curiosity question. The writer matches a topic (and the style, when known) to the methods whose `fits` and `styles` suit it; the blind tournament picks between them. gate.py checks a script against its method. `roles` = the skeleton in order (a role may repeat; optional roles may be skipped), `required` = roles that must appear, `answer` = the roles that give the answer away and `answer_at` = the earliest share of the beats where the first may stand, `questions` = max spoken questions (`min_questions` when the shape needs one), `ending` = allowed last roles. `standard` keeps the original gate rules.",
+ "core": [
+  "Frame 0 raises a question the viewer wants answered, readable on mute.",
+  "The answer is held: nothing names, labels or hints it before its `answer` beat (list those words in answer_words).",
+  "Beats join with 'but' / 'so' (cause and turn), never 'and then'.",
+  "Somewhere after the middle, a new turn or question re-opens the gap before the end.",
+  "The last shot returns to frame 0 so the video loops.",
+  "Facts only from FACTS.md, with their own conditions (\"about\", \"in a wide curve\"), and otherwise said plainly: no \"may\", \"might\", \"likely\" or \"seems\" to be safe; plain global English; never narrate what the picture shows."
+ ],
+ "methods": [
+  {
+   "id": "standard",
+   "name": "Event and failed fix",
+   "question": "Why did that work / what really does it?",
+   "fits": "how-it-works topics with an obvious fix or belief that visibly fails",
+   "styles": [
+    "photoreal",
+    "clay-diorama",
+    "exploded-view",
+    "x-ray"
+   ],
+   "roles": [
+    "hook",
+    "flip",
+    "stakes",
+    "naive",
+    "problem",
+    "complication",
+    "solution",
+    "mechanism",
+    "escalation",
+    "payoff",
+    "name",
+    "aside"
+   ],
+   "required": [
+    "hook",
+    "solution"
+   ],
+   "answer": [
+    "solution",
+    "mechanism"
+   ],
+   "answer_at": 0.25,
+   "questions": 0,
+   "ending": [
+    "payoff",
+    "name",
+    "aside"
+   ],
+   "guide": "The original process (PROCESS.md): an event already happened in frame 0 ('This X just Y'), the stake, the obvious fix failing on screen, the real mechanism, a 'But...' complication, the bookend."
+  },
+  {
+   "id": "coaster",
+   "name": "What holds it",
+   "question": "Why did the disaster not happen?",
+   "fits": "a failure that a hidden part catches (brakes, locks, fuses, valves, safety catches)",
+   "styles": [
+    "photoreal",
+    "clay-diorama",
+    "x-ray",
+    "exploded-view"
+   ],
+   "roles": [
+    "hook",
+    "stakes",
+    "exits",
+    "without",
+    "question",
+    "mechanism",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "stakes",
+    "exits",
+    "without",
+    "question",
+    "mechanism",
+    "payoff"
+   ],
+   "answer": [
+    "mechanism"
+   ],
+   "answer_at": 0.5,
+   "questions": 1,
+   "min_questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Hook: the failure is already happening, the object in the first three words. Stakes: who is in danger. Exits: two clauses, each closing a guess ('no brakes of its own, and the track has none here'). Without: what happens if nothing holds it, shown on screen. Question: one short spoken question at the middle ('So what holds it?'). Mechanism: names the clue heard or seen in frame 0, then the two states of the part, the catching verb last. Payoff: how far the bad event gets, ending on the clue. The part is never named, shown or hinted before the mechanism."
+  },
+  {
+   "id": "mystery",
+   "name": "Mystery: effect first",
+   "question": "How did that happen?",
+   "fits": "a strange result whose cause can be held back: odd marks, a puzzling event, a historical oddity, a natural wonder",
+   "styles": [
+    "silhouette"
+   ],
+   "roles": [
+    "hook",
+    "stakes",
+    "clue",
+    "naive",
+    "problem",
+    "clue",
+    "reveal",
+    "mechanism",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "clue",
+    "reveal"
+   ],
+   "answer": [
+    "reveal",
+    "mechanism"
+   ],
+   "answer_at": 0.55,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Open on the finished, puzzling result (frame 0 is the evidence). Give two clues the viewer can see, and one wrong explanation that the clues rule out (naive + problem). The reveal names the cause; the mechanism shows it happening; the payoff replays frame 0, now understood."
+  },
+  {
+   "id": "countdown",
+   "name": "Race against the clock",
+   "question": "Will it make it in time?",
+   "fits": "a process with a deadline: food before it spoils, a rescue, a body reacting within seconds, an airbag in milliseconds",
+   "styles": [
+    "photoreal"
+   ],
+   "roles": [
+    "hook",
+    "stakes",
+    "attempt",
+    "problem",
+    "attempt",
+    "escalation",
+    "solution",
+    "mechanism",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "stakes",
+    "solution"
+   ],
+   "answer": [
+    "solution",
+    "mechanism"
+   ],
+   "answer_at": 0.55,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 shows the clock: a time limit on screen or in the first line (a real number from FACTS). Every beat moves the clock and makes it worse. One attempt falls short. The solution beats the clock with little left; the payoff shows the margin and returns to frame 0."
+  },
+  {
+   "id": "what-if",
+   "name": "What if",
+   "question": "And then what happens?",
+   "fits": "a hypothetical with real physics or biology behind it: if the Moon vanished, if you dug through the Earth, if a whale shrank",
+   "styles": [
+    "voxel",
+    "scale"
+   ],
+   "roles": [
+    "hook",
+    "consequence",
+    "escalation",
+    "consequence",
+    "twist",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "consequence",
+    "twist"
+   ],
+   "answer": [
+    "twist"
+   ],
+   "answer_at": 0.5,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 sets up the premise as a visible change ('Imagine...' or a demonstration label). Each consequence is caused by the one before ('so...'), each bigger. The twist is the surprising consequence nobody expects (sourced). The payoff brings it back to the everyday frame 0."
+  },
+  {
+   "id": "race",
+   "name": "Who wins",
+   "question": "Who ends up on top?",
+   "fits": "rankings that change over time, records, competitions between countries, companies, species, buildings",
+   "styles": [
+    "versus",
+    "newgen-track-replay"
+   ],
+   "roles": [
+    "hook",
+    "contender",
+    "lead",
+    "overtake",
+    "twist",
+    "winner",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "lead",
+    "winner"
+   ],
+   "answer": [
+    "winner"
+   ],
+   "answer_at": 0.65,
+   "questions": 1,
+   "ending": [
+    "payoff",
+    "winner"
+   ],
+   "guide": "Frame 0: the race is on, an early leader looks safe. Introduce the contenders as they enter. A lead changes hands at least twice. The twist is the outsider or the comeback. The winner comes late; the payoff shows the final order and how far ahead it is, then the counter loops."
+  },
+  {
+   "id": "versus",
+   "name": "Head to head",
+   "question": "Which one is better?",
+   "fits": "two ways, two things or two habits compared on one measure",
+   "styles": [
+    "versus"
+   ],
+   "roles": [
+    "hook",
+    "setup",
+    "round",
+    "round",
+    "twist",
+    "winner",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "round",
+    "winner"
+   ],
+   "answer": [
+    "winner"
+   ],
+   "answer_at": 0.6,
+   "questions": 1,
+   "ending": [
+    "payoff",
+    "winner"
+   ],
+   "guide": "Frame 0: both side by side, the one most people would bet on looks ahead. Each round tests them on one thing the viewer can see. The twist reverses the expected winner or shows the hidden cost. The winner is named late, with the number from FACTS."
+  },
+  {
+   "id": "scale",
+   "name": "Bigger than you think",
+   "question": "Is it really that big / small / fast?",
+   "fits": "sizes, distances, numbers and speeds that are hard to feel",
+   "styles": [
+    "scale",
+    "voxel"
+   ],
+   "roles": [
+    "hook",
+    "compare",
+    "compare",
+    "escalation",
+    "reveal",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "compare",
+    "reveal"
+   ],
+   "answer": [
+    "reveal"
+   ],
+   "answer_at": 0.55,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 shows the thing next to something familiar, and it already looks surprising. Each comparison steps up to a bigger familiar object (a person, a bus, a house). The escalation breaks the viewer's guess. The reveal is the true figure, shown to scale; the payoff zooms back out to frame 0."
+  },
+  {
+   "id": "myth",
+   "name": "Myth busted",
+   "question": "Isn't it true that...?",
+   "fits": "a common belief that a source shows is wrong or half right",
+   "styles": [
+    "clean-line"
+   ],
+   "roles": [
+    "hook",
+    "naive",
+    "problem",
+    "reveal",
+    "mechanism",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "naive",
+    "reveal"
+   ],
+   "answer": [
+    "reveal",
+    "mechanism"
+   ],
+   "answer_at": 0.4,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 shows the belief in action (someone doing the 'right' thing). Test it on screen; it fails visibly (problem). The reveal states the true cause from FACTS; the mechanism shows it. The belief must be sourced as common - never invent what 'people think'."
+  },
+  {
+   "id": "transformation",
+   "name": "Before and after",
+   "question": "How did it end up like this?",
+   "fits": "something that changed a lot over time: a city, a landscape, an object, a body, a technology",
+   "styles": [
+    "voxel"
+   ],
+   "roles": [
+    "hook",
+    "before",
+    "bridge",
+    "bridge",
+    "twist",
+    "after",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "before",
+    "bridge",
+    "after"
+   ],
+   "answer": [
+    "after",
+    "twist"
+   ],
+   "answer_at": 0.55,
+   "questions": 1,
+   "ending": [
+    "payoff",
+    "after"
+   ],
+   "guide": "Frame 0 shows the after state as an odd sight with no explanation. Jump back to the before. Each bridge is one step of change the viewer can see happen. The twist is the step that mattered most. The after returns, now explained, and matches frame 0."
+  },
+  {
+   "id": "journey",
+   "name": "Follow one thing",
+   "question": "Where does it end up?",
+   "fits": "one object travelling through a system: a drop of water, a coffee bean, a letter, a bite of food, a packet of data",
+   "styles": [
+    "newgen-ocean-relay",
+    "newgen-cosmic-web"
+   ],
+   "roles": [
+    "hook",
+    "stage",
+    "stage",
+    "problem",
+    "stage",
+    "reveal",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "stage",
+    "reveal"
+   ],
+   "answer": [
+    "reveal"
+   ],
+   "answer_at": 0.6,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0: the one thing at its start, marked so the eye can follow it. Each stage moves it somewhere new, with a turn ('but here...'). One stage nearly stops it (problem). The reveal is the surprising destination or the surprising distance; the payoff brings it back to where frame 0 began (a loop)."
+  },
+  {
+   "id": "parts",
+   "name": "Parts to whole",
+   "question": "What is this part for?",
+   "fits": "a device or body made of parts whose purpose is not obvious; exploded views",
+   "styles": [
+    "exploded-view",
+    "x-ray"
+   ],
+   "roles": [
+    "hook",
+    "part",
+    "part",
+    "part",
+    "problem",
+    "reveal",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "part",
+    "reveal"
+   ],
+   "answer": [
+    "reveal"
+   ],
+   "answer_at": 0.55,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 shows one strange part on its own. Each part beat adds another piece and what it does. The problem shows what fails if one is missing. The reveal assembles the whole and says what the first part was for; the payoff returns to it."
+  },
+  {
+   "id": "steps",
+   "name": "From A to B",
+   "question": "How do they get from that to this?",
+   "fits": "how something is made or done, where start and end look impossibly different (sand to glass, tree to paper)",
+   "styles": [
+    "clay-diorama",
+    "toy-bricks"
+   ],
+   "roles": [
+    "hook",
+    "before",
+    "stage",
+    "stage",
+    "problem",
+    "stage",
+    "reveal",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "stage",
+    "reveal"
+   ],
+   "answer": [
+    "reveal"
+   ],
+   "answer_at": 0.5,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 holds both ends side by side (the raw thing and the finished thing). Each stage is one visible change. The problem is the step that goes wrong without a trick; the reveal is that trick. The payoff is the finished thing, which turns back into frame 0."
+  },
+  {
+   "id": "character",
+   "name": "The odd one was right",
+   "question": "Why is this person doing that?",
+   "fits": "a person, animal or community whose strange choice turns out smart: a neighbour, a farmer, a bird",
+   "styles": [
+    "painted-hosts",
+    "hand-painted"
+   ],
+   "roles": [
+    "hook",
+    "stakes",
+    "naive",
+    "turn",
+    "reveal",
+    "mechanism",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "turn",
+    "reveal"
+   ],
+   "answer": [
+    "reveal",
+    "mechanism"
+   ],
+   "answer_at": 0.5,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0: someone does something that looks wrong. The others mock or ignore it (naive: the usual way). The turn is the event that tests everyone. The reveal shows why the odd choice works; the mechanism shows it. The payoff returns to the same person, the same act, now understood. No real named person unless FACTS supports every word."
+  },
+  {
+   "id": "twist",
+   "name": "Straight story, one twist",
+   "question": "Wait - what?",
+   "fits": "a short true story or process whose last fact flips its meaning",
+   "styles": [
+    "silhouette"
+   ],
+   "roles": [
+    "hook",
+    "setup",
+    "setup",
+    "escalation",
+    "twist",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "setup",
+    "twist"
+   ],
+   "answer": [
+    "twist"
+   ],
+   "answer_at": 0.65,
+   "questions": 0,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Tell it straight and plain, each beat one picture, with a growing feeling that something is off (escalation). The twist is one sourced fact that changes how every earlier shot reads. The payoff replays frame 0 with that new meaning."
+  },
+  {
+   "id": "ladder",
+   "name": "How far can it go",
+   "question": "What happens at the next step?",
+   "fits": "a quantity pushed step by step to its limit: deeper, hotter, faster, more of it ('If you dig a hole...')",
+   "styles": [
+    "scale",
+    "voxel",
+    "thermal"
+   ],
+   "roles": [
+    "hook",
+    "step",
+    "step",
+    "step",
+    "escalation",
+    "limit",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "step",
+    "limit"
+   ],
+   "answer": [
+    "limit"
+   ],
+   "answer_at": 0.65,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 starts the climb from something ordinary. Each step pushes one notch further and shows one visible change with a real number. The escalation is where the rules change. The limit is the last step that can exist; the payoff drops back to frame 0."
+  },
+  {
+   "id": "ranking",
+   "name": "Countdown list",
+   "question": "What is number one?",
+   "fits": "the top few of something (fastest, oldest, deadliest), each one a quick picture",
+   "styles": [
+    "scale",
+    "toy-bricks"
+   ],
+   "roles": [
+    "hook",
+    "item",
+    "item",
+    "item",
+    "twist",
+    "winner",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "item",
+    "winner"
+   ],
+   "answer": [
+    "winner"
+   ],
+   "answer_at": 0.65,
+   "questions": 1,
+   "ending": [
+    "payoff",
+    "winner"
+   ],
+   "guide": "Frame 0 hints at number one without naming it (a shadow, a blurred shape). Count down from the lowest; each item one picture and one fact. The twist is the surprise entry. Number one comes last; the payoff shows the shape from frame 0 now revealed."
+  },
+  {
+   "id": "pov",
+   "name": "You are there",
+   "question": "What would you do?",
+   "fits": "a situation the viewer could be in: a choice under pressure, a body reflex, a survival rule",
+   "styles": [
+    "photoreal"
+   ],
+   "roles": [
+    "hook",
+    "choice",
+    "consequence",
+    "choice",
+    "twist",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "choice",
+    "twist"
+   ],
+   "answer": [
+    "twist"
+   ],
+   "answer_at": 0.5,
+   "questions": 2,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 puts the viewer inside the moment ('You are...'), first-person camera or a stand-in character. Each choice is the natural one; its consequence is shown. The twist is the sourced right answer that goes against instinct. The payoff replays frame 0 with the right choice."
+  },
+  {
+   "id": "origin",
+   "name": "Why is it like this",
+   "question": "Why is this everyday thing shaped this way?",
+   "fits": "an everyday object, word or rule with a surprising history (the hole in a pen cap, the QWERTY keyboard)",
+   "styles": [
+    "newgen-forum-walk",
+    "newgen-portrait-atlas"
+   ],
+   "roles": [
+    "hook",
+    "clue",
+    "naive",
+    "past",
+    "past",
+    "reveal",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "past",
+    "reveal"
+   ],
+   "answer": [
+    "reveal"
+   ],
+   "answer_at": 0.6,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 shows the everyday thing with its odd detail circled. The naive beat is the guess most people make (only if sourced). Jump into the past: each past beat is one scene. The reveal ties the old reason to today's object; the payoff is frame 0 again."
+  },
+  {
+   "id": "paradox",
+   "name": "Both are true",
+   "question": "How can both be true?",
+   "fits": "two facts that seem to contradict each other (ice floats, a heavier plane flies further, hot water freezes)",
+   "styles": [
+    "microscope"
+   ],
+   "roles": [
+    "hook",
+    "naive",
+    "problem",
+    "clue",
+    "reveal",
+    "mechanism",
+    "payoff"
+   ],
+   "required": [
+    "hook",
+    "problem",
+    "reveal"
+   ],
+   "answer": [
+    "reveal",
+    "mechanism"
+   ],
+   "answer_at": 0.5,
+   "questions": 1,
+   "ending": [
+    "payoff"
+   ],
+   "guide": "Frame 0 shows both facts at once. The naive beat is the rule that says one must be false; the problem shows that rule failing on screen. A clue points at what the rule forgot. The reveal names it; the mechanism shows it; the payoff returns to frame 0 with both facts now fitting."
+  }
+ ]
+}

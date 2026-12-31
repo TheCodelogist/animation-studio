@@ -1,0 +1,143 @@
+{
+ "id": "how-a-footprint-reveals-which-way-someon",
+ "title": "How a footprint reveals which way someone walked",
+ "topic": "How a footprint reveals which way someone walked",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-steel-corridor"
+ },
+ "style": "newgen-steel-corridor",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Faceless Mannequin Hall. Rough dark meshes, narrow rim light, fine glowing outlines and small spaced capitals. Ease the perspective camera forward. Time motion to the voice and hold each result. Use #0A1420, #90A4AF, #72E6FF, #FFAA42, #FF3752, #F4F4EC.",
+ "setting": "A long shadowy hall with pools of overhead light and a matte floor. Dad and his son are blank mannequins. Reuse barefoot prints, glowing heel dots, toe outlines, a straight guide line and direction arrows.",
+ "editNotes": "Follow Dad to a tilted print. Push overhead as outward toes reveal a straight trail. Join left heels. Cut low for backward toe landings, then 24 forward heel landings and toe lifts. Trace the likely direction. Return to the opening print and hold the question.",
+ "created": "2026-12-20T11:00:38.781Z",
+ "stage": "scene",
+ "stale": {
+  "video": true,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 0.4666666666666667,
+   "eventId": "approach",
+   "syncOffset": 0,
+   "len": 0.75,
+   "name": "soft step on wet tile",
+   "file": "01.wav",
+   "source": "procedural",
+   "lufs": -31.65
+  },
+  {
+   "id": "fx2",
+   "t": 1.1333333333333333,
+   "eventId": "stop",
+   "syncOffset": 0,
+   "len": 0.75,
+   "name": "damp footstep in hall",
+   "file": "02.wav",
+   "source": "procedural",
+   "lufs": -31.25
+  },
+  {
+   "id": "fx3",
+   "t": 3.6666666666666665,
+   "eventId": "example-step",
+   "syncOffset": 0,
+   "len": 0.6,
+   "name": "bare step on tile",
+   "file": "03.wav",
+   "source": "procedural",
+   "lufs": -31.25
+  },
+  {
+   "id": "fx4",
+   "t": 5.4,
+   "eventId": "toe-align",
+   "syncOffset": 0,
+   "len": 1,
+   "name": "soft glass chime",
+   "file": "04.wav",
+   "source": "procedural",
+   "lufs": -34.34
+  },
+  {
+   "id": "fx5",
+   "t": 7.066666666666666,
+   "eventId": "outward",
+   "syncOffset": 0,
+   "len": 0.75,
+   "name": "soft air swish",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -32.92
+  },
+  {
+   "id": "fx6",
+   "t": 8.9,
+   "eventId": "heel-pin",
+   "syncOffset": 0,
+   "len": 0.55,
+   "name": "muted glass tick",
+   "file": "06.wav",
+   "source": "procedural",
+   "lufs": -27.85
+  },
+  {
+   "id": "fx8",
+   "t": 13.233333333333333,
+   "eventId": "reverse-step",
+   "syncOffset": 0,
+   "len": 0.85,
+   "name": "bare toes tap tile",
+   "file": "08.wav",
+   "source": "procedural",
+   "lufs": -31.25
+  },
+  {
+   "id": "fx9",
+   "t": 15.233333333333333,
+   "eventId": "advance",
+   "syncOffset": 0,
+   "len": 0.7,
+   "name": "soft bare footstep",
+   "file": "09.wav",
+   "source": "procedural",
+   "lufs": -31.65
+  },
+  {
+   "id": "fx10",
+   "t": 16.966666666666665,
+   "eventId": "heel-strike",
+   "syncOffset": 0,
+   "len": 1,
+   "name": "bare heel thud on tile",
+   "file": "10.wav",
+   "source": "procedural",
+   "lufs": -35.46
+  },
+  {
+   "id": "fx12",
+   "t": 21.733333333333334,
+   "eventId": "choose",
+   "syncOffset": 0,
+   "len": 1.1,
+   "name": "rising glass ping",
+   "file": "12.wav",
+   "source": "procedural",
+   "lufs": -32.58
+  }
+ ],
+ "sample": true
+}

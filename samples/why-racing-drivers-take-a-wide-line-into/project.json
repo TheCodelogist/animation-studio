@@ -1,0 +1,110 @@
+{
+ "id": "why-racing-drivers-take-a-wide-line-into",
+ "title": "Why racing drivers take a wide line into a bend",
+ "topic": "Why racing drivers take a wide line into a bend",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-track-replay"
+ },
+ "style": "newgen-track-replay",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Tyre Track Freeze in three.js. Bevelled Standard materials, broad soft key light, contact shadows. Use #E71024, #1353C7, #FFC328, #58595D, #0B1018, #F7FAFF. Track in perspective. Freeze both cars above tyre traces with thin leader lines to upright sans labels. Time moves to narration and hold.",
+ "setting": "One right-hand bend on a dark racing circuit with white edge lines, striped kerbs and a yellow apex marker. A woman drives the red car. A matching blue car shows the inside line. Curved tyre marks, speed labels and grip gauges stay consistent.",
+ "editNotes": "Follow red left then right. Cut overhead as both cars match speed. Blue slides wide. Freeze and push in on red’s wide, close, wide path. Show equal grip, then trace the gentler curve and lower grip demand. Resume as red pulls ahead. Return to the opening angle and hold.",
+ "created": "2026-12-20T09:43:58.779Z",
+ "stage": "scene",
+ "stale": {
+  "video": true,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx5",
+   "t": 8.466666666666667,
+   "eventId": "freeze",
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "shutter snap",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -28.25
+  },
+  {
+   "id": "fx6",
+   "t": 9.466666666666667,
+   "eventId": "wide-entry",
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "soft low click",
+   "file": "06.wav",
+   "source": "procedural",
+   "lufs": -31.65
+  },
+  {
+   "id": "fx7",
+   "t": 10.7,
+   "eventId": "clip-apex",
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "bright click",
+   "file": "07.wav",
+   "source": "procedural",
+   "lufs": -30.65
+  },
+  {
+   "id": "fx8",
+   "t": 12.333333333333334,
+   "eventId": "track-out",
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "soft low click",
+   "file": "08.wav",
+   "source": "procedural",
+   "lufs": -31.55
+  },
+  {
+   "id": "fx9",
+   "t": 12.733333333333333,
+   "eventId": "raise-red",
+   "syncOffset": 0.4,
+   "len": 0.8,
+   "name": "soft reverse whoosh",
+   "file": "09.wav",
+   "source": "procedural",
+   "lufs": -28.11
+  },
+  {
+   "id": "fx10",
+   "t": 15.240000000000002,
+   "eventId": "trace-bend",
+   "syncOffset": 0.86,
+   "len": 1.4,
+   "name": "airy accelerating sweep",
+   "file": "10.wav",
+   "source": "procedural",
+   "lufs": -28.5
+  },
+  {
+   "id": "fx11",
+   "t": 20.1,
+   "eventId": "set-down",
+   "syncOffset": 0,
+   "len": 0.53,
+   "name": "soft suspension thud",
+   "file": "11.wav",
+   "source": "procedural",
+   "lufs": -32.95
+  }
+ ],
+ "sample": true
+}

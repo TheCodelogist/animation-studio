@@ -1,0 +1,81 @@
+{
+ "current": 1,
+ "list": [
+  {
+   "n": 1,
+   "label": "Scene created",
+   "audio": {
+    "frames": 651,
+    "cues": [
+     {
+      "eventId": "turn-dial",
+      "frame": 134,
+      "name": "soft camera dial ratchet",
+      "seconds": 1.2,
+      "syncOffset": 0.47
+     },
+     {
+      "eventId": "last-detent",
+      "frame": 188,
+      "name": "small mechanical click",
+      "seconds": 0.55,
+      "syncOffset": 0.06
+     },
+     {
+      "eventId": "turn-crown",
+      "frame": 223,
+      "name": "soft glass tick",
+      "seconds": 0.65,
+      "syncOffset": 0.055
+     },
+     {
+      "eventId": "lower-spreader",
+      "frame": 315,
+      "name": "lens mount click",
+      "seconds": 0.85,
+      "syncOffset": 0.1
+     },
+     {
+      "eventId": "slide-detector",
+      "frame": 352,
+      "name": "sliding rail stop",
+      "seconds": 1.15,
+      "syncOffset": 0.75
+     },
+     {
+      "eventId": "lift-spreader",
+      "frame": 402,
+      "name": "quick airy swish",
+      "seconds": 0.68,
+      "syncOffset": 0.24
+     },
+     {
+      "eventId": "seat-weak-lens",
+      "frame": 424,
+      "name": "precision metal snap",
+      "seconds": 0.75,
+      "syncOffset": 0.09
+     },
+     {
+      "eventId": "converge-blue",
+      "frame": 447,
+      "name": "delicate glass chime",
+      "seconds": 1.35,
+      "syncOffset": 0.06
+     },
+     {
+      "eventId": "sharp-star",
+      "frame": 566,
+      "name": "gentle camera shutter",
+      "seconds": 0.88,
+      "syncOffset": 0.075
+     }
+    ],
+    "silences": []
+   },
+   "duration": 21.7,
+   "logo": null,
+   "at": "2026-12-20T07:34:56.496Z"
+  }
+ ]
+}

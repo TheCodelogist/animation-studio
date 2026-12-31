@@ -1,0 +1,55 @@
+{
+ "id": "how-bats-find-their-way-in-the-dark",
+ "title": "How bats find their way in the dark",
+ "topic": "How bats find their way in the dark",
+ "style": "silhouette",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Backlit shadow-puppet look: pure black side-on silhouettes against a glowing dusk sky, deep indigo at the top through magenta to warm gold at the horizon. Hazier hill and tree layers behind. The lamp glows soft gold. Echo pulses are thin rings in pale sky colour. Slow, graceful puppet motion.",
+ "setting": "A porch at dusk, seen side-on. A woman in profile sits reading beside a hanging lamp, with a moth circling it. A bat with lacy wings swoops in. Behind them are a fence, a tree with lace-like leaves, then hills that fade into the haze. Stars and small glowing specks drift.",
+ "editNotes": "Wide side shot: the bat dives at her head, then veers away. Push in on the lamp and the moth. The bat weaves between branches without hitting them. Close on the bat: tiny rings pulse out and echo rings come back. Rings to a near and a far moth take short and long trips. Back to the wide shot: a ring bounces off her head, and the bat turns.",
+ "created": "2026-12-11T14:16:47.702Z",
+ "stage": "done",
+ "manual": false,
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 2.53,
+   "syncOffset": 0,
+   "len": 0.8,
+   "name": "Bat swoops past whoosh",
+   "file": "01.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 13.9,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "Bat sonar clicks",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx7",
+   "t": 23.33,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "Single sonar chirp click",
+   "file": "07.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx8",
+   "t": 30.55,
+   "syncOffset": 0,
+   "len": 1.2,
+   "name": "Bat turns away whoosh",
+   "file": "08.wav",
+   "source": "procedural"
+  }
+ ]
+}

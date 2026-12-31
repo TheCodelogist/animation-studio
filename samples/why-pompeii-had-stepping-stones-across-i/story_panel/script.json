@@ -1,0 +1,98 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "The camera rises above the terracotta roofs as the woman reaches the far side. The roof edge fills the frame and clears to reveal the opening view of her at the near curb.",
+ "term": "stepping stones",
+ "allowed_words": [
+  "Pompeii",
+  "rainwater",
+  "curbs",
+  "wastewater",
+  "sidewalk",
+  "stepping"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "This woman’s next step could land in more than rainwater.",
+   "visual": "From just above a terracotta roof, the camera looks down at a woman in a blue dress. Her foot extends over the curb as a shallow stream passes beneath it. The camera descends toward her.",
+   "facts": [
+    "F1",
+    "F2",
+    "F7"
+   ]
+  },
+  {
+   "role": "flip",
+   "text": "High curbs guide rainwater along the streets of Pompeii.",
+   "visual": "The camera descends to eye height behind a column. Beyond it, rain strikes the road and water flows between raised curbs past the woman.",
+   "facts": [
+    "F1"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "That puts rainwater right in her path.",
+   "visual": "The woman draws her foot back as water flows across her path. The camera passes behind another column and the last drops fall from the roof.",
+   "facts": [
+    "F1",
+    "F7"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But the streets also carry wastewater.",
+   "visual": "Repeat the view past the column with the rain gone. The roof edge is still, but a cloudy stream continues along the road below her feet.",
+   "facts": [
+    "F2"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "solution",
+   "text": "So she can cross on stones at about sidewalk level.",
+   "visual": "The camera passes the next column and reveals a row of flat oval stones at the corner. The woman steps straight from the sidewalk onto the nearest stone.",
+   "facts": [
+    "F3",
+    "F4",
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "role": "complication",
+   "text": "But how do carts get through the crossing?",
+   "visual": "The camera turns along the street. A cart approaches in the distance, and the row of stones stretches across its path in the foreground.",
+   "facts": [
+    "F3",
+    "F8"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Their wheels fit through gaps between the stones.",
+   "visual": "Once the woman clears the wheel paths, the cart rolls through the crossing. A view from the front shows the wheels on the road and a stone passing between them.",
+   "facts": [
+    "F8"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "The wheels even wear tracks into the road.",
+   "visual": "The camera passes behind a column as the cart leaves. Low sunlight reveals grooves in the paving along the paths the wheels just took.",
+   "facts": [
+    "F10"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "Her feet stay dry on Pompeii’s stepping stones.",
+   "visual": "Match the opening view of the woman’s extended foot from above the opposite curb. This time her foot lands on dry stone above the stream. She reaches the sidewalk as the camera rises behind a terracotta roof.",
+   "facts": [
+    "F6",
+    "F7"
+   ],
+   "replay": 0
+  }
+ ]
+}

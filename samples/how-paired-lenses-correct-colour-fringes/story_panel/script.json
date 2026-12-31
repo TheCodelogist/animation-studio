@@ -1,0 +1,107 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "Return to the same photographer, camera and white star. Rotate the extra lens away so the red ring returns at frame zero.",
+ "term": "achromatic doublet",
+ "allowed_words": [
+  "lens",
+  "blurs",
+  "focuses",
+  "outward",
+  "achromatic",
+  "doublet"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "This camera gives a white star a red ring.",
+   "visual": "A photographer holds a camera under a dark sky. Its rear screen already shows a bright white star with a wide red ring.",
+   "facts": [
+    "F1"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "The ring blurs her photo.",
+   "visual": "Move closer to the camera screen. The red patch spreads beyond the tiny white image of the star.",
+   "facts": [
+    "F1",
+    "F10"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "She adjusts the focus.",
+   "visual": "The photographer turns the camera barrel. A transparent cutaway reveals the curved glass lens moving away from the sensor as the red patch shrinks.",
+   "facts": [
+    "F1",
+    "F3"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But the ring turns blue.",
+   "visual": "Repeat the barrel movement with the sensor now at the red focus. The red patch contracts to a point while a blue ring expands around it.",
+   "facts": [
+    "F1",
+    "F3"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "mechanism",
+   "text": "The lens focuses blue light closer than red light.",
+   "visual": "Rotate to a side view of the transparent lens. Blue rays cross near the glass and red rays cross farther away. Bright patches mark their separate positions.",
+   "facts": [
+    "F2",
+    "F3"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "So she adds a lens that spreads light.",
+   "visual": "A transparent lens with a thin centre rotates into the camera barrel. Its curved surface fits against the original lens and redirects the rays outward.",
+   "facts": [
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "role": "complication",
+   "text": "But the light still needs to meet.",
+   "visual": "Follow the rays beyond the joined glass. They approach the sensor at shallower angles, with their crossing point still beyond the frame.",
+   "facts": [
+    "F7"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "The weaker lens closes the gap.",
+   "visual": "Enlarge the joined lenses. Two equal arrows pointing in opposite directions show how their colour shifts cancel. The gap between the red and blue focus points shrinks to zero.",
+   "facts": [
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Now one shade of red and one of blue share a focus.",
+   "visual": "Pull back along the glass pair. The red and blue patches contract together at the sensor. A faint green patch remains slightly wider.",
+   "facts": [
+    "F6",
+    "F8",
+    "F9"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "Her star looks sharper through this achromatic doublet.",
+   "visual": "Return to the opening view of the photographer and camera. The same star appears as a sharp white point with a much fainter colour fringe.",
+   "facts": [
+    "F4",
+    "F10"
+   ],
+   "replay": 0
+  }
+ ]
+}

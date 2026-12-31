@@ -1,0 +1,387 @@
+[
+ {
+  "word": "This",
+  "start": 0.1,
+  "end": 0.4
+ },
+ {
+  "word": "staple",
+  "start": 0.46,
+  "end": 0.85
+ },
+ {
+  "word": "just",
+  "start": 0.91,
+  "end": 1.21
+ },
+ {
+  "word": "bent",
+  "start": 1.27,
+  "end": 1.57
+ },
+ {
+  "word": "the",
+  "start": 1.63,
+  "end": 1.885
+ },
+ {
+  "word": "wrong",
+  "start": 1.945,
+  "end": 2.29
+ },
+ {
+  "word": "way.",
+  "start": 2.35,
+  "end": 2.65
+ },
+ {
+  "word": "That",
+  "start": 3.05,
+  "end": 3.35
+ },
+ {
+  "word": "is",
+  "start": 3.41,
+  "end": 3.62
+ },
+ {
+  "word": "on",
+  "start": 3.68,
+  "end": 3.89
+ },
+ {
+  "word": "purpose.",
+  "start": 3.95,
+  "end": 4.43
+ },
+ {
+  "word": "A",
+  "start": 4.83,
+  "end": 4.995
+ },
+ {
+  "word": "parent",
+  "start": 5.055,
+  "end": 5.445
+ },
+ {
+  "word": "must",
+  "start": 5.505,
+  "end": 5.805
+ },
+ {
+  "word": "take",
+  "start": 5.865,
+  "end": 6.165
+ },
+ {
+  "word": "this",
+  "start": 6.225,
+  "end": 6.525
+ },
+ {
+  "word": "slip",
+  "start": 6.585,
+  "end": 6.885
+ },
+ {
+  "word": "off",
+  "start": 6.945,
+  "end": 7.2
+ },
+ {
+  "word": "tomorrow.",
+  "start": 7.26,
+  "end": 7.785
+ },
+ {
+  "word": "Legs",
+  "start": 8.185,
+  "end": 8.485
+ },
+ {
+  "word": "bent",
+  "start": 8.545,
+  "end": 8.845
+ },
+ {
+  "word": "inward",
+  "start": 8.905,
+  "end": 9.295
+ },
+ {
+  "word": "would",
+  "start": 9.355,
+  "end": 9.7
+ },
+ {
+  "word": "hold",
+  "start": 9.76,
+  "end": 10.06
+ },
+ {
+  "word": "the",
+  "start": 10.12,
+  "end": 10.375
+ },
+ {
+  "word": "pages",
+  "start": 10.435,
+  "end": 10.78
+ },
+ {
+  "word": "forever.",
+  "start": 10.84,
+  "end": 11.32
+ },
+ {
+  "word": "So",
+  "start": 11.72,
+  "end": 11.93
+ },
+ {
+  "word": "the",
+  "start": 11.99,
+  "end": 12.245
+ },
+ {
+  "word": "plate",
+  "start": 12.305,
+  "end": 12.65
+ },
+ {
+  "word": "under",
+  "start": 12.71,
+  "end": 13.055
+ },
+ {
+  "word": "the",
+  "start": 13.115,
+  "end": 13.37
+ },
+ {
+  "word": "paper",
+  "start": 13.43,
+  "end": 13.775
+ },
+ {
+  "word": "was",
+  "start": 13.835,
+  "end": 14.09
+ },
+ {
+  "word": "turned,",
+  "start": 14.15,
+  "end": 14.585
+ },
+ {
+  "word": "and",
+  "start": 14.735,
+  "end": 14.99
+ },
+ {
+  "word": "now",
+  "start": 15.05,
+  "end": 15.305
+ },
+ {
+  "word": "its",
+  "start": 15.365,
+  "end": 15.62
+ },
+ {
+  "word": "grooves",
+  "start": 15.68,
+  "end": 16.115
+ },
+ {
+  "word": "are",
+  "start": 16.175,
+  "end": 16.43
+ },
+ {
+  "word": "angled",
+  "start": 16.49,
+  "end": 16.88
+ },
+ {
+  "word": "outward.",
+  "start": 16.94,
+  "end": 17.42
+ },
+ {
+  "word": "A",
+  "start": 17.82,
+  "end": 17.985
+ },
+ {
+  "word": "blade",
+  "start": 18.045,
+  "end": 18.39
+ },
+ {
+  "word": "pushes",
+  "start": 18.45,
+  "end": 18.84
+ },
+ {
+  "word": "the",
+  "start": 18.9,
+  "end": 19.155
+ },
+ {
+  "word": "staple",
+  "start": 19.215,
+  "end": 19.605
+ },
+ {
+  "word": "down,",
+  "start": 19.665,
+  "end": 20.01
+ },
+ {
+  "word": "and",
+  "start": 20.16,
+  "end": 20.415
+ },
+ {
+  "word": "each",
+  "start": 20.475,
+  "end": 20.775
+ },
+ {
+  "word": "leg",
+  "start": 20.835,
+  "end": 21.09
+ },
+ {
+  "word": "moves",
+  "start": 21.15,
+  "end": 21.495
+ },
+ {
+  "word": "along",
+  "start": 21.555,
+  "end": 21.9
+ },
+ {
+  "word": "its",
+  "start": 21.96,
+  "end": 22.215
+ },
+ {
+  "word": "groove.",
+  "start": 22.275,
+  "end": 22.71
+ },
+ {
+  "word": "But",
+  "start": 23.11,
+  "end": 23.365
+ },
+ {
+  "word": "the",
+  "start": 23.425,
+  "end": 23.68
+ },
+ {
+  "word": "next",
+  "start": 23.74,
+  "end": 24.04
+ },
+ {
+  "word": "report",
+  "start": 24.1,
+  "end": 24.49
+ },
+ {
+  "word": "must",
+  "start": 24.55,
+  "end": 24.85
+ },
+ {
+  "word": "hold",
+  "start": 24.91,
+  "end": 25.21
+ },
+ {
+  "word": "forever,",
+  "start": 25.27,
+  "end": 25.75
+ },
+ {
+  "word": "so",
+  "start": 25.9,
+  "end": 26.11
+ },
+ {
+  "word": "the",
+  "start": 26.17,
+  "end": 26.425
+ },
+ {
+  "word": "parent",
+  "start": 26.485,
+  "end": 26.875
+ },
+ {
+  "word": "turns",
+  "start": 26.935,
+  "end": 27.28
+ },
+ {
+  "word": "the",
+  "start": 27.34,
+  "end": 27.595
+ },
+ {
+  "word": "plate",
+  "start": 27.655,
+  "end": 28
+ },
+ {
+  "word": "again.",
+  "start": 28.06,
+  "end": 28.45
+ },
+ {
+  "word": "Tomorrow,",
+  "start": 28.85,
+  "end": 29.375
+ },
+ {
+  "word": "this",
+  "start": 29.525,
+  "end": 29.825
+ },
+ {
+  "word": "slip",
+  "start": 29.885,
+  "end": 30.185
+ },
+ {
+  "word": "will",
+  "start": 30.245,
+  "end": 30.545
+ },
+ {
+  "word": "be",
+  "start": 30.605,
+  "end": 30.815
+ },
+ {
+  "word": "easier",
+  "start": 30.875,
+  "end": 31.265
+ },
+ {
+  "word": "to",
+  "start": 31.325,
+  "end": 31.535
+ },
+ {
+  "word": "remove.",
+  "start": 31.595,
+  "end": 32.03
+ }
+]

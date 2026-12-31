@@ -1,0 +1,201 @@
+[
+ {
+  "id": "painted-hosts",
+  "cinematic": false,
+  "name": "Painted Cartoon Hosts",
+  "group": "General styles",
+  "example": "styles/painted-hosts/example",
+  "prompt": "A hand-painted cartoon world, the look of the example folder: kit painted world (plan.world = 'painted'), two authored colours per surface (lit and a hued shade, never grey), one colour family plus one accent, flat 2D ball-head characters from kit/character.js inside a 3D set, captions from kit/captions.js (1-3 words, Arial Black, white with dark stroke), camera keys on word frames, dissolves for changes of place. Read styles/painted-hosts/STYLE_KIT.md for the rules and the calls."
+ },
+ {
+  "id": "real-people",
+  "name": "Real People 3D",
+  "group": "General styles",
+  "prompt": "Game-quality realistic 3D people who act out the story with their whole body and hands, in bright, warm, slightly stylised real places, like a polished 3D explainer short.\nBUILD: read the header comments of kit/people.js (cast, body motion, walking, gaze, mood, hold = hands on props) and kit/photo.js (light, lens, materials), then the example. world: 'painted' with plan.render = photo.render. Never open kit/people/*.js or kit/photo/*.js: they are megabytes of base64.\nPEOPLE FIRST: every sentence shows a person doing something you can name: talking with open hands, pressing a button, taking, lifting, pushing, pointing, walking, sitting, waiting, reacting. In every shot at least one hand has a job. Use 2-4 different people in a video, each keeping the same clothes and role. Use p.hold() for every touch and move the prop, so the hand really stays on it; never let an object float or a hand miss. Vary the talk clip offset between people so nobody moves in sync. Let people look at what matters, then at each other or the camera. Set a mood that fits each beat. Only use say() for a person who is really the one speaking; in a narrated video people act silently.\nMECHANISM: when the story explains something hidden, show it as a clean cutaway or see-through part in the same realistic materials, large in frame, with one glowing accent colour, and keep a person or a hand in the picture for scale when possible.\nPLACES: teal, mustard, coral and cream walls and props, dark wood, a few recognisable real objects with bevelled edges, warm practical lamps. Fill the background; no empty grey rooms. Real sizes in metres.\nLIGHT: photo image light, one warm key from the front left with soft shadows, a cool rim from behind, faces always well lit.\nCAMERA: eye level, 28-38 degree lens, chest-up and waist-up shots 1.3-2.5 m away, one wide per place, macro shots of hands and props with shallow focus. Slow push or slide, short 8-frame dissolves between angles, a new angle every 3-5 seconds. Never closer than 0.9 m to a face, never behind a wall or a person's back.\nLETTERING: captions only, plus at most a few short bold labels on the mechanism.",
+  "example": "styles/real-people/example"
+ },
+ {
+  "id": "block-buddies",
+  "name": "Block Buddies",
+  "group": "General styles",
+  "prompt": "Blocky video-game avatars who act out a short, emotional story, like the most watched game-character animations: big square bodies with crisp edges, thick arms and bending elbows and knees, rounded heads, simple black oval eyes, thin brows and a small mouth that carry every feeling. Calibrated in styles/block-buddies/STYLE.md and its example; read both first. Use styles/block-buddies/blocky.js (createBuddy, pose, touch, run, JUMP, idle, mixPose, createLight, world parts) with the lens of kit/photo.js; do not build other characters. Bright game maps from plain blocks with crisp edges (platforms, lava, towns), no studs. Clean white game light, blue sky, flat plastic colours, everything sharp near and far, chase camera behind runners, close-ups for feelings, looks from above for danger. Every sentence shows a buddy doing or feeling something; faces change on the word. Hands really touch what they hold. Always design your own characters: no known game character, logo or name.",
+  "example": "styles/block-buddies/example"
+ },
+ {
+  "id": "clay-diorama",
+  "name": "Thumbprint Clay",
+  "group": "General styles",
+  "prompt": "Clay stop-motion diorama: every object is plasticine from clay() (matte, thumb dents, tool marks) on lumpy() hand-shaped geometry, a tabletop set on a curved paper backdrop(), warm soft key light with real soft shadows from lightDiorama() called at the end of build, tilt-shift miniature blur via plan.render = tiltShift(ctx), characters and props animated on stepped(t) at 12 fps while the camera moves smoothly. Use styles/clay-diorama/clay.js. Guide: styles/clay-diorama/STYLE.md and its example.",
+  "example": "styles/clay-diorama/example"
+ },
+ {
+  "id": "toy-bricks",
+  "cinematic": true,
+  "name": "Snap-Together Bricks",
+  "group": "General styles",
+  "prompt": "A world assembled from snap-together plastic bricks: instanced boxes with stud cylinders on top, a glossy clearcoat material, saturated primary colours, and small blocky figures with rounded square heads. Things build themselves brick by brick on a stepped clock; studio lighting with a soft contact shadow.",
+  "example": "styles/toy-bricks/example"
+ },
+ {
+  "id": "exploded-view",
+  "name": "Studio Parts Spread",
+  "group": "General styles",
+  "prompt": "A clean product breakdown on a seamless light-grey studio sweep: the object floats, then its parts slide apart along their own axes in tidy steps, with thin leader lines and small sans-serif labels; arrows or a simple flow diagram can appear between parts. Soft even studio light, gentle contact shadows, smooth matte plastic and brushed metal, a slow turntable camera.",
+  "example": "styles/exploded-view/example"
+ },
+ {
+  "id": "silhouette",
+  "name": "Twilight Silhouettes",
+  "group": "General styles",
+  "prompt": "Ink silhouette / shadow-puppet look, backlit.\nTECHNIQUE: every foreground object and character is a solid pure black shape (MeshBasicMaterial #0A0A0F, no lighting, no detail) seen almost side-on, so it reads only by its outline - design shapes and poses so the outline alone tells the story (profiles, clear gaps between limbs and props, no overlapping that merges shapes). Build depth with 3-5 layers at different distances: the nearest layer pure black, each layer behind it a lighter, hazier version of the sky colour (atmospheric perspective; mix the layer colour toward the sky by distance, or use scene fog with MeshBasic + fog: true). The camera moves sideways slowly so layers parallax like a multiplane stage.\nSKY: a large glowing gradient behind everything (a full-screen plane or sky sphere with a vertical gradient shader): e.g. deep indigo at the top, through magenta, to hot orange or pale gold at the horizon; or a pale blue dawn. Optional low sun disk with a soft bloom glow behind the main subject so it is rim-lit; at most a thin warm rim line on the key silhouette.\nDETAIL: fine lace-like cut-outs (leaves, grass tips, bat wings, ropes) to show it is cut paper; small floating particles or stars catching light are allowed.\nMOTION: slow and graceful, puppet-like joint rotation, gentle parallax; important moments shown by a change in shape (a wing opening, a sound wave ring expanding in the sky colour).\nAVOID: any interior detail or texture on silhouettes, mid-grey foreground objects, busy overlapping shapes, a flat single-colour sky.",
+  "example": "styles/silhouette/example"
+ },
+ {
+  "id": "photoreal",
+  "cinematic": true,
+  "name": "Cinematic Realism",
+  "group": "General styles",
+  "prompt": "Current-generation game-engine realism, cinematic.\nMATERIALS: MeshPhysicalMaterial everywhere with believable values: metals (metalness 1, roughness 0.2-0.5, slight anisotropic feel via roughness variation), painted surfaces, rubber, glass (transmission, ior 1.5, thickness), clearcoat on cars and lacquer; procedural detail with canvas-made roughness/normal maps (scratches, dust, edge wear); nothing flat or plastic-looking.\nLIGHT: physically based - an HDR-like environment (RoomEnvironment through PMREMGenerator, or a gradient sky env) for reflections, one strong sun / key light with soft PCF shadows (shadow map 2048+), contact shadows / ambient occlusion (SAOPass or baked darkening in crevices), ACESFilmic tone mapping, exposure set per shot.\nLENS AND POST: real camera behaviour - focal length 35-85 mm feel (fov 20-40), shallow depth of field on close-ups (BokehPass), subtle bloom only on true highlights, slight vignette and very light film grain; motion is weighty and physically plausible (ease-in/out, no snapping).\nCOMPOSITION: grounded scenes with scale cues (hands, tools, floor, horizon), cinematic framing (rule of thirds, foreground elements for depth).\nAVOID: cartoon proportions, outlines, flat colour, over-saturated colours, floating objects without contact shadows.\nEXTRA (three.js realism checklist): renderer.outputColorSpace = SRGBColorSpace; tone mapping ACESFilmic or, if highlights clip and colours look harsh, AgX / Neutral, with toneMappingExposure tuned per shot (start at 1.0); scene.environment from PMREMGenerator and scene.environmentIntensity balanced against the sun (fully metallic parts need the environment, they reflect nothing else); shadow.bias / normalBias set so there is no acne or peter-panning; physically sized scene (metres) so lights and DOF behave. Check a still at the end of each shot: if anything looks like plastic, lower metalness/raise roughness variation and add a roughness map.",
+  "example": "styles/photoreal/example"
+ },
+ {
+  "id": "hand-painted",
+  "name": "Sunlit Brushwork",
+  "group": "General styles",
+  "prompt": "A hand-painted indie-game look: everything looks painted with a brush, not rendered.\nTEXTURES: every surface carries a canvas-painted texture with visible brush strokes and painted-in light: warm highlights painted on top edges, cool darker colour in the lower parts and crevices (bake lighting into the texture), soft colour variation, no photographic detail. Use MeshBasicMaterial or MeshToonMaterial with a soft 3-step ramp so the painted light reads, plus a light rim light.\nSHAPES: stylised and exaggerated - chunky, slightly tapered, wobbly silhouettes, oversized hands/tools, no perfectly straight lines; bevelled edges painted lighter.\nATMOSPHERE: strong colour-graded mood (e.g. warm golden foreground against teal-blue background), painted volumetric light shafts (additive transparent planes), floating particles (pollen, embers, magic motes), depth fog tinted with the sky colour; backgrounds as layered painted cards.\nPALETTE: rich, saturated but harmonious, 2-3 dominant hues per scene, deep coloured shadows (never grey or black).\nMOTION: lively and readable - anticipation and follow-through, swaying foliage, glowing pulses on important objects.\nAVOID: photoreal PBR, plain untextured colours, harsh black shadows, pixel art, outlines.\nEXTRA (how painted games do it): each material is essentially three painted tones - a shadow colour, a base colour and a highlight colour (e.g. gold = deep orange-brown shadow, strong mid gold, pale yellow highlight) - painted directly into the texture by height and facing (top edges lit, undersides dark), so the look does not depend on engine lighting; keep real-time light weak (a soft ambient plus a coloured rim) and let the paint carry the form. Paint with large, confident strokes (draw the texture on a canvas with many semi-transparent brush dabs), never noise.",
+  "example": "styles/hand-painted/example"
+ },
+ {
+  "id": "voxel",
+  "name": "Cube World",
+  "group": "General styles",
+  "prompt": "A world built entirely from cubes.\nTECHNIQUE: every object - terrain, characters, props, water, clouds - is made of equal-size cubes on one grid (use InstancedMesh with BoxGeometry for performance; one cube = one voxel, 0.1-0.25 units). No rounded or smooth geometry anywhere. Characters are blocky figures (box head, box body, box limbs) that move by rotating whole parts; things appear or break apart cube by cube.\nSHADING: MeshLambertMaterial or MeshStandardMaterial with flat colour per cube and slight random brightness variation (+-5 %) per cube so surfaces read as built from blocks; ambient occlusion feel by darkening cubes in corners; one sun light with crisp shadows; soft sky-blue ambient.\nPALETTE: clean, saturated, natural (grass green, dirt brown, stone grey, water blue with transparency, sand), plus bright accent cubes for the subject.\nCAMERA: three-quarter view over a floating voxel island or room cut-out (show the cut edge with dirt layers), slow orbits; a few shots at eye level to feel like being in the world.\nMOTION: step-wise and satisfying - cubes snap into place, water flows cube by cube, small cube particles burst on impacts.\nAVOID: smooth spheres or cylinders, textures with fine detail, outlines, non-grid placements.\nEXTRA (voxel AO, the thing that makes it look right): darken each cube face corner by how many of its 8 neighbouring voxels are filled (the classic per-vertex AO of block worlds: 0-3 neighbours -> 1.0 / 0.8 / 0.6 / 0.45 brightness), baked into vertex colours; for that, build visible faces into one merged BufferGeometry per object (skip faces hidden between touching cubes) instead of one InstancedMesh, and flip the quad diagonal where the AO gradient would otherwise interpolate wrongly. This soft corner darkening is what makes voxel scenes read as solid blocks.",
+  "example": "styles/voxel/example"
+ },
+ {
+  "id": "thermal",
+  "name": "Thermal Vision",
+  "group": "General styles",
+  "prompt": "The whole video seen through a thermal (infrared) camera.\nLOOK: every surface is coloured by its temperature, not its material: a false-colour palette (ironbow: black -> deep purple -> magenta -> orange -> yellow -> white for the hottest) driven by a per-object or per-vertex 'heat' value; smooth gradients across surfaces (heat spreads), hot spots bloom slightly. No real lighting or texture detail - shapes read by their temperature differences, plus a faint edge enhancement so outlines stay readable.\nHUD: a camera overlay - a vertical temperature scale bar on one side with min/max °C, a crosshair in the centre with a live temperature readout, small corner brackets, a timestamp; mono font.\nTECHNIQUE: ShaderMaterial on everything with a heat uniform/attribute mapped through a 1D palette texture; animate heat over time (things warm up, cool down, heat flows along a pipe); a slight sensor noise and a soft blur so it feels like a real thermal image.\nMOTION: the story is told by heat changing - a cold drink sweating, a hot engine, warm air rising as a glowing plume.\nAVOID: normal colours, specular highlights, sharp photographic textures, more than one palette.",
+  "example": "styles/thermal/example"
+ },
+ {
+  "id": "x-ray",
+  "name": "X-Ray Mechanics",
+  "group": "General styles",
+  "prompt": "See-through cutaway that shows the mechanism inside an everyday object.\nLOOK: the outer shell (casing, body, walls) is rendered as a ghost: a fresnel shader that is almost transparent face-on and glows pale cyan at the silhouette edges, with depthWrite off, so the outline stays readable but you see through it. The internal parts are solid and the stars of the shot: opaque, crisp, in warm contrasting colours (orange springs, yellow gears, red wires) with a soft emissive glow and a little bloom. Background: deep navy with a faint grid, like a scanner screen.\nTECHNIQUE: two render layers or materials - shell (additive fresnel, rim power ~2-3, faint inner fill) and internals (MeshStandard + emissive); a slow scan line sweeping over the object that briefly brightens what it passes; small technical labels with leader lines naming parts.\nMOTION: the object starts solid and normal, then the shell fades to x-ray as the camera moves closer; the internal mechanism moves clearly (the part the narration is about highlighted).\nCAMERA: slow orbit and push-in, product-shot framing, the object large and centred.\nAVOID: transparent internals, cluttered overlapping ghost layers, pure white glow that hides parts, a black-only background.",
+  "example": "styles/x-ray/example"
+ },
+ {
+  "id": "clean-line",
+  "name": "Clear Line Comics",
+  "group": "General styles",
+  "prompt": "European clean-line comic (bande dessinée) look.\nLOOK: uniform black outlines of one weight on every object and character (silhouette plus important inner contours, no hatching, no line weight variation), flat areas of colour with no gradients or shadows inside shapes, a calm, light, slightly desaturated palette (sky blue, warm ochre, brick red, soft green, cream), detailed but tidy backgrounds with clear perspective. Characters with simple round heads, dot eyes and expressive poses.\nTECHNIQUE: MeshBasic flat colour per object plus an outline pass (inverted hull or edge-detection post-process on depth + normals) tuned to a constant 2-3 px black line; no lighting except optional single flat shadow shapes cast on the ground in a darker flat tone; optional speech-bubble or caption boxes in hand-lettered caps.\nMOTION: clear, readable, comic-panel staging - the camera often holds like a panel, then moves; occasional split-screen panels with gutters for before/after.\nAVOID: gradients, soft shadows, textures, thick or varying lines, neon colours.",
+  "example": "styles/clean-line/example"
+ },
+ {
+  "id": "microscope",
+  "name": "Electron Microscope",
+  "group": "General styles",
+  "prompt": "The world seen through a scanning electron microscope.\nLOOK: greyscale surfaces with the typical SEM shading - strong edge brightening on every rim and ridge (fresnel-like: edges bright, faces facing the viewer darker), deep focus (everything sharp), fine grainy noise, no colour; optionally a subtle false-colour tint on the subject only (one or two soft colours) as scientists add to SEM images. Surfaces are rich in micro-structure: fibres, hooks, pores, crystals, scales built procedurally.\nHUD: a bottom info bar like a real SEM image - scale bar (e.g. 100 µm), magnification (x500), kV value, in a small white mono font on black.\nTECHNIQUE: ShaderMaterial with brightness = base + k * (1 - dot(N, V))^p, plus noise; light from the 'detector' direction; scenes zoom from a normal-sized object into ever higher magnification, each step a new microscopic landscape.\nMOTION: slow, steady zooms and pans like a microscope operator; small mechanical actions (a hook catching a loop, a fibre bending).\nAVOID: full colour, soft depth of field, cartoon shapes, smooth plastic surfaces.",
+  "example": "styles/microscope/example"
+ },
+ {
+  "id": "scale",
+  "name": "Scale Pullback",
+  "group": "General styles",
+  "prompt": "'How big is X, really?' as a true-to-scale 3D size comparison. LOOK: a setting that fits the subject - deep space with faint stars for planets, a soft neutral studio floor for animals, buildings or objects. TRUE relative sizes: work them out from real numbers first (Moon 0.27 Earths across, Jupiter 11.2, Sun 109) and keep every object to scale. Procedural surfaces from seeded noise (no image downloads). Small clean labels with thin leader lines, one big caption with the comparison number ('109 Earths across'). MOTION: start on the familiar small thing, big and recognisable, labelled; the camera pulls back slowly and steadily and a bigger thing comes into frame, dwarfing it; the payoff shows the giant filling the frame with the familiar thing as a tiny labelled dot in front of it. Surfaces keep moving (a boiling sun, drifting clouds) while the camera drifts. Every shot: one readable establishing view, then a cut to a close-up payoff someone gets in one look, then calm living motion (never a freeze). Physically sensible: nothing teleports or appears from nowhere, things land on something already there. Big shapes, high contrast, few words; it must still read as a thumbnail. Seeded randomness only.",
+  "example": "styles/scale/example"
+ },
+ {
+  "id": "versus",
+  "name": "Split Screen Duel",
+  "group": "General styles",
+  "prompt": "'X vs Y' as a split screen: two ways to do the same thing. LOOK: black background, flat white figures and props in clean thick line-art, one orange accent (#d97757); graphic and minimal. Split screen stacked: the first idea in the top half, the second in the bottom half, each labelled in heavy caps in its top-left corner, a thin divider with a small 'VS' between them, a big counter in each half. Pick one activity that shows the difference at a glance (shooting hoops, running, writing pages, lifting, serving customers) and use it in both halves. MOTION: both start the same; the top one quits or takes the shortcut (the counter stops and greys out), the bottom one keeps a steady rhythm and its counter climbs in orange with every rep. Props obey physics: a ball arcs under gravity, the net reacts, balls return by a chute or rack - none teleports. Every shot: one readable establishing view, then a cut to a close-up payoff someone gets in one look, then calm living motion (never a freeze). Physically sensible: nothing teleports or appears from nowhere, things land on something already there. Big shapes, high contrast, few words; it must still read as a thumbnail. Seeded randomness only.",
+  "example": "styles/versus/example"
+ },
+ {
+  "id": "newgen-marble-sorter",
+  "name": "Brass Marble Run",
+  "group": "AI Workflows & Tech Reviews",
+  "prompt": "Roll glass beads through hinged brass gates and split their paths at a prism. Use bevelled Standard materials with a broad soft key and contact shadows. Track in perspective with thin leader lines to upright sans labels. Use the three.js kit with #F2EFE9, #D4AF37, #2563EB, #18181B, #DDD7CC. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-ocean-relay",
+  "name": "Subsea Signal",
+  "group": "Business, Money & Global Maps",
+  "prompt": "Track a pulse around a relief globe and dive into concentric cable sleeves. Use rough dark meshes, a narrow rim light and fine luminous contours. Ease a perspective camera forward under small spaced capitals. Use the three.js kit with #142235, #344A61, #ECF2F6, #1761AB, #65CEDD, #FFAD52. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-portrait-atlas",
+  "name": "Engraved Faces Map",
+  "group": "Business, Money & Global Maps",
+  "prompt": "Dissolve etched profiles into coastlines and draw sea routes in hops. Texture shallow relief with paper grain and raking light. Pan overhead with crisp ink boundaries and serif place names. Use the three.js kit with #FCF8EE, #211711, #E61710, #E4BD78, #87B9BB, #203D62. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-crescent-board",
+  "name": "Battle Counters",
+  "group": "Business, Money & Global Maps",
+  "prompt": "Slide tightly spaced ranks of painted counters into a curved formation. Texture shallow relief with paper grain and raking light. Pan overhead with crisp ink boundaries and serif place names. Use the three.js kit with #E5CB99, #9F192C, #184C98, #F5C765, #FFF4D7, #488F91, #312016. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-boundary-lens",
+  "name": "Map Pin Zoom",
+  "group": "Business, Money & Global Maps",
+  "prompt": "Keep a pin centred while relief resolves into intricate local boundaries. Texture shallow relief with paper grain and raking light. Pan overhead with crisp ink boundaries and serif place names. Use the three.js kit with #0D304E, #768445, #DFCB96, #D00D30, #050507, #FFFFFF. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-vanishing-divide",
+  "name": "Border Dissolve",
+  "group": "Business, Money & Global Maps",
+  "prompt": "Fade a border segment by segment while neighbouring fills merge. Texture shallow relief with paper grain and raking light. Pan overhead with crisp ink boundaries and serif place names. Use the three.js kit with #1585AB, #F2F2F2, #F55464, #8EA2F9, #F690F6, #FFDE14. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-lens-ballet",
+  "name": "Glass Lens Align",
+  "group": "Cinematic Essays & Visual Craft",
+  "prompt": "Rotate transparent lenses until their refracted colour patches align. Use bevelled Standard materials with a broad soft key and contact shadows. Track in perspective with thin leader lines to upright sans labels. Use the three.js kit with #FBF9F5, #14161C, #E11D48, #93C5FD, #5A5E6B. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-bent-starlight",
+  "name": "Black Hole Halo",
+  "group": "How Things Work & 3D Cutaways",
+  "prompt": "Warp the star field around a dark disc and curve its luminous belt overhead. Use rough dark meshes, a narrow rim light and fine luminous contours. Ease a perspective camera forward under small spaced capitals. Use the three.js kit with #090519, #56245E, #FF5321, #FFBF52, #3865FC, #8EEBFF, #FFFDEB, #FF1015. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-surgical-layers",
+  "name": "Surgical Reveal",
+  "group": "How Things Work & 3D Cutaways",
+  "prompt": "Separate smooth anatomical layers in order and hold each exposed plane. Layer translucent shells under diffuse backlight. Use a macro lens, delicate contour lines and sparse sans labels outside the silhouette. Use the three.js kit with #072A34, #12666B, #ECA378, #D87561, #FFF6E9. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-cosmic-web",
+  "name": "Galaxy Threads",
+  "group": "How Things Work & 3D Cutaways",
+  "prompt": "Drift from a rotating spiral into sparse strands of luminous particles. Use rough dark meshes, a narrow rim light and fine luminous contours. Ease a perspective camera forward under small spaced capitals. Use the three.js kit with #02040C, #235796, #91DFFF, #856ACD, #FE948E, #FFF6E9. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-forum-walk",
+  "name": "Roman Street Descent",
+  "group": "How Things Work & 3D Cutaways",
+  "prompt": "Descend over terracotta roofs to eye height and pass behind successive columns. Use bevelled Standard materials with a broad soft key and contact shadows. Track in perspective with thin leader lines to upright sans labels. Use the three.js kit with #F0E3CB, #CBB494, #AA5032, #762F2B, #C99C51, #394638, #342924. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-winding-trace",
+  "name": "Copper Coil Reveal",
+  "group": "How Things Work & 3D Cutaways",
+  "prompt": "Separate cylindrical shells coaxially and light each copper turn in order. Use bevelled Standard materials with a broad soft key and contact shadows. Track in perspective with thin leader lines to upright sans labels. Use the three.js kit with #F2F2F2, #9E9E9E, #29292C, #BFC1C3, #CB733B, #00F2FA, #F4AC19, #00C848, #FFED16. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-track-replay",
+  "name": "Tyre Track Freeze",
+  "group": "How Things Work & 3D Cutaways",
+  "prompt": "Match the speed of two cars then suspend them above curved tyre traces. Use bevelled Standard materials with a broad soft key and contact shadows. Track in perspective with thin leader lines to upright sans labels. Use the three.js kit with #E71024, #1353C7, #FFC328, #58595D, #0B1018, #F7FAFF. Key motion to the narration and hold the result."
+ },
+ {
+  "id": "newgen-steel-corridor",
+  "name": "Faceless Mannequin Hall",
+  "group": "Investigations, Scams & True Crime",
+  "prompt": "Follow a blank mannequin through pools of light and pause above a floor trace. Use rough dark meshes, a narrow rim light and fine luminous contours. Ease a perspective camera forward under small spaced capitals. Use the three.js kit with #0A1420, #90A4AF, #72E6FF, #FFAA42, #FF3752, #F4F4EC. Key motion to the narration and hold the result."
+ }
+]

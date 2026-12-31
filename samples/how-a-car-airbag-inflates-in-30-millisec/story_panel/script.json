@@ -1,0 +1,29 @@
+{
+ "format": "short",
+ "loop": "the last shot returns to frame 0: same slow-motion side view of the cabin, driver against the full bag, cutaway canister used up",
+ "term": "",
+ "allowed_words": ["airbag", "milliseconds", "sensor"],
+ "beats": [
+  {"role": "hook", "text": "The gas in this airbag was a solid a moment ago.",
+   "visual": "Side view of the cabin, slow motion: the car has stopped at a barrier (front end out of frame), the driver is still moving forward, the bag is already full; a cutaway of the steering wheel shows a small, used-up canister; text SIMULATION",
+   "facts": ["F6", "F7"], "replay": null},
+  {"role": "problem", "text": "When the car crashes, the driver keeps moving toward the wheel.",
+   "visual": "Rewind to the moment the car touches the barrier (front end out of frame); the wheel is still closed; the driver's body slides forward toward it in slow motion",
+   "facts": ["F11", "F13"], "replay": 0},
+  {"role": "solution", "text": "So a sensor detects the crash and starts a tiny burn.",
+   "visual": "Cutaway under the car floor: a small sensor box flashes, a line of light runs along a wire to the steering wheel, a small flame starts inside the canister",
+   "facts": ["F4", "F5", "F13"], "replay": null},
+  {"role": "mechanism", "text": "Its heat changes a solid into gas, and the bag fills in about 30 milliseconds.",
+   "visual": "Cutaway of the canister: solid pellets turn to gas; the bag unfolds out of the wheel; counter runs 0 to ~30 ms",
+   "facts": ["F1", "F5", "F6", "F7", "F8", "F9"], "replay": null},
+  {"role": "complication", "text": "But the driver can reach the full bag at about 40 milliseconds.",
+   "visual": "Side view, slow motion: the driver's chest and head move toward the full, round bag; counter reads ~40 ms",
+   "facts": ["F11"], "replay": null},
+  {"role": "solution", "text": "Small holes allow the gas to escape, so the bag becomes soft.",
+   "visual": "Close view of the bag's side: puffs of gas leave two small holes as the driver presses in; the bag sinks softly",
+   "facts": ["F10"], "replay": null},
+  {"role": "payoff", "text": "The driver stops against gas that was a solid a moment ago.",
+   "visual": "= frame 0: same slow-motion side view, driver at rest against the bag, cutaway canister used up, white powder drifting",
+   "facts": ["F6", "F7", "F10", "F12"], "replay": 0}
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "current": 1,
+ "list": [
+  {
+   "n": 1,
+   "label": "Scene created",
+   "audio": {
+    "frames": 690,
+    "cues": [
+     {
+      "eventId": "chalk-arch",
+      "frame": 29,
+      "name": "pencil on rough paper",
+      "seconds": 1.35,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "turn-pencil",
+      "frame": 88,
+      "name": "soft wooden flick",
+      "seconds": 0.57,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "overhead",
+      "frame": 162,
+      "name": "deep airy sweep",
+      "seconds": 1.33,
+      "syncOffset": 0.35
+     },
+     {
+      "eventId": "imagined-arch",
+      "frame": 231,
+      "name": "rising glass shimmer",
+      "seconds": 1.18,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "settle-gas",
+      "frame": 317,
+      "name": "low soft bass pulse",
+      "seconds": 0.8,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "star-shift",
+      "frame": 368,
+      "name": "delicate crystal chimes",
+      "seconds": 1.23,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "light-deflection",
+      "frame": 437,
+      "name": "resonant string glissando",
+      "seconds": 1.16,
+      "syncOffset": 0.19
+     },
+     {
+      "eventId": "illuminate-source",
+      "frame": 476,
+      "name": "single glass pluck",
+      "seconds": 0.93,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "cross-crown",
+      "frame": 515,
+      "name": "high silk whoosh",
+      "seconds": 1.23,
+      "syncOffset": 0.23
+     },
+     {
+      "eventId": "reach-eye",
+      "frame": 558,
+      "name": "warm bell bloom",
+      "seconds": 1.65,
+      "syncOffset": 0.08
+     },
+     {
+      "eventId": "withdraw",
+      "frame": 583,
+      "name": "quick wooden flick",
+      "seconds": 0.54,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "finish-arch",
+      "frame": 596,
+      "name": "short pencil stroke",
+      "seconds": 0.76,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "match",
+      "frame": 644,
+      "name": "soft harmonic sparkle",
+      "seconds": 1.42,
+      "syncOffset": 0
+     }
+    ],
+    "silences": [
+     {
+      "from": 546,
+      "to": 558,
+      "recovery": 18
+     }
+    ]
+   },
+   "duration": 23,
+   "logo": null,
+   "at": "2026-12-20T08:31:56.368Z"
+  }
+ ]
+}

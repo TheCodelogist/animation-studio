@@ -1,0 +1,28 @@
+{
+  "format": "short",
+  "loop": "the last shot uses the camera of frame 0 again (the split view of the dam); one change: the top gates are closed, only calm water comes out of the base, and the snowy town behind the dam is lit",
+  "allowed_words": ["turbine"],
+  "beats": [
+    {"role": "hook", "text": "Water pouring over this dam makes no electricity. The water that goes through it does.",
+     "visual": "split view of one voxel dam at dusk: on the left the top gates are open and white water pours over the top past a still turbine (cutaway); on the right water comes out of the base past a turning turbine; text OVER vs THROUGH",
+     "facts": ["F7", "F1", "F4"], "replay": null},
+    {"role": "stakes", "text": "On winter evenings, the town needs more electricity from this dam.",
+     "visual": "wide view of a snowy voxel valley town at dusk, wires running from the dam to the town, windows lighting up in a wave, a family cooking in a lit kitchen seen from behind",
+     "facts": ["F10"], "replay": null},
+    {"role": "naive", "text": "So more water pours over the top, but it never touches a turbine.",
+     "visual": "cross-section of the dam: the top gates open wider, white water slides down the outside face past a still turbine; a town power bar in the corner stays flat",
+     "facts": ["F7"], "replay": null},
+    {"role": "solution", "text": "A gate deep inside the dam opens.",
+     "visual": "same cross-section with one change: the top gates close and a gate deep inside the dam slides open",
+     "facts": ["F1", "F5"], "replay": 2},
+    {"role": "mechanism", "text": "Water falls through a pipe and turns a turbine, which turns magnets past copper wire.",
+     "visual": "the camera follows the water down the pipe to the turbine; the turbine shaft turns a ring of magnets inside a ring of copper wire coils; the town power bar rises",
+     "facts": ["F1", "F2", "F5"], "replay": null},
+    {"role": "complication", "text": "But where does all this water go?",
+     "visual": "the water leaves the turbine and moves along a tunnel toward the base of the dam",
+     "facts": ["F4"], "replay": null},
+    {"role": "payoff", "text": "It goes into the river below, and every window is lit.",
+     "visual": "frame 0 camera again (split view of the dam): top gates closed, water coming out of the base into the river, the snowy town behind the dam with every window lit",
+     "facts": ["F4", "F1"], "replay": 0}
+  ]
+}

@@ -1,0 +1,3 @@
+# the same line ends on every computer: the shell scripts need LF, Windows batch files CRLF
+* text=auto eol=lf
+*.bat text eol=crlf

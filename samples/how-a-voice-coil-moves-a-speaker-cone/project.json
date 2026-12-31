@@ -1,0 +1,110 @@
+{
+ "id": "how-a-voice-coil-moves-a-speaker-cone",
+ "title": "How a voice coil moves a speaker cone",
+ "topic": "How a voice coil moves a speaker cone",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-winding-trace"
+ },
+ "style": "newgen-winding-trace",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Copper Coil Reveal in three.js. Bevelled Standard materials, broad soft key, contact shadows. Use #F2F2F2, #9E9E9E, #29292C, #BFC1C3, #CB733B, #00F2FA, #F4AC19, #00C848, #FFED16. Thin leaders, upright sans labels. Light turns in order, time motion to speech and hold.",
+ "setting": "A pale grey studio with one cutaway loudspeaker. Reuse its dark cone, silver frame, fixed ring magnet, copper coil and cylindrical sleeves. Cyan arrows show current, amber arrows show force and soft air ripples show pressure.",
+ "editNotes": "Open on the cone moving air. Push in as shells separate along one axis. Hold the magnet still. Cut close as copper turns light in sequence and move outward. Reverse current arrows and draw the coil inward. Track back to the opening view, reveal air ripples and hold the Voice Coil label.",
+ "created": "2026-12-20T09:32:58.762Z",
+ "stage": "scene",
+ "stale": {
+  "video": true,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx2",
+   "t": 1.0883219954648526,
+   "eventId": "finger-tap",
+   "syncOffset": 0.04501133786848072,
+   "len": 0.53,
+   "name": "soft finger tap on wood",
+   "file": "02.wav",
+   "source": "procedural",
+   "lufs": -31.65
+  },
+  {
+   "id": "fx3",
+   "t": 2.8266666666666667,
+   "eventId": "move-air",
+   "syncOffset": 0.14,
+   "len": 0.73,
+   "name": "soft air puff",
+   "file": "03.wav",
+   "source": "procedural",
+   "lufs": -29.57
+  },
+  {
+   "id": "fx4",
+   "t": 3.81,
+   "eventId": "open-basket",
+   "syncOffset": 0.39,
+   "len": 1.09,
+   "name": "smooth metal slide",
+   "file": "04.wav",
+   "source": "procedural",
+   "lufs": -26.34
+  },
+  {
+   "id": "fx5",
+   "t": 6.663333333333333,
+   "eventId": "return-to-gap",
+   "syncOffset": 0.07,
+   "len": 0.68,
+   "name": "muted mechanism click",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -30.45
+  },
+  {
+   "id": "fx9",
+   "t": 17.773333333333333,
+   "eventId": "inward-stroke",
+   "syncOffset": 0.26,
+   "len": 0.91,
+   "name": "short low suction swoosh",
+   "file": "09.wav",
+   "source": "procedural",
+   "lufs": -27.34
+  },
+  {
+   "id": "fx11",
+   "t": 20.96,
+   "eventId": "last-tap",
+   "syncOffset": 0.04,
+   "len": 0.58,
+   "name": "soft finger tap on wood",
+   "file": "11.wav",
+   "source": "procedural",
+   "lufs": -31.65
+  },
+  {
+   "id": "fx12",
+   "t": 22.571337868480725,
+   "eventId": "copper-reveal",
+   "syncOffset": 0.06199546485260771,
+   "len": 1.36,
+   "name": "gentle bright bell",
+   "file": "12.wav",
+   "source": "procedural",
+   "lufs": -30.13
+  }
+ ],
+ "sample": true
+}

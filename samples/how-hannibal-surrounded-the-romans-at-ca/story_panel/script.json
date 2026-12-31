@@ -1,0 +1,95 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "Return to the opening view of the gold-rimmed Roman counter. Slide the surrounding ranks back to their starting positions as the camera holds that counter in place.",
+ "term": "Cannae",
+ "allowed_words": [
+  "Romans",
+  "Hannibal",
+  "African",
+  "retreat",
+  "riders",
+  "Cannae"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "These Romans push forward. How do they end up surrounded?",
+   "visual": "A gold-rimmed red Roman counter advances as tightly spaced red ranks slide closer on either side of it.",
+   "facts": [
+    "F4",
+    "F9",
+    "F12"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "Their rows are already closer together than usual.",
+   "visual": "The camera rises above the red counters to reveal deep rows with narrow gaps between them.",
+   "facts": [
+    "F4"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "They force Hannibal’s curved center to retreat.",
+   "visual": "The red ranks press against a blue curve that bulges toward them. The blue center slides backward until the curve bends the other way.",
+   "facts": [
+    "F5",
+    "F7"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But his African troops stay in place.",
+   "visual": "The camera widens to reveal dark blue ranks on either side that remain fixed as the lighter blue center retreats.",
+   "facts": [
+    "F6",
+    "F8"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "The Romans crowd into the space between them.",
+   "visual": "The red ranks advance again along the same path, now with dark blue ranks beside them instead of open board.",
+   "facts": [
+    "F9"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "solution",
+   "text": "So the African troops turn and attack both sides.",
+   "visual": "The dark blue counters pivot inward and slide against the exposed edges of the red formation.",
+   "facts": [
+    "F10"
+   ]
+  },
+  {
+   "role": "complication",
+   "text": "By now, the Romans’ riders have been driven off.",
+   "visual": "At the edge of the board, blue counters painted with horses drive matching red horse counters out of view.",
+   "facts": [
+    "F11"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Hannibal’s riders attack from behind.",
+   "visual": "The blue horse counters sweep around and charge into the rear red ranks.",
+   "facts": [
+    "F11"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "At Cannae, Hannibal surrounds these tightly packed Romans.",
+   "visual": "The opening gold-rimmed counter slides closer to its neighbors. The camera rises to reveal blue counters around the entire main red formation.",
+   "facts": [
+    "F1",
+    "F12"
+   ],
+   "replay": 0
+  }
+ ]
+}

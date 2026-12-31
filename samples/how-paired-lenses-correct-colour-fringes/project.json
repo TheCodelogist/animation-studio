@@ -1,0 +1,121 @@
+{
+ "id": "how-paired-lenses-correct-colour-fringes",
+ "title": "How paired lenses correct colour fringes",
+ "topic": "How paired lenses correct colour fringes",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-lens-ballet"
+ },
+ "style": "newgen-lens-ballet",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Glass Lens Align in three.js. Bevelled transparent Standard materials, broad soft key, contact shadows. Use #FBF9F5, #14161C, #E11D48, #93C5FD, #5A5E6B. Track in perspective. Thin lines lead to upright sans labels. Rotate lenses on cue until colour patches align, then hold.",
+ "setting": "A photographer at a cream optical bench aims her camera at a single white star. Reuse the focus dial, photo screen, clear curved lenses in rotating mounts, red and blue light rays and a sliding focus marker.",
+ "editNotes": "Open on her blurry star with a red ring. Push in as she turns the dial and the ring goes blue. Cut sideways to show blue focusing nearer than red. Track the added spreading lens as she swaps in a weaker one. Red and blue meet. Return to the opening shot and hold on the sharper star.",
+ "created": "2026-12-20T07:17:58.502Z",
+ "stage": "scene",
+ "stale": {
+  "video": true,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 3.996666666666667,
+   "eventId": "turn-dial",
+   "syncOffset": 0.47,
+   "len": 1.2,
+   "name": "soft camera dial ratchet",
+   "file": "01.wav",
+   "source": "procedural",
+   "lufs": -30.9
+  },
+  {
+   "id": "fx2",
+   "t": 6.206666666666667,
+   "eventId": "last-detent",
+   "syncOffset": 0.06,
+   "len": 0.55,
+   "name": "small mechanical click",
+   "file": "02.wav",
+   "source": "procedural",
+   "lufs": -28.75
+  },
+  {
+   "id": "fx3",
+   "t": 7.3783219954648525,
+   "eventId": "turn-crown",
+   "syncOffset": 0.055011337868480725,
+   "len": 0.65,
+   "name": "soft glass tick",
+   "file": "03.wav",
+   "source": "procedural",
+   "lufs": -27.95
+  },
+  {
+   "id": "fx4",
+   "t": 10.4,
+   "eventId": "lower-spreader",
+   "syncOffset": 0.1,
+   "len": 0.85,
+   "name": "lens mount click",
+   "file": "04.wav",
+   "source": "procedural",
+   "lufs": -30.6
+  },
+  {
+   "id": "fx5",
+   "t": 10.983333333333333,
+   "eventId": "slide-detector",
+   "syncOffset": 0.75,
+   "len": 1.15,
+   "name": "sliding rail stop",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -26.21
+  },
+  {
+   "id": "fx6",
+   "t": 13.16,
+   "eventId": "lift-spreader",
+   "syncOffset": 0.24,
+   "len": 0.68,
+   "name": "quick airy swish",
+   "file": "06.wav",
+   "source": "procedural",
+   "lufs": -26.41
+  },
+  {
+   "id": "fx7",
+   "t": 14.043333333333333,
+   "eventId": "seat-weak-lens",
+   "syncOffset": 0.09,
+   "len": 0.75,
+   "name": "precision metal snap",
+   "file": "07.wav",
+   "source": "procedural",
+   "lufs": -27.99
+  },
+  {
+   "id": "fx8",
+   "t": 14.84,
+   "eventId": "converge-blue",
+   "syncOffset": 0.06,
+   "len": 1.35,
+   "name": "delicate glass chime",
+   "file": "08.wav",
+   "source": "procedural",
+   "lufs": -32.02
+  }
+ ],
+ "sample": true
+}

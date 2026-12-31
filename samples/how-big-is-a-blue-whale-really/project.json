@@ -1,0 +1,43 @@
+{
+ "id": "how-big-is-a-blue-whale-really",
+ "title": "How big is a blue whale, really?",
+ "topic": "How big is a blue whale, really?",
+ "style": "scale",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Top-down ocean from just above: deep teal to navy water, sun glints, gentle swell from seeded noise. Whale slate blue-grey with pale mottling. Board bright orange. Thin white court lines. Small labels, thin leader lines, one big white caption. Slow steady pull-backs, water always moving.",
+ "setting": "One calm patch of open ocean, seen from above. A 3.2 m orange paddleboard with a 1.8 m paddler floats on it. Below, a 33.5 m blue whale glides past, about 10 boards long. A 28 m basketball court outline lies on the water surface, to scale.",
+ "editNotes": "Open close on the board as a dark shape slides under it. Pull back: it keeps going, no end in view. Cut wide: whole whale, board a tiny labelled dot. A court outline traces out from the board: '28 m' vs '33.5 m'. Hold for the caption '150 tonnes'. Cut back to the board: the tail slips under and sinks away.",
+ "created": "2026-12-12T20:50:12.859Z",
+ "stage": "done",
+ "manual": false,
+ "sfx": [
+  {
+   "id": "fx4",
+   "t": 15.1,
+   "len": 0.5,
+   "name": "Court ruler snap",
+   "file": "04.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 20.7,
+   "len": 0.6,
+   "name": "Whale ruler snap",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 26.85,
+   "len": 1.2,
+   "name": "Heavy weight thud",
+   "file": "06.wav",
+   "source": "procedural"
+  }
+ ],
+ "sample": true
+}

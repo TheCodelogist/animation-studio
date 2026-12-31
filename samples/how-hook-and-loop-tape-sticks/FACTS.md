@@ -1,0 +1,20 @@
+# FACTS - How hook-and-loop tape sticks
+
+Fast mode: 5 web searches/fetches, 12 rows. Patents opened on Google Patents / USPTO; posts on a maker's website are its own blog (vendor claims).
+
+| # | Claim | Source | Value | Confidence |
+|---|---|---|---|---|
+| F1 | In 1941, after a walk in the Alps with his dog, George de Mestral found burdock burrs stuck to his clothes and to his dog's fur | https://en.wikipedia.org/wiki/George_de_Mestral ; https://lemelson.mit.edu/resources/george-de-mestral | 1941, burrs on clothes and dog's fur | High |
+| F2 | Under a microscope he saw the burrs are covered with hundreds of tiny hooks that catch on loops (fabric, fur) | https://en.wikipedia.org/wiki/George_de_Mestral ; https://lemelson.mit.edu/resources/george-de-mestral | hundreds of tiny hooks | High |
+| F3 | A hook-and-loop fastener works by mechanical catch, not glue: woven or extruded hooks on one strip connect to textile loops on the other strip; the design copies the burdock burr | https://www.velcro.com/news-and-blog/2023/02/how-do-velcro-brand-fasteners-work/ | hooks on one side, loops on the other | High |
+| F4 | The hooks are synthetic, nylon named as the example; formed by heat so the thread keeps its hook shape | https://patents.google.com/patent/US2717437A/en | nylon hooks, heat-set | High |
+| F5 | To separate the two pieces you must pull them apart "with some energy"; after separation the hooks return to their original shape (so the strip can close again) | https://patents.google.com/patent/US2717437A/en | hooks return to their shape | High |
+| F6 | It took about ten years to make a machine process that worked; Swiss application 1951, US patent granted 1955 (sources give 1954 or 1955 for the Swiss grant) | https://en.wikipedia.org/wiki/George_de_Mestral ; https://www.wipo.int/en/web/ip-advantage/w/stories/the-velcro-ip-story ; https://patents.google.com/patent/US2717437A/en | about 10 years; US 1955 | Medium |
+| F7 | The name comes from French "velours" (velvet) and "crochet" (hook) | https://en.wikipedia.org/wiki/George_de_Mestral ; https://lemelson.mit.edu/resources/george-de-mestral | velours + crochet | High |
+| F8 | Peeling opens the fastener one row of hooks at a time, a little at a time, until all hooks are free | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6755809 | row by row | High |
+| F9 | The fastener holds much more strongly in shear (the two strips pulled along each other) than in peel; shear strength is what holds it closed in normal use | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6755809 ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5761775 | shear > peel | High |
+| F10 | Example test for one standard hook/loop pair (older data in a patent): peel about 1.2 psi, shear about 14 psi along the length. Product-specific; say "about ten times" only with this hedge | https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/5761775 | peel ~1.2 psi, shear ~14 psi (one product) | Medium |
+| F11 | Lint, dust, hair and fibres collect in the spaces between the hooks and stop the loops from reaching them; clean with a brush or another hook strip; keep it closed while washing; the patent says clogging is worse in washing and drying machines | https://www.velcro.com/news-and-blog/2024/03/how-long-do-velcro-brand-fasteners-last/ ; https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/9119444 | lint blocks the hooks | High |
+| F12 | Every opening the hooks pull on the loops and wear them; repeated use can bend or break single hooks; "cycle life" = open-close cycles until it loses 50 % of its first strength | https://www.velcro.com/news-and-blog/2024/03/how-long-do-velcro-brand-fasteners-last/ | wear per opening; 50 % definition | High |
+
+Not used (could not verify a source): in shear, hooks that slip can catch new loops (one search summary, source not opened) - do not cite. No sourced claim about what makes the ripping sound - the script may play the sound but must not explain it. No survey of what people believe (e.g. "people think it is glue") - no belief may be given to viewers.

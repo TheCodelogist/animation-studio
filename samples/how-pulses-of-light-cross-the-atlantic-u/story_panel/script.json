@@ -1,0 +1,103 @@
+{
+ "format": "short",
+ "method": "journey",
+ "answer_words": [
+  "Atlantic",
+  "United",
+  "States",
+  "Spain"
+ ],
+ "loop": "The camera returns from Dad’s screen to the girl’s phone as her hand begins the same wave that opens the video.",
+ "term": "MAREA",
+ "allowed_words": [
+  "underwater",
+  "pulses",
+  "fibre",
+  "repeaters",
+  "Atlantic",
+  "MAREA"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "How far can this girl’s video travel underwater?",
+   "visual": "A girl waves at her phone as she sends a video to Dad. A gold marker leaves the video thumbnail and follows the connection towards the coast of a relief globe.",
+   "facts": [
+    "F1",
+    "F3"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "A laser sends her video as pulses of light.",
+   "visual": "The camera follows the gold marker into a coastal transmitter. A laser produces a pattern of bright pulses. A thin gold ring marks a pulse to follow.",
+   "facts": [
+    "F3"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "Steel wires protect the glass inside the cable.",
+   "visual": "The camera dives beneath the sea. The cable’s outer jacket and copper tube slide apart to reveal a ring of steel wires around the central tube of glass fibres.",
+   "facts": [
+    "F4",
+    "F5"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "A glass fibre guides the light by internal reflection.",
+   "visual": "The camera enters a magnified glass fibre. The marked pulse reflects repeatedly at the inner boundary as the fibre curves along the seabed.",
+   "facts": [
+    "F6"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But the light gets weaker with distance.",
+   "visual": "The camera tracks the marked pulse along a long stretch of glass. Its glow steadily fades until the pulse is barely visible inside the gold ring.",
+   "facts": [
+    "F7",
+    "F10"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "So repeaters along the cable boost the light.",
+   "visual": "Repeat the same tracking shot with a cylindrical repeater in the path. The faint pulse enters its housing and emerges bright enough to continue along the glass.",
+   "facts": [
+    "F8",
+    "F10"
+   ],
+   "replay": 4
+  },
+  {
+   "role": "reveal",
+   "text": "The light crosses the Atlantic from the United States to Spain.",
+   "visual": "The camera rises from the cable to the relief globe. The gold marker follows the seabed route from Virginia Beach across the Atlantic to the Bilbao area. The coastlines and country labels appear.",
+   "facts": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "role": "stage",
+   "text": "A receiver turns the light into an electrical signal.",
+   "visual": "The marked pulse enters a receiver at the far shore. The optical path ends at a detector and an electrical signal continues along a metal contact.",
+   "facts": [
+    "F11"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "Her video could reach Dad through MAREA.",
+   "visual": "Dad watches the girl wave on his phone and waves back. The globe behind the phones shows the possible route and its name. The camera enters the video and matches the opening shot of the girl.",
+   "facts": [
+    "F1",
+    "F3",
+    "F11"
+   ],
+   "replay": 0
+  }
+ ]
+}

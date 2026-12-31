@@ -1,0 +1,119 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "The camera returns to the girl beside the speaker as the cone starts its next outward move, matching the opening frame.",
+ "term": "voice coil",
+ "allowed_words": [
+  "cone",
+  "magnet",
+  "copper",
+  "outward",
+  "inward",
+  "coil"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "How does her speaker make sound?",
+   "visual": "A speaker cone moves toward a girl as she taps her hand on a table. A wide view reveals the speaker beside her.",
+   "facts": [
+    "F9",
+    "F11"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "Her speaker cone must move air.",
+   "visual": "The camera approaches the cone. Small air particles crowd together in front of its surface as it advances.",
+   "facts": [
+    "F9",
+    "F11"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "Inside, the magnet stays still.",
+   "visual": "The speaker separates along its central axis. The cone and copper turns slide forward to reveal the fixed dark ring magnet.",
+   "facts": [
+    "F1",
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "So what does its field push?",
+   "visual": "The copper turns slide back into the narrow gap around the central pole. Field lines cross the gap as the camera moves closer.",
+   "facts": [
+    "F3",
+    "F4",
+    "F6"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "The music signal sends current through copper wire. The magnet's field pushes the wire outward.",
+   "visual": "The same assembled speaker appears in section. Each copper turn lights in order around the hollow sleeve. The sleeve and cone advance together while the magnet stays fixed.",
+   "facts": [
+    "F1",
+    "F4",
+    "F5",
+    "F6",
+    "F9"
+   ],
+   "replay": 3
+  },
+  {
+   "role": "complication",
+   "text": "But the cone must move inward too.",
+   "visual": "The cone pauses at the outward end of its motion. A faint outline marks its original position behind it.",
+   "facts": [
+    "F7",
+    "F9",
+    "F11"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "The music signal reverses the current.",
+   "visual": "Light travels around the copper turns in the opposite direction. The field lines across the gap remain fixed.",
+   "facts": [
+    "F4",
+    "F5",
+    "F7"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Now the field pulls the wire inward.",
+   "visual": "The copper turns and their sleeve travel inward along the central pole. The attached cone follows as the flexible outer edge bends.",
+   "facts": [
+    "F1",
+    "F3",
+    "F7",
+    "F8",
+    "F9"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "The attached cone changes air pressure to make sound.",
+   "visual": "The cone moves in and out. Bands of crowded and spaced air particles travel toward the girl as she taps the table again.",
+   "facts": [
+    "F9",
+    "F11"
+   ]
+  },
+  {
+   "role": "name",
+   "text": "That wire forms the voice coil.",
+   "visual": "The speaker casing becomes transparent for a final view of the bright copper turns. The casing returns as the camera matches the opening view of the girl and speaker.",
+   "facts": [
+    "F1",
+    "F2",
+    "F9"
+   ],
+   "replay": 0
+  }
+ ]
+}

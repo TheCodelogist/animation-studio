@@ -1,0 +1,16 @@
+{
+ "format": "short",
+ "loop": "last shot: the second mouse on the clear glass desk splits into floating layers and its camera chip glows, the same exploded view as frame 0",
+ "term": "",
+ "allowed_words": [],
+ "beats": [
+  {"role": "hook", "text": "This mouse just split into pieces, and there is a tiny camera inside it.", "visual": "frame 0: a mouse on a desk splits into floating layers - shell, buttons, wheel, board, lens - next to a resting hand; the small camera chip on the board glows", "facts": ["F1"], "replay": null},
+  {"role": "stakes", "text": "On a mouse pad, the cursor moves.", "visual": "the parts fall back together onto a cloth mouse pad; the mouse slides and the cursor on the monitor follows it", "facts": ["F7"], "replay": null},
+  {"role": "problem", "text": "On clear glass, the cursor moves badly, or not at all.", "visual": "split screen: the same mouse on a clear glass desk beside the mouse pad; on glass the cursor jumps a little, then stays frozen; text DEMONSTRATION", "facts": ["F5"], "replay": 1},
+  {"role": "mechanism", "text": "The camera takes more than 1000 pictures a second and compares each one with the one before.", "visual": "close cutaway under the mouse: light shines down through the lens onto the mouse pad; small square pictures stack up, two of them side by side show the same marks shifted, and the cursor moves the same way", "facts": ["F1", "F2", "F3", "F4"], "replay": null},
+  {"role": "problem", "text": "Clear glass has almost no marks, so the pictures do not change.", "visual": "two camera pictures of the glass side by side: almost empty grey, nothing shifts; the cursor stays frozen", "facts": ["F3", "F5"], "replay": 3},
+  {"role": "solution", "text": "So we put paper under the mouse.", "visual": "a white sheet of paper slides onto the glass desk under the mouse; the mouse slides and the cursor follows again", "facts": ["F7"], "replay": 2},
+  {"role": "complication", "text": "But some mice need no paper on glass.", "visual": "the paper slides away; a second mouse is set on the clear glass and its cursor moves", "facts": ["F6"], "replay": 2},
+  {"role": "payoff", "text": "Their camera sees dust and tiny scratches on the glass.", "visual": "camera view of the second mouse: dust specks and scratches show as bright dots on black and shift; then the mouse splits into floating layers and its camera chip glows, the same exploded view as frame 0", "facts": ["F6"], "replay": 0}
+ ]
+}

@@ -1,0 +1,432 @@
+[
+ {
+  "word": "This",
+  "start": 0.1,
+  "end": 0.4
+ },
+ {
+  "word": "mouse",
+  "start": 0.46,
+  "end": 0.805
+ },
+ {
+  "word": "just",
+  "start": 0.865,
+  "end": 1.165
+ },
+ {
+  "word": "split",
+  "start": 1.225,
+  "end": 1.57
+ },
+ {
+  "word": "into",
+  "start": 1.63,
+  "end": 1.93
+ },
+ {
+  "word": "pieces,",
+  "start": 1.99,
+  "end": 2.425
+ },
+ {
+  "word": "and",
+  "start": 2.575,
+  "end": 2.83
+ },
+ {
+  "word": "there",
+  "start": 2.89,
+  "end": 3.235
+ },
+ {
+  "word": "is",
+  "start": 3.295,
+  "end": 3.505
+ },
+ {
+  "word": "a",
+  "start": 3.565,
+  "end": 3.73
+ },
+ {
+  "word": "tiny",
+  "start": 3.79,
+  "end": 4.09
+ },
+ {
+  "word": "camera",
+  "start": 4.15,
+  "end": 4.54
+ },
+ {
+  "word": "inside",
+  "start": 4.6,
+  "end": 4.99
+ },
+ {
+  "word": "it.",
+  "start": 5.05,
+  "end": 5.305
+ },
+ {
+  "word": "On",
+  "start": 5.705,
+  "end": 5.915
+ },
+ {
+  "word": "a",
+  "start": 5.975,
+  "end": 6.14
+ },
+ {
+  "word": "mouse",
+  "start": 6.2,
+  "end": 6.545
+ },
+ {
+  "word": "pad,",
+  "start": 6.605,
+  "end": 6.905
+ },
+ {
+  "word": "the",
+  "start": 7.055,
+  "end": 7.31
+ },
+ {
+  "word": "cursor",
+  "start": 7.37,
+  "end": 7.76
+ },
+ {
+  "word": "moves.",
+  "start": 7.82,
+  "end": 8.21
+ },
+ {
+  "word": "On",
+  "start": 8.61,
+  "end": 8.82
+ },
+ {
+  "word": "clear",
+  "start": 8.88,
+  "end": 9.225
+ },
+ {
+  "word": "glass,",
+  "start": 9.285,
+  "end": 9.675
+ },
+ {
+  "word": "the",
+  "start": 9.825,
+  "end": 10.08
+ },
+ {
+  "word": "cursor",
+  "start": 10.14,
+  "end": 10.53
+ },
+ {
+  "word": "moves",
+  "start": 10.59,
+  "end": 10.935
+ },
+ {
+  "word": "badly,",
+  "start": 10.995,
+  "end": 11.385
+ },
+ {
+  "word": "or",
+  "start": 11.535,
+  "end": 11.745
+ },
+ {
+  "word": "not",
+  "start": 11.805,
+  "end": 12.06
+ },
+ {
+  "word": "at",
+  "start": 12.12,
+  "end": 12.33
+ },
+ {
+  "word": "all.",
+  "start": 12.39,
+  "end": 12.69
+ },
+ {
+  "word": "The",
+  "start": 13.09,
+  "end": 13.345
+ },
+ {
+  "word": "camera",
+  "start": 13.405,
+  "end": 13.795
+ },
+ {
+  "word": "takes",
+  "start": 13.855,
+  "end": 14.2
+ },
+ {
+  "word": "more",
+  "start": 14.26,
+  "end": 14.56
+ },
+ {
+  "word": "than",
+  "start": 14.62,
+  "end": 14.92
+ },
+ {
+  "word": "1000",
+  "start": 14.98,
+  "end": 15.28
+ },
+ {
+  "word": "pictures",
+  "start": 15.34,
+  "end": 15.82
+ },
+ {
+  "word": "a",
+  "start": 15.88,
+  "end": 16.045
+ },
+ {
+  "word": "second",
+  "start": 16.105,
+  "end": 16.495
+ },
+ {
+  "word": "and",
+  "start": 16.555,
+  "end": 16.81
+ },
+ {
+  "word": "compares",
+  "start": 16.87,
+  "end": 17.35
+ },
+ {
+  "word": "each",
+  "start": 17.41,
+  "end": 17.71
+ },
+ {
+  "word": "one",
+  "start": 17.77,
+  "end": 18.025
+ },
+ {
+  "word": "with",
+  "start": 18.085,
+  "end": 18.385
+ },
+ {
+  "word": "the",
+  "start": 18.445,
+  "end": 18.7
+ },
+ {
+  "word": "one",
+  "start": 18.76,
+  "end": 19.015
+ },
+ {
+  "word": "before.",
+  "start": 19.075,
+  "end": 19.51
+ },
+ {
+  "word": "Clear",
+  "start": 19.91,
+  "end": 20.255
+ },
+ {
+  "word": "glass",
+  "start": 20.315,
+  "end": 20.66
+ },
+ {
+  "word": "has",
+  "start": 20.72,
+  "end": 20.975
+ },
+ {
+  "word": "almost",
+  "start": 21.035,
+  "end": 21.425
+ },
+ {
+  "word": "no",
+  "start": 21.485,
+  "end": 21.695
+ },
+ {
+  "word": "marks,",
+  "start": 21.755,
+  "end": 22.145
+ },
+ {
+  "word": "so",
+  "start": 22.295,
+  "end": 22.505
+ },
+ {
+  "word": "the",
+  "start": 22.565,
+  "end": 22.82
+ },
+ {
+  "word": "pictures",
+  "start": 22.88,
+  "end": 23.36
+ },
+ {
+  "word": "do",
+  "start": 23.42,
+  "end": 23.63
+ },
+ {
+  "word": "not",
+  "start": 23.69,
+  "end": 23.945
+ },
+ {
+  "word": "change.",
+  "start": 24.005,
+  "end": 24.44
+ },
+ {
+  "word": "So",
+  "start": 24.84,
+  "end": 25.05
+ },
+ {
+  "word": "we",
+  "start": 25.11,
+  "end": 25.32
+ },
+ {
+  "word": "put",
+  "start": 25.38,
+  "end": 25.635
+ },
+ {
+  "word": "paper",
+  "start": 25.695,
+  "end": 26.04
+ },
+ {
+  "word": "under",
+  "start": 26.1,
+  "end": 26.445
+ },
+ {
+  "word": "the",
+  "start": 26.505,
+  "end": 26.76
+ },
+ {
+  "word": "mouse.",
+  "start": 26.82,
+  "end": 27.21
+ },
+ {
+  "word": "But",
+  "start": 27.61,
+  "end": 27.865
+ },
+ {
+  "word": "some",
+  "start": 27.925,
+  "end": 28.225
+ },
+ {
+  "word": "mice",
+  "start": 28.285,
+  "end": 28.585
+ },
+ {
+  "word": "need",
+  "start": 28.645,
+  "end": 28.945
+ },
+ {
+  "word": "no",
+  "start": 29.005,
+  "end": 29.215
+ },
+ {
+  "word": "paper",
+  "start": 29.275,
+  "end": 29.62
+ },
+ {
+  "word": "on",
+  "start": 29.68,
+  "end": 29.89
+ },
+ {
+  "word": "glass.",
+  "start": 29.95,
+  "end": 30.34
+ },
+ {
+  "word": "Their",
+  "start": 30.74,
+  "end": 31.085
+ },
+ {
+  "word": "camera",
+  "start": 31.145,
+  "end": 31.535
+ },
+ {
+  "word": "sees",
+  "start": 31.595,
+  "end": 31.895
+ },
+ {
+  "word": "dust",
+  "start": 31.955,
+  "end": 32.255
+ },
+ {
+  "word": "and",
+  "start": 32.315,
+  "end": 32.57
+ },
+ {
+  "word": "tiny",
+  "start": 32.63,
+  "end": 32.93
+ },
+ {
+  "word": "scratches",
+  "start": 32.99,
+  "end": 33.515
+ },
+ {
+  "word": "on",
+  "start": 33.575,
+  "end": 33.785
+ },
+ {
+  "word": "the",
+  "start": 33.845,
+  "end": 34.1
+ },
+ {
+  "word": "glass.",
+  "start": 34.16,
+  "end": 34.55
+ }
+]

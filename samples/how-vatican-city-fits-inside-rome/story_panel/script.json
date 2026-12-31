@@ -1,0 +1,108 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "The camera returns to the same visitor and the same step across the stone strip. The border highlight fades as the opening frame returns.",
+ "term": "Vatican City",
+ "allowed_words": [
+  "Italy",
+  "Rome",
+  "treaty",
+  "passport",
+  "Vatican"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "This step takes you out of Italy.",
+   "visual": "At frame zero, a visitor's shoe lands just beyond a pale stone strip. A centred map pin points to the spot between the visitor's feet.",
+   "facts": [
+    "F9",
+    "F11"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "See the border?",
+   "visual": "The camera rises above the visitor. The narrow strip remains visible among the surrounding paving stones.",
+   "facts": [
+    "F9",
+    "F11"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "You normally cross without a passport check.",
+   "visual": "Other visitors walk past the centred pin in both directions through the open entrance to the square.",
+   "facts": [
+    "F10",
+    "F11"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "You could follow the walls to find the border.",
+   "visual": "The camera rises farther. A bright line traces the tops of the walls around the hill west of the pin.",
+   "facts": [
+    "F2",
+    "F8"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But the walls mark only part of it.",
+   "visual": "The bright line stops where the wall ends. The gap in the outline remains visible around the square.",
+   "facts": [
+    "F8",
+    "F9"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "So trace the border on the treaty map.",
+   "visual": "The same overhead view gains a registered overlay of the treaty map. The line follows the mapped border through the gap and closes the outline.",
+   "facts": [
+    "F7",
+    "F8"
+   ],
+   "replay": 3
+  },
+  {
+   "role": "complication",
+   "text": "But the line crosses the entrance to a square.",
+   "visual": "The camera descends towards the centred pin. The mapped line spans the open space between the outer ends of the curved rows of columns.",
+   "facts": [
+    "F7",
+    "F9",
+    "F10"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "A strip of stone marks the border there.",
+   "visual": "The map overlay lifts away from the paving. The pale stone strip lies directly beneath the line between the columns.",
+   "facts": [
+    "F9"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Rome surrounds the world's smallest country by area.",
+   "visual": "The camera pulls back around the fixed pin. The complete border encloses a small patch of relief, with Rome's streets on every side and the river nearby.",
+   "facts": [
+    "F1",
+    "F2",
+    "F3"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "That step takes you into Vatican City.",
+   "visual": "The camera dives back to the opening angle. The visitor repeats the step as the border glows along the stone strip and the country name appears beside the pin.",
+   "facts": [
+    "F9",
+    "F11"
+   ],
+   "replay": 0
+  }
+ ]
+}

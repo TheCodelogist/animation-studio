@@ -1,0 +1,102 @@
+{
+ "current": 1,
+ "list": [
+  {
+   "n": 1,
+   "label": "Scene created",
+   "audio": {
+    "frames": 739,
+    "cues": [
+     {
+      "eventId": "leaveDisc",
+      "frame": 18,
+      "name": "soft deep space whoosh",
+      "seconds": 1.7,
+      "syncOffset": 0.42
+     },
+     {
+      "eventId": "eraseGuide",
+      "frame": 65,
+      "name": "faint reversed glass shimmer",
+      "seconds": 0.9,
+      "syncOffset": 0.52
+     },
+     {
+      "eventId": "leftPair",
+      "frame": 90,
+      "name": "soft low glass ping",
+      "seconds": 1.1,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "rightPair",
+      "frame": 112,
+      "name": "soft high glass ping",
+      "seconds": 1.2,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "intoGap",
+      "frame": 165,
+      "name": "airy passing wind",
+      "seconds": 1.9,
+      "syncOffset": 0.57
+     },
+     {
+      "eventId": "mapOpens",
+      "frame": 263,
+      "name": "deep resonating swell",
+      "seconds": 2.2,
+      "syncOffset": 0.39
+     },
+     {
+      "eventId": "approachStrand",
+      "frame": 384,
+      "name": "soft rushing air",
+      "seconds": 1.6,
+      "syncOffset": 0.5
+     },
+     {
+      "eventId": "densityAppears",
+      "frame": 410,
+      "name": "low magnetic hum",
+      "seconds": 1.8,
+      "syncOffset": 0.31
+     },
+     {
+      "eventId": "xrayExposure",
+      "frame": 506,
+      "name": "rising crystalline resonance",
+      "seconds": 2.5,
+      "syncOffset": 1.15
+     },
+     {
+      "eventId": "spanGap",
+      "frame": 578,
+      "name": "soft luminous chime",
+      "seconds": 1.6,
+      "syncOffset": 0.16
+     },
+     {
+      "eventId": "pullWide",
+      "frame": 662,
+      "name": "expansive airy swell",
+      "seconds": 2.4,
+      "syncOffset": 0.7
+     },
+     {
+      "eventId": "returnToDisc",
+      "frame": 721,
+      "name": "gentle glass harmonic",
+      "seconds": 0.68,
+      "syncOffset": 0.16
+     }
+    ],
+    "silences": []
+   },
+   "duration": 24.633333333333333,
+   "logo": null,
+   "at": "2026-12-20T01:39:42.936Z"
+  }
+ ]
+}

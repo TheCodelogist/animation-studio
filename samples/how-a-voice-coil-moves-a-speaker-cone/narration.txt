@@ -1,0 +1,11 @@
+How does her speaker make sound?
+Her speaker cone must move air.
+Inside, the magnet stays still.
+So what does its field push?
+The music signal sends current through copper wire.
+The magnet's field pushes the wire outward.
+But the cone must move inward too.
+The music signal reverses the current.
+Now the field pulls the wire inward.
+The attached cone changes air pressure to make sound.
+That wire forms the voice coil.

@@ -1,0 +1,16 @@
+# Changelog
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), the versions follow
+[Semantic Versioning](https://semver.org/).
+
+## [Unreleased]
+
+The first version.
+
+### Added
+
+- Turns a topic or a finished script into a narrated three.js animation, with Claude Code, Codex or Gemini as the agent.
+- 30 styles, each with one finished sample that renders without an agent.
+- Editor with a timeline, camera angles, captions, music, sound effects, a chat and undo.
+- Render in 1080p and 4K, and an export of the project files as a ZIP.
+- Start files for Windows, macOS and Linux.

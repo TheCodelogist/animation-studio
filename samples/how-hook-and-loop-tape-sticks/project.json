@@ -1,0 +1,55 @@
+{
+ "id": "how-hook-and-loop-tape-sticks",
+ "title": "How hook and loop tape sticks",
+ "topic": "How hook and loop tape sticks",
+ "style": "microscope",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Greyscale SEM look: bright glowing edges on every rim and ridge, darker faces toward the viewer, everything sharp, fine grain, no full colour. Soft false-colour on the subject only: pale amber hooks, cool blue loops. Light from the detector above. Slow, steady operator zooms and pans.",
+ "setting": "One jacket strap: a hook strip facing a loop strip with a gap between them. Rows of stiff curved hooks, soft looped fibres, matted lint and fluff packed between hooks, a small brush with coarse bristles, and a washing-machine drum wall full of holes. Black bottom bar with scale bar, x mag, kV.",
+ "editNotes": "Open at x20 on the strap peeling apart. Push in to x500: lint is packed between the hooks and the loops hang short of them. Brush bristles sweep through and lift the lint out. Hooks catch the loops. Cut to the drum: lint drifts onto an open strap. The strap closes and stays clean. Pull back to the first shot, now shut.",
+ "created": "2026-12-11T18:22:05.489Z",
+ "stage": "done",
+ "manual": false,
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx2",
+   "t": 8.3,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "loops press lint thud",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx4",
+   "t": 15.8,
+   "syncOffset": 0,
+   "len": 0.6,
+   "name": "hooks catch loops snap",
+   "file": "04.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 18.3,
+   "syncOffset": 0,
+   "len": 3,
+   "name": "washing machine slosh",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 24.1,
+   "syncOffset": 0,
+   "len": 0.6,
+   "name": "strap pressed shut thud",
+   "file": "06.wav",
+   "source": "procedural"
+  }
+ ]
+}

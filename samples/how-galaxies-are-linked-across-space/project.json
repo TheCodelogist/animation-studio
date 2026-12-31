@@ -1,0 +1,99 @@
+{
+ "id": "how-galaxies-are-linked-across-space",
+ "title": "How galaxies are linked across space",
+ "topic": "How galaxies are linked across space",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-cosmic-web"
+ },
+ "style": "newgen-cosmic-web",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Galaxy Threads in three.js. Use #02040C, #235796, #91DFFF, #856ACD, #FE948E, #FFF6E9. Rough dark meshes, narrow rim light, fine glowing contours and drifting particles. Ease the perspective camera forward beneath small spaced capitals. Time motion to the voice and hold each reveal.",
+ "setting": "A deep space map with four glowing galaxy clusters in two pairs, a rotating spiral galaxy, faint particle strands, dark matter contours, vast empty gaps and a coral X-ray view of hot gas.",
+ "editNotes": "Open on a rotating spiral and drift out to four clusters. Push into the empty gap between pairs. Cut wide to sparse strands around voids. Reveal dark matter, then light up the gas bridge in X-rays. Pull back to the cosmic web, return to the opening spiral and hold.",
+ "created": "2026-12-20T01:26:50.315Z",
+ "stage": "done",
+ "stale": {
+  "video": false,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 0.18,
+   "eventId": "leaveDisc",
+   "syncOffset": 0.42,
+   "len": 1.7,
+   "name": "soft deep space whoosh",
+   "file": "01.wav",
+   "source": "procedural",
+   "lufs": -29.58
+  },
+  {
+   "id": "fx3",
+   "t": 3,
+   "eventId": "leftPair",
+   "syncOffset": 0,
+   "len": 1.1,
+   "name": "soft low glass ping",
+   "file": "03.wav",
+   "source": "procedural",
+   "lufs": -31.7
+  },
+  {
+   "id": "fx4",
+   "t": 3.7333333333333334,
+   "eventId": "rightPair",
+   "syncOffset": 0,
+   "len": 1.2,
+   "name": "soft high glass ping",
+   "file": "04.wav",
+   "source": "procedural",
+   "lufs": -31.83
+  },
+  {
+   "id": "fx5",
+   "t": 4.93,
+   "eventId": "intoGap",
+   "syncOffset": 0.57,
+   "len": 1.9,
+   "name": "airy passing wind",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -28.09
+  },
+  {
+   "id": "fx7",
+   "t": 12.3,
+   "eventId": "approachStrand",
+   "syncOffset": 0.5,
+   "len": 1.6,
+   "name": "soft rushing air",
+   "file": "07.wav",
+   "source": "procedural",
+   "lufs": -29.65
+  },
+  {
+   "id": "fx10",
+   "t": 19.106666666666666,
+   "eventId": "spanGap",
+   "syncOffset": 0.16,
+   "len": 1.6,
+   "name": "soft luminous chime",
+   "file": "10.wav",
+   "source": "procedural",
+   "lufs": -30.23
+  }
+ ],
+ "sample": true
+}

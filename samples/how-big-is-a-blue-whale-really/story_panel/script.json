@@ -1,0 +1,25 @@
+{
+  "format": "short",
+  "loop": "The last frame is the same top view of the paddleboarder on calm blue water as frame 0, so the shadow can pass under the board again.",
+  "allowed_words": ["paddleboard", "whale", "whales", "basketball", "antarctic", "metric"],
+  "beats": [
+    {"role": "hook", "text": "Something just passed under your paddleboard, and it does not stop.",
+     "visual": "Top view of a paddleboarder on calm blue water; a dark shadow longer than the frame passes under the board. Text: TRUE SCALE MODEL.",
+     "facts": ["F1"], "replay": null},
+    {"role": "problem", "text": "From above, you still do not see where it ends.",
+     "visual": "The camera rises slowly; the shadow runs out of both sides of the frame and the board gets small.",
+     "facts": ["F1"], "replay": null},
+    {"role": "solution", "text": "It is a blue whale, the largest animal on Earth.",
+     "visual": "The water turns clear: a true-scale blue whale under the board, the board a small dot near its back.",
+     "facts": ["F1"], "replay": null},
+    {"role": "mechanism", "text": "An official basketball court is 28 meters long. The biggest blue whales, in the Antarctic, grow to about 33.5 meters.",
+     "visual": "A court outline appears on the water next to the whale with a '28 m' label; a second label 'up to about 33.5 m' runs nose to tail, past the court's far end.",
+     "facts": ["F2", "F4", "F5"], "replay": null},
+    {"role": "complication", "text": "But that is only its length. The biggest have a weight of about 150 metric tons.",
+     "visual": "The court outline fades; a weight label 'about 150 t' appears on the whale's side and stays there.",
+     "facts": ["F2"], "replay": null},
+    {"role": "payoff", "text": "Then the tail passes under your board, and it is gone.",
+     "visual": "Same top view as frame 0: the tail leaves the frame, the labels fade, the paddleboarder floats alone on blue water.",
+     "facts": ["F1"], "replay": 0}
+  ]
+}

@@ -1,0 +1,96 @@
+{
+ "format": "short",
+ "method": "transformation",
+ "answer_words": [
+  "join",
+  "treaty",
+  "reunification"
+ ],
+ "loop": "The camera follows the family to Grandma’s house and returns to the opening view of the same road across the merged map.",
+ "term": "German reunification",
+ "allowed_words": [
+  "Germany",
+  "Germans",
+  "German",
+  "Grandma",
+  "parliaments",
+  "reunification"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "Why is a visit to Grandma no longer a trip abroad?",
+   "visual": "A family car reaches Grandma’s house on a raised map of Germany. Grandma waves beside the door. A continuous road connects the homes across a single gold fill.",
+   "facts": [
+    "F9"
+   ]
+  },
+  {
+   "role": "before",
+   "text": "In 1989, East Germans demand freedom to travel.",
+   "visual": "The map separates into blue and gold regions. A raised border cuts across the family’s road. A peaceful crowd gathers on the eastern side with travel signs.",
+   "facts": [
+    "F1",
+    "F3"
+   ]
+  },
+  {
+   "role": "bridge",
+   "text": "East Germany opens the border.",
+   "visual": "A barrier rises above the road. The family car passes through the gap toward Grandma’s house.",
+   "facts": [
+    "F2"
+   ]
+  },
+  {
+   "role": "bridge",
+   "text": "But East and West Germany remain separate countries.",
+   "visual": "The camera rises above the moving car. The blue and gold regions retain their separate names and the border remains visible beyond the open gate.",
+   "facts": [
+    "F3"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "bridge",
+   "text": "East Germans freely elect their parliament in March 1990.",
+   "visual": "People on the eastern map place paper votes into a box. Rows of seats appear beside the box and fill with representatives.",
+   "facts": [
+    "F4"
+   ]
+  },
+  {
+   "role": "twist",
+   "text": "That parliament votes for East Germany to join West Germany.",
+   "visual": "Representatives raise their hands. A vote board displays approval beside a small model of the eastern region that fits against the western region.",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "role": "bridge",
+   "text": "The governments sign a treaty.",
+   "visual": "A document rests across the map boundary. A pen moves from each side and leaves a signature on the page.",
+   "facts": [
+    "F6"
+   ]
+  },
+  {
+   "role": "after",
+   "text": "Both parliaments approve the treaty.",
+   "visual": "Matching rows of seats appear on opposite sides of the document. Approval marks appear beside both signatures. The camera returns to the family’s road.",
+   "facts": [
+    "F8"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "On 3 October 1990, German reunification ends the border between their homes.",
+   "visual": "The border fades segment by segment until the blue and gold fills merge into gold. The family car reaches Grandma’s house as she waves beside the door, exactly as in the opening view.",
+   "facts": [
+    "F9"
+   ],
+   "replay": 0
+  }
+ ]
+}

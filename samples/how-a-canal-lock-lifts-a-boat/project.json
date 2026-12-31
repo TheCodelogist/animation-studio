@@ -1,0 +1,46 @@
+{
+ "id": "how-a-canal-lock-lifts-a-boat",
+ "title": "How a canal lock lifts a boat",
+ "topic": "How a canal lock lifts a boat",
+ "style": "clean-line",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Clean-line comic: even black outlines, flat colours, no shading. Sky blue water, brick-red lock walls, cream boat with soft green trim, ochre towpath. One flat dark shadow on the ground. Calm, clear staging: hold like a panel, then move. Hand-lettered caption boxes.",
+ "setting": "A brick canal lock seen from the side: the low canal, a deep chamber, wooden top gates holding back the higher canal. A cream narrowboat, a sleeping round-headed dog on its roof, the owner with a lock handle, and a paddle post at the top gates.",
+ "editNotes": "Open close on the dog asleep, deep in the chamber. Pull back to show high walls and the higher canal. Pan up to the owner winding the paddle. Water pours in and the boat rises. Split panel: low vs level water. Gates swing open. Push in on the dog waking, at the top.",
+ "created": "2026-12-11T18:17:21.126Z",
+ "stage": "done",
+ "manual": false,
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx2",
+   "t": 11.9,
+   "syncOffset": 0,
+   "len": 2.8,
+   "name": "Paddle handle ratchet",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx3",
+   "t": 15.9,
+   "syncOffset": 0,
+   "len": 4,
+   "name": "Water pouring in",
+   "file": "03.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 26.9,
+   "syncOffset": 0,
+   "len": 1.7,
+   "name": "Lock gates opening",
+   "file": "05.wav",
+   "source": "procedural"
+  }
+ ]
+}

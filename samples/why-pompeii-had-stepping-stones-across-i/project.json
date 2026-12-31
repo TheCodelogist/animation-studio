@@ -1,0 +1,88 @@
+{
+ "id": "why-pompeii-had-stepping-stones-across-i",
+ "title": "Why Pompeii had stepping stones across its streets",
+ "topic": "Why Pompeii had stepping stones across its streets",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-forum-walk"
+ },
+ "style": "newgen-forum-walk",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Bevelled 3D forms with three.js Standard materials, soft key light and contact shadows. Use #F0E3CB, #CBB494, #AA5032, #762F2B, #C99C51, #394638, #342924. Track in perspective past columns. Thin lines lead to upright sans labels. Time motion to narration and hold each reveal.",
+ "setting": "One rainy Pompeii street beneath terracotta roofs, with a columned walkway, high stone curbs, raised stepping stones, wheel ruts and flowing water. Reuse a woman in a rust tunic and sandals, a wooden cart and its driver.",
+ "editNotes": "Descend from rooftops to eye height behind successive columns. Push in on her hovering sandal. Follow rainwater along the curb as wastewater joins it. Reveal the stones. Cut low as cart wheels pass through gaps and trace the ruts. Hold on her dry feet, then return to the opening rooftop view.",
+ "created": "2026-12-20T09:07:28.716Z",
+ "stage": "scene",
+ "stale": {
+  "video": true,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx5",
+   "t": 8.75498866213152,
+   "eventId": "drain-opens",
+   "syncOffset": 0.04501133786848072,
+   "len": 1.8,
+   "name": "small drain water gurgle",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -33.64
+  },
+  {
+   "id": "fx7",
+   "t": 11.95498866213152,
+   "eventId": "first-stone",
+   "syncOffset": 0.04501133786848072,
+   "len": 0.55,
+   "name": "light sandal footstep on stone",
+   "file": "07.wav",
+   "source": "procedural",
+   "lufs": -31.15
+  },
+  {
+   "id": "fx8",
+   "t": 12.621655328798186,
+   "eventId": "middle-stone",
+   "syncOffset": 0.04501133786848072,
+   "len": 0.5,
+   "name": "leather step on stone",
+   "file": "08.wav",
+   "source": "procedural",
+   "lufs": -31.25
+  },
+  {
+   "id": "fx9",
+   "t": 13.288321995464853,
+   "eventId": "last-stone",
+   "syncOffset": 0.04501133786848072,
+   "len": 0.6,
+   "name": "sandal taps rock",
+   "file": "09.wav",
+   "source": "procedural",
+   "lufs": -31.15
+  },
+  {
+   "id": "fx14",
+   "t": 22.25498866213152,
+   "eventId": "reach-curb",
+   "syncOffset": 0.04501133786848072,
+   "len": 0.62,
+   "name": "footstep on paving slab",
+   "file": "14.wav",
+   "source": "procedural",
+   "lufs": -31.05
+  }
+ ],
+ "sample": true
+}

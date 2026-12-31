@@ -1,0 +1,103 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "Return to the opening view of Mia and the cups. This time the small ball lands in its own cup.",
+ "term": "marble run",
+ "allowed_words": [
+  "Mia",
+  "rails",
+  "marble",
+  "sorts",
+  "widens",
+  "knock"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "Could this small ball miss its cup?",
+   "visual": "Mia holds the empty near cup beside a brass cup containing a large glass ball. Freeze a small ball above the brass prism, with a dotted path toward the wrong cup.",
+   "facts": [
+    "F2",
+    "F9"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "Where it drops decides which cup it reaches.",
+   "visual": "Pull back to show the brass prism below the rails. Trace two paths from different drop points down opposite sides of the prism into separate cups.",
+   "facts": [
+    "F9"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "Let’s try both balls together.",
+   "visual": "Mia opens the hinged brass gate wide. A large glass ball rolls directly behind a small ball down the slope.",
+   "facts": [
+    "F1",
+    "F2",
+    "F3"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But the big ball can knock the small ball too far.",
+   "visual": "The large ball touches the small ball from behind. The small ball travels beyond its usual drop point and falls beyond the brass prism.",
+   "facts": [
+    "F2",
+    "F9"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "So send them down one at a time.",
+   "visual": "Repeat Mia's release from the same angle. The hinged gate closes behind the small ball and holds the large ball until the track clears.",
+   "facts": [
+    "F2"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "complication",
+   "text": "But both sizes reach the same gap.",
+   "visual": "Show successive passes from directly above the brass rails. Each ball reaches the same marked spot above the near cup.",
+   "facts": [
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Only the small ball fits between the rails here.",
+   "visual": "The small glass ball falls between the rails. From the same angle, the large ball rests across their inner edges.",
+   "facts": [
+    "F5",
+    "F6",
+    "F7"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "The rails support the big ball until the gap widens.",
+   "visual": "Follow the large ball along the gradually diverging rails. It falls through the wider gap beyond the prism and rolls into the far cup.",
+   "facts": [
+    "F4",
+    "F5",
+    "F7",
+    "F8",
+    "F9"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "Now Mia’s marble run sorts balls by size.",
+   "visual": "Return to the opening view. The small ball falls on the near side of the prism into Mia's waiting cup. She carries the small balls to her game.",
+   "facts": [
+    "F6",
+    "F8",
+    "F9"
+   ],
+   "replay": 0
+  }
+ ]
+}

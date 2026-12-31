@@ -1,0 +1,39 @@
+# Renders a short video with sound on Windows, Linux and macOS. Start it by hand (Actions > Render check > Run workflow):
+# a private repository pays for these minutes, and macOS costs the most.
+name: Render check
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  render:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [windows-latest, ubuntu-latest, macos-latest]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium
+      - run: npm run check:render
+      - run: npm run build
+      - run: npm test
+        if: runner.os != 'Windows' # shortcut: the tests start fake agents through shell scripts; port those to test on Windows too
+      - name: The start file installs, builds and serves
+        shell: bash
+        env:
+          NO_OPEN: 1
+        run: |
+          rm -rf node_modules .next
+          if [ "$RUNNER_OS" = Windows ]; then
+            cmd //c StartOnWindows.bat < /dev/null &
+          else
+            bash StartOnLinux.sh < /dev/null &
+          fi
+          for _ in $(seq 120); do curl -sf -o /dev/null http://127.0.0.1:4800/create && exit 0; sleep 5; done
+          exit 1

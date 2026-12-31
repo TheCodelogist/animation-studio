@@ -1,0 +1,109 @@
+{
+ "current": 1,
+ "list": [
+  {
+   "n": 1,
+   "label": "Scene created",
+   "audio": {
+    "frames": 751,
+    "cues": [
+     {
+      "eventId": "approach",
+      "frame": 14,
+      "name": "soft step on wet tile",
+      "seconds": 0.75,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "stop",
+      "frame": 34,
+      "name": "damp footstep in hall",
+      "seconds": 0.75,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "example-step",
+      "frame": 110,
+      "name": "bare step on tile",
+      "seconds": 0.6,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "toe-align",
+      "frame": 162,
+      "name": "soft glass chime",
+      "seconds": 1,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "outward",
+      "frame": 212,
+      "name": "soft air swish",
+      "seconds": 0.75,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "heel-pin",
+      "frame": 267,
+      "name": "muted glass tick",
+      "seconds": 0.55,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "join",
+      "frame": 307,
+      "name": "fine pencil stroke on tile",
+      "seconds": 0.9,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "reverse-step",
+      "frame": 397,
+      "name": "bare toes tap tile",
+      "seconds": 0.85,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "advance",
+      "frame": 457,
+      "name": "soft bare footstep",
+      "seconds": 0.7,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "heel-strike",
+      "frame": 509,
+      "name": "bare heel thud on tile",
+      "seconds": 1,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "toe-off",
+      "frame": 573,
+      "name": "wet toes peel from tile",
+      "seconds": 0.74,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "choose",
+      "frame": 652,
+      "name": "rising glass ping",
+      "seconds": 1.1,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "share",
+      "frame": 696,
+      "name": "soft cloth rustle",
+      "seconds": 0.78,
+      "syncOffset": 0
+     }
+    ],
+    "silences": []
+   },
+   "duration": 25.033333333333335,
+   "logo": null,
+   "at": "2026-12-20T11:20:31.454Z"
+  }
+ ]
+}

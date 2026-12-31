@@ -1,0 +1,15 @@
+{
+  "format": "short",
+  "loop": "last shot is the same x-ray close shot of the slip with outward legs as frame 0, the slip now lifting off the note",
+  "allowed_words": ["staple", "stapler", "grooves", "inward", "outward"],
+  "beats": [
+    {"role": "hook", "text": "This staple just bent the wrong way.", "visual": "frame 0: x-ray close shot of a permission slip stapled to a school note, both staple legs bent outward under the paper; the stapler rests beside it; text NOT BROKEN", "facts": ["F8", "F1"], "replay": null},
+    {"role": "flip", "text": "That is on purpose.", "visual": "same shot, the camera moves slowly back to show the whole stapler on the desk", "facts": ["F8"], "replay": null},
+    {"role": "stakes", "text": "A parent must take this slip off tomorrow.", "visual": "a parent seen from behind at the desk, the slip on top of the note, a calendar page for tomorrow beside it", "facts": ["F8"], "replay": null},
+    {"role": "problem", "text": "Legs bent inward would hold the pages forever.", "visual": "x-ray side view of the same pages with a staple whose legs curl inward and up against the back of the paper", "facts": ["F8", "F4"], "replay": 0},
+    {"role": "solution", "text": "So the plate under the paper was turned, and now its grooves are angled outward.", "visual": "x-ray top view of the plate in the stapler's base, turning until a second set of grooves, angled outward, sits under the staple; no angle shown", "facts": ["F1", "F7", "F8"], "replay": null},
+    {"role": "mechanism", "text": "A blade pushes the staple down, and each leg moves along its groove.", "visual": "x-ray side view: the blade in the stapler's top pushes the staple through the paper; the leg tips meet the outward grooves and bend outward under the paper", "facts": ["F5", "F7"], "replay": null},
+    {"role": "complication", "text": "But the next report must hold forever, so the parent turns the plate again.", "visual": "the parent places a 20-page report under the stapler and turns the plate until the inward grooves sit under the staple; x-ray: the next staple goes down and its legs curl inward against the back of the report", "facts": ["F7", "F8", "F4"], "replay": 4},
+    {"role": "payoff", "text": "Tomorrow, this slip will be easier to remove.", "visual": "= frame 0: the same x-ray close shot of the slip with outward legs; the slip lifts off the note", "facts": ["F8"], "replay": 0}
+  ]
+}

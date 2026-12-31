@@ -1,0 +1,93 @@
+{
+ "id": "how-east-and-west-germany-reunited-in-19",
+ "title": "How East and West Germany reunited in 1990",
+ "topic": "How East and West Germany reunited in 1990",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-vanishing-divide"
+ },
+ "style": "newgen-vanishing-divide",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Border Dissolve. Shallow paper relief, fine grain, raking light, crisp ink borders and serif names. Use #1585AB, #F2F2F2, #F55464, #8EA2F9, #F690F6, #FFDE14. Pan overhead. Fade border segments as fills merge, timed to narration. Hold the result.",
+ "setting": "A paper map of East and West Germany. A child and Grandma live in tiny houses on opposite sides of the border. Reuse a dotted travel route, crossing gate, protest signs, ballot box, two parliament buildings and a treaty.",
+ "editNotes": "Open overhead on both homes. Push in on 1989 protests and the gate opening. Keep the border inked. Cut to March ballots, the eastern vote, treaty signatures and both approvals. On 3 October 1990, dissolve the border in stages. Pull back to the opening view as the child reaches Grandma. Hold.",
+ "created": "2026-12-20T05:10:58.234Z",
+ "stage": "scene",
+ "stale": {
+  "video": true,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx6",
+   "t": 13.273333333333333,
+   "eventId": "seatDelegates",
+   "syncOffset": 0.16,
+   "len": 0.84,
+   "name": "wooden taps",
+   "file": "06.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx8",
+   "t": 17.88,
+   "eventId": "fitRegions",
+   "syncOffset": 0.12,
+   "len": 0.67,
+   "name": "paper pieces click",
+   "file": "08.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx10",
+   "t": 21.163333333333334,
+   "eventId": "firstApproval",
+   "syncOffset": 0.07,
+   "len": 0.54,
+   "name": "stamp thump",
+   "file": "10.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx11",
+   "t": 21.43,
+   "eventId": "secondApproval",
+   "syncOffset": 0.07,
+   "len": 0.54,
+   "name": "stamp thump",
+   "file": "11.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx12",
+   "t": 24.3,
+   "eventId": "eraseFrontier",
+   "syncOffset": 0.7,
+   "len": 1.74,
+   "name": "soft paper sweep",
+   "file": "12.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx13",
+   "t": 25.953333333333337,
+   "eventId": "oneCountry",
+   "syncOffset": 0.08,
+   "len": 1.55,
+   "name": "bright bell",
+   "file": "13.wav",
+   "source": "procedural"
+  }
+ ],
+ "sample": true
+}

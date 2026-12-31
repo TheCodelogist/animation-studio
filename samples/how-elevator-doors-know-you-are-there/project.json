@@ -1,0 +1,72 @@
+{
+ "id": "how-elevator-doors-know-you-are-there",
+ "title": "How elevator doors know you are there",
+ "topic": "How elevator doors know you are there: a hand in the gap makes closing doors open again, because an invisible curtain of infrared beams crosses the doorway. Told through people: someone presses the button, others wait, a late colleague reaches a hand into the closing doors, then the hidden light curtain is shown working.",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "real-people"
+ },
+ "style": "real-people",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 55,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "",
+ "setting": "A bright office elevator hall and the inside of one elevator car, one shared real-size set. Hall: teal plaster wall, cream tiles floor, warm lamps, a bench, a big plant, brushed-steel sliding doors in a coral frame, an up button that lights when pressed. Car: wood panels, handrail, a control panel with round buttons including the door-open button with outward arrows. CAST: the late colleague is maya (wherever the beat sheet says the woman in a yellow jacket, show maya in her pink checked jacket). marcus presses the hall button and later holds the door-open button. zoe and george wait and ride with him. Everyone keeps the same role all video.",
+ "editNotes": "Show the hand moments big and clear: the finger landing on the button, the open palm entering the gap between the doors, the finger holding the door-open button. People react to each other with looks and small gestures. The light curtain is a clean glowing red pattern between two dark strips on the door edges, with maya's hand in the picture.",
+ "created": "2026-12-22T04:51:17.838Z",
+ "stage": "done",
+ "stale": {
+  "video": false,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "sfx": [
+  {
+   "id": "fx2",
+   "t": 3.27,
+   "len": 0.5,
+   "name": "Call button click",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 27.1,
+   "len": 0.55,
+   "name": "Jacket sleeve swish",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 32.77,
+   "len": 0.55,
+   "name": "Safety relay click",
+   "file": "06.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx9",
+   "t": 40.8,
+   "len": 2.25,
+   "name": "Doors slide shut",
+   "file": "09.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx10",
+   "t": 43.1,
+   "len": 0.74,
+   "name": "Door closing thud",
+   "file": "10.wav",
+   "source": "procedural"
+  }
+ ],
+ "sample": true
+}

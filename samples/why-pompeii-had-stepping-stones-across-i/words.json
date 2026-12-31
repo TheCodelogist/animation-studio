@@ -1,0 +1,372 @@
+[
+ {
+  "word": "This",
+  "start": 0.04,
+  "end": 0.259
+ },
+ {
+  "word": "woman’s",
+  "start": 0.284,
+  "end": 0.612
+ },
+ {
+  "word": "next",
+  "start": 0.649,
+  "end": 0.868
+ },
+ {
+  "word": "step",
+  "start": 0.892,
+  "end": 1.112
+ },
+ {
+  "word": "could",
+  "start": 1.136,
+  "end": 1.392
+ },
+ {
+  "word": "land",
+  "start": 1.42,
+  "end": 1.639
+ },
+ {
+  "word": "in",
+  "start": 1.664,
+  "end": 1.81
+ },
+ {
+  "word": "more",
+  "start": 1.826,
+  "end": 2.045
+ },
+ {
+  "word": "than",
+  "start": 2.07,
+  "end": 2.289
+ },
+ {
+  "word": "rainwater.",
+  "start": 2.313,
+  "end": 2.752
+ },
+ {
+  "word": "High",
+  "start": 3,
+  "end": 3.242
+ },
+ {
+  "word": "curbs",
+  "start": 3.269,
+  "end": 3.551
+ },
+ {
+  "word": "guide",
+  "start": 3.582,
+  "end": 3.864
+ },
+ {
+  "word": "rainwater",
+  "start": 3.895,
+  "end": 4.338
+ },
+ {
+  "word": "along",
+  "start": 4.387,
+  "end": 4.669
+ },
+ {
+  "word": "the",
+  "start": 4.7,
+  "end": 4.902
+ },
+ {
+  "word": "streets",
+  "start": 4.924,
+  "end": 5.287
+ },
+ {
+  "word": "of",
+  "start": 5.327,
+  "end": 5.488
+ },
+ {
+  "word": "Pompeii.",
+  "start": 5.506,
+  "end": 5.908
+ },
+ {
+  "word": "That",
+  "start": 6.163,
+  "end": 6.376
+ },
+ {
+  "word": "puts",
+  "start": 6.4,
+  "end": 6.613
+ },
+ {
+  "word": "rainwater",
+  "start": 6.637,
+  "end": 7.027
+ },
+ {
+  "word": "right",
+  "start": 7.071,
+  "end": 7.319
+ },
+ {
+  "word": "in",
+  "start": 7.347,
+  "end": 7.489
+ },
+ {
+  "word": "her",
+  "start": 7.505,
+  "end": 7.682
+ },
+ {
+  "word": "path.",
+  "start": 7.702,
+  "end": 7.95
+ },
+ {
+  "word": "But",
+  "start": 8.208,
+  "end": 8.411
+ },
+ {
+  "word": "the",
+  "start": 8.434,
+  "end": 8.637
+ },
+ {
+  "word": "streets",
+  "start": 8.659,
+  "end": 9.025
+ },
+ {
+  "word": "also",
+  "start": 9.065,
+  "end": 9.309
+ },
+ {
+  "word": "carry",
+  "start": 9.336,
+  "end": 9.62
+ },
+ {
+  "word": "wastewater.",
+  "start": 9.652,
+  "end": 10.18
+ },
+ {
+  "word": "So",
+  "start": 10.449,
+  "end": 10.62
+ },
+ {
+  "word": "she",
+  "start": 10.639,
+  "end": 10.854
+ },
+ {
+  "word": "can",
+  "start": 10.878,
+  "end": 11.092
+ },
+ {
+  "word": "cross",
+  "start": 11.116,
+  "end": 11.417
+ },
+ {
+  "word": "on",
+  "start": 11.45,
+  "end": 11.622
+ },
+ {
+  "word": "stones",
+  "start": 11.641,
+  "end": 11.984
+ },
+ {
+  "word": "at",
+  "start": 12.022,
+  "end": 12.194
+ },
+ {
+  "word": "about",
+  "start": 12.213,
+  "end": 12.513
+ },
+ {
+  "word": "sidewalk",
+  "start": 12.547,
+  "end": 12.976
+ },
+ {
+  "word": "level.",
+  "start": 13.023,
+  "end": 13.367
+ },
+ {
+  "word": "But",
+  "start": 13.605,
+  "end": 13.776
+ },
+ {
+  "word": "how",
+  "start": 13.795,
+  "end": 13.967
+ },
+ {
+  "word": "do",
+  "start": 13.986,
+  "end": 14.123
+ },
+ {
+  "word": "carts",
+  "start": 14.138,
+  "end": 14.378
+ },
+ {
+  "word": "get",
+  "start": 14.404,
+  "end": 14.576
+ },
+ {
+  "word": "through",
+  "start": 14.595,
+  "end": 14.903
+ },
+ {
+  "word": "the",
+  "start": 14.937,
+  "end": 15.108
+ },
+ {
+  "word": "crossing?",
+  "start": 15.128,
+  "end": 15.504
+ },
+ {
+  "word": "Their",
+  "start": 15.756,
+  "end": 16.006
+ },
+ {
+  "word": "wheels",
+  "start": 16.034,
+  "end": 16.319
+ },
+ {
+  "word": "fit",
+  "start": 16.351,
+  "end": 16.529
+ },
+ {
+  "word": "through",
+  "start": 16.549,
+  "end": 16.87
+ },
+ {
+  "word": "gaps",
+  "start": 16.906,
+  "end": 17.12
+ },
+ {
+  "word": "between",
+  "start": 17.143,
+  "end": 17.465
+ },
+ {
+  "word": "the",
+  "start": 17.5,
+  "end": 17.679
+ },
+ {
+  "word": "stones.",
+  "start": 17.698,
+  "end": 18.019
+ },
+ {
+  "word": "The",
+  "start": 18.265,
+  "end": 18.441
+ },
+ {
+  "word": "wheels",
+  "start": 18.461,
+  "end": 18.743
+ },
+ {
+  "word": "even",
+  "start": 18.774,
+  "end": 18.986
+ },
+ {
+  "word": "wear",
+  "start": 19.009,
+  "end": 19.221
+ },
+ {
+  "word": "tracks",
+  "start": 19.244,
+  "end": 19.526
+ },
+ {
+  "word": "into",
+  "start": 19.558,
+  "end": 19.769
+ },
+ {
+  "word": "the",
+  "start": 19.793,
+  "end": 19.969
+ },
+ {
+  "word": "road.",
+  "start": 19.989,
+  "end": 20.235
+ },
+ {
+  "word": "Her",
+  "start": 20.473,
+  "end": 20.698
+ },
+ {
+  "word": "feet",
+  "start": 20.723,
+  "end": 20.994
+ },
+ {
+  "word": "stay",
+  "start": 21.024,
+  "end": 21.294
+ },
+ {
+  "word": "dry",
+  "start": 21.324,
+  "end": 21.549
+ },
+ {
+  "word": "on",
+  "start": 21.574,
+  "end": 21.755
+ },
+ {
+  "word": "Pompeii’s",
+  "start": 21.775,
+  "end": 22.27
+ },
+ {
+  "word": "stepping",
+  "start": 22.325,
+  "end": 22.776
+ },
+ {
+  "word": "stones.",
+  "start": 22.826,
+  "end": 23.232
+ }
+]

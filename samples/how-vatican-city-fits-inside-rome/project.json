@@ -1,0 +1,110 @@
+{
+ "id": "how-vatican-city-fits-inside-rome",
+ "title": "How Vatican City fits inside Rome",
+ "topic": "How Vatican City fits inside Rome",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-boundary-lens"
+ },
+ "style": "newgen-boundary-lens",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Map Pin Zoom in three.js. Use #0D304E, #768445, #DFCB96, #D00D30, #050507, #FFFFFF. Shallow paper relief, fine grain, low side light, crisp ink borders and serif names. Keep the red pin centred as overhead moves reveal detail in time with the voice. Hold the final view.",
+ "setting": "A raised paper map of Rome and Vatican City, centred on the stone strip at the entrance to St Peter’s Square. Reuse the red pin, a pair of footprints, the Vatican walls, curved colonnades and a translucent treaty map.",
+ "editNotes": "Open overhead on a foot stepping across the strip. Pull back to show the open crossing. Follow the walls until they end. Fade in the treaty map and trace the border across the square’s entrance. Push in on the stone, widen to Rome, then return to the first shot. Hold on Vatican City.",
+ "created": "2026-12-20T03:54:05.468Z",
+ "stage": "done",
+ "stale": {
+  "video": false,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx2",
+   "t": 2.236666666666667,
+   "eventId": "find-strip",
+   "syncOffset": 0.03,
+   "len": 0.65,
+   "name": "soft bell tick",
+   "file": "02.wav",
+   "source": "procedural",
+   "lufs": -29.32
+  },
+  {
+   "id": "fx4",
+   "t": 4.973333333333334,
+   "eventId": "lift-to-walls",
+   "syncOffset": 0.46,
+   "len": 1.3,
+   "name": "rising air rush",
+   "file": "04.wav",
+   "source": "procedural",
+   "lufs": -27.69
+  },
+  {
+   "id": "fx6",
+   "t": 8.163333333333332,
+   "eventId": "find-gap",
+   "syncOffset": 0.07,
+   "len": 0.65,
+   "name": "soft glass pop",
+   "file": "06.wav",
+   "source": "procedural",
+   "lufs": -33.53
+  },
+  {
+   "id": "fx9",
+   "t": 11.806666666666667,
+   "eventId": "square-approach",
+   "syncOffset": 0.46,
+   "len": 1.3,
+   "name": "gentle air sweep",
+   "file": "09.wav",
+   "source": "procedural",
+   "lufs": -27.8
+  },
+  {
+   "id": "fx11",
+   "t": 15.879999999999999,
+   "eventId": "rome-reveal",
+   "syncOffset": 0.52,
+   "len": 1.45,
+   "name": "deep airy whoosh",
+   "file": "11.wav",
+   "source": "procedural",
+   "lufs": -28.58
+  },
+  {
+   "id": "fx12",
+   "t": 18.586666666666666,
+   "eventId": "return-to-crossing",
+   "syncOffset": 0.38,
+   "len": 1,
+   "name": "short descending whoosh",
+   "file": "12.wav",
+   "source": "procedural",
+   "lufs": -26.63
+  },
+  {
+   "id": "fx14",
+   "t": 20.51,
+   "eventId": "name-reveal",
+   "syncOffset": 0.09,
+   "len": 1.4,
+   "name": "clear warm chime",
+   "file": "14.wav",
+   "source": "procedural",
+   "lufs": -31.96
+  }
+ ],
+ "sample": true
+}

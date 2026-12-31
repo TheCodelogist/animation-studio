@@ -1,0 +1,101 @@
+{
+ "format": "short",
+ "method": "standard",
+ "loop": "The camera returns to the opening view above the wet toe marks as Dad approaches with the towel.",
+ "term": "footprint",
+ "allowed_words": [
+  "toe",
+  "toes",
+  "heel",
+  "outward",
+  "backward",
+  "footprint"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "Can Dad trust these marks?",
+   "visual": "A blank mannequin carrying a blue towel steps toward a side door. Wet toe marks glisten under a pool of light at his feet.",
+   "facts": [
+    "F1",
+    "F8"
+   ]
+  },
+  {
+   "role": "stakes",
+   "text": "Did his son turn here?",
+   "visual": "Beyond a bend in the steel hall, a smaller mannequin in swim shorts waits beside a pool bench. Dad remains hidden around the corner.",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "role": "naive",
+   "text": "When you walk forward, your toes point roughly ahead.",
+   "visual": "The camera pauses above the wet marks. A thin white line extends from the heel through the toes toward the side door.",
+   "facts": [
+    "F1"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "But feet can point outward on a straight path.",
+   "visual": "A translucent mannequin walks straight through the light. Its left foot angles toward the side door while its body continues down the hall.",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "So Dad connects the left heel marks.",
+   "visual": "The overhead view repeats. This time the white line joins successive left heel marks and continues past the side door.",
+   "facts": [
+    "F6"
+   ],
+   "replay": 2
+  },
+  {
+   "role": "complication",
+   "text": "In one study, people walking backward landed toes first.",
+   "visual": "A side view shows the translucent mannequin stepping backward along the line. A patch of light appears beneath the toes before the heel touches down.",
+   "facts": [
+    "F7"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Walking forward in bare feet, all 24 landed heel first.",
+   "visual": "A side view follows the translucent mannequin through a forward step. A small patch of light appears beneath the heel at contact.",
+   "facts": [
+    "F2"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "The toes leave the floor last.",
+   "visual": "The light travels toward the front of the foot. The heel rises while the toes remain against the floor before they lift.",
+   "facts": [
+    "F3",
+    "F4"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Their marks suggest which way to follow the line.",
+   "visual": "From above, the toe marks brighten. The arrow toward the bend stays lit while the opposite arrow fades.",
+   "facts": [
+    "F1",
+    "F8"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "One footprint alone can’t prove it.",
+   "visual": "Dad returns to the opening position beside the wet marks. He passes the side door, rounds the bend and hands his son the blue towel.",
+   "facts": [
+    "F8"
+   ],
+   "replay": 0
+  }
+ ]
+}

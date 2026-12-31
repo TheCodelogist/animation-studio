@@ -1,0 +1,129 @@
+{
+ "current": 1,
+ "list": [
+  {
+   "n": 1,
+   "label": "Scene created",
+   "audio": {
+    "frames": 743,
+    "cues": [
+     {
+      "eventId": "cast-off",
+      "frame": 0,
+      "name": "wood ship creak and waves",
+      "seconds": 1.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "fleet-spreads",
+      "frame": 81,
+      "name": "canvas sails snap in wind",
+      "seconds": 1.23,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "southbound",
+      "frame": 106,
+      "name": "quill scratching paper",
+      "seconds": 1.08,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "reach-channel",
+      "frame": 167,
+      "name": "low surf on rocks",
+      "seconds": 1.7,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "boat-launch",
+      "frame": 200,
+      "name": "oars dip and splash",
+      "seconds": 1.45,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "find-ocean",
+      "frame": 245,
+      "name": "open ocean swell",
+      "seconds": 1.27,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "cross-pacific",
+      "frame": 288,
+      "name": "brisk wind in rigging",
+      "seconds": 1.53,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "magellan-fades",
+      "frame": 354,
+      "name": "deep single bell toll",
+      "seconds": 2.1,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "reach-tidore",
+      "frame": 408,
+      "name": "water lapping at hull",
+      "seconds": 1.25,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "hull-breach",
+      "frame": 442,
+      "name": "wood crack and water gush",
+      "seconds": 1.25,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "fill-sails",
+      "frame": 498,
+      "name": "sails billow",
+      "seconds": 1.15,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "round-cape",
+      "frame": 553,
+      "name": "crashing sea spray",
+      "seconds": 1.13,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "crew-assembles",
+      "frame": 580,
+      "name": "soft printing press thump",
+      "seconds": 0.62,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "homecoming",
+      "frame": 623,
+      "name": "harbor bell",
+      "seconds": 1.52,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "world-reveal",
+      "frame": 705,
+      "name": "soft resonant chime",
+      "seconds": 1.16,
+      "syncOffset": 0.04
+     }
+    ],
+    "silences": [
+     {
+      "from": 346,
+      "to": 354,
+      "recovery": 23
+     }
+    ]
+   },
+   "duration": 24.766666666666666,
+   "logo": null,
+   "at": "2026-12-20T05:30:06.821Z"
+  }
+ ]
+}

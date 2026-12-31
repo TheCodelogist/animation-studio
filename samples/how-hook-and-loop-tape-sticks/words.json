@@ -1,0 +1,392 @@
+[
+  {
+    "word": "This",
+    "start": 0.1,
+    "end": 0.4
+  },
+  {
+    "word": "jacket",
+    "start": 0.46,
+    "end": 0.85
+  },
+  {
+    "word": "strap",
+    "start": 0.91,
+    "end": 1.255
+  },
+  {
+    "word": "just",
+    "start": 1.315,
+    "end": 1.615
+  },
+  {
+    "word": "opened",
+    "start": 1.675,
+    "end": 2.065
+  },
+  {
+    "word": "by",
+    "start": 2.125,
+    "end": 2.335
+  },
+  {
+    "word": "itself.",
+    "start": 2.395,
+    "end": 2.83
+  },
+  {
+    "word": "Between",
+    "start": 3.23,
+    "end": 3.665
+  },
+  {
+    "word": "its",
+    "start": 3.725,
+    "end": 3.98
+  },
+  {
+    "word": "hooks,",
+    "start": 4.04,
+    "end": 4.43
+  },
+  {
+    "word": "the",
+    "start": 4.58,
+    "end": 4.835
+  },
+  {
+    "word": "strap",
+    "start": 4.895,
+    "end": 5.24
+  },
+  {
+    "word": "is",
+    "start": 5.3,
+    "end": 5.51
+  },
+  {
+    "word": "packed",
+    "start": 5.57,
+    "end": 5.96
+  },
+  {
+    "word": "with",
+    "start": 6.02,
+    "end": 6.32
+  },
+  {
+    "word": "lint.",
+    "start": 6.38,
+    "end": 6.725
+  },
+  {
+    "word": "The",
+    "start": 7.125,
+    "end": 7.38
+  },
+  {
+    "word": "soft",
+    "start": 7.44,
+    "end": 7.74
+  },
+  {
+    "word": "loops",
+    "start": 7.8,
+    "end": 8.145
+  },
+  {
+    "word": "do",
+    "start": 8.205,
+    "end": 8.415
+  },
+  {
+    "word": "not",
+    "start": 8.475,
+    "end": 8.73
+  },
+  {
+    "word": "touch",
+    "start": 8.79,
+    "end": 9.135
+  },
+  {
+    "word": "the",
+    "start": 9.195,
+    "end": 9.45
+  },
+  {
+    "word": "hooks.",
+    "start": 9.51,
+    "end": 9.9
+  },
+  {
+    "word": "So",
+    "start": 10.3,
+    "end": 10.51
+  },
+  {
+    "word": "you",
+    "start": 10.57,
+    "end": 10.825
+  },
+  {
+    "word": "clean",
+    "start": 10.885,
+    "end": 11.23
+  },
+  {
+    "word": "the",
+    "start": 11.29,
+    "end": 11.545
+  },
+  {
+    "word": "hooks",
+    "start": 11.605,
+    "end": 11.95
+  },
+  {
+    "word": "with",
+    "start": 12.01,
+    "end": 12.31
+  },
+  {
+    "word": "a",
+    "start": 12.37,
+    "end": 12.535
+  },
+  {
+    "word": "small",
+    "start": 12.595,
+    "end": 12.94
+  },
+  {
+    "word": "brush.",
+    "start": 13,
+    "end": 13.39
+  },
+  {
+    "word": "Now",
+    "start": 13.79,
+    "end": 14.045
+  },
+  {
+    "word": "the",
+    "start": 14.105,
+    "end": 14.36
+  },
+  {
+    "word": "hooks",
+    "start": 14.42,
+    "end": 14.765
+  },
+  {
+    "word": "can",
+    "start": 14.825,
+    "end": 15.08
+  },
+  {
+    "word": "catch",
+    "start": 15.14,
+    "end": 15.485
+  },
+  {
+    "word": "the",
+    "start": 15.545,
+    "end": 15.8
+  },
+  {
+    "word": "soft",
+    "start": 15.86,
+    "end": 16.16
+  },
+  {
+    "word": "loops",
+    "start": 16.22,
+    "end": 16.565
+  },
+  {
+    "word": "again.",
+    "start": 16.625,
+    "end": 17.015
+  },
+  {
+    "word": "But",
+    "start": 17.415,
+    "end": 17.67
+  },
+  {
+    "word": "in",
+    "start": 17.73,
+    "end": 17.94
+  },
+  {
+    "word": "the",
+    "start": 18,
+    "end": 18.255
+  },
+  {
+    "word": "washing",
+    "start": 18.315,
+    "end": 18.75
+  },
+  {
+    "word": "machine,",
+    "start": 18.81,
+    "end": 19.29
+  },
+  {
+    "word": "an",
+    "start": 19.44,
+    "end": 19.65
+  },
+  {
+    "word": "open",
+    "start": 19.71,
+    "end": 20.01
+  },
+  {
+    "word": "strap",
+    "start": 20.07,
+    "end": 20.415
+  },
+  {
+    "word": "can",
+    "start": 20.475,
+    "end": 20.73
+  },
+  {
+    "word": "fill",
+    "start": 20.79,
+    "end": 21.09
+  },
+  {
+    "word": "with",
+    "start": 21.15,
+    "end": 21.45
+  },
+  {
+    "word": "lint",
+    "start": 21.51,
+    "end": 21.81
+  },
+  {
+    "word": "again.",
+    "start": 21.87,
+    "end": 22.26
+  },
+  {
+    "word": "So",
+    "start": 22.66,
+    "end": 22.87
+  },
+  {
+    "word": "you",
+    "start": 22.93,
+    "end": 23.185
+  },
+  {
+    "word": "close",
+    "start": 23.245,
+    "end": 23.59
+  },
+  {
+    "word": "the",
+    "start": 23.65,
+    "end": 23.905
+  },
+  {
+    "word": "strap",
+    "start": 23.965,
+    "end": 24.31
+  },
+  {
+    "word": "before",
+    "start": 24.37,
+    "end": 24.76
+  },
+  {
+    "word": "you",
+    "start": 24.82,
+    "end": 25.075
+  },
+  {
+    "word": "wash",
+    "start": 25.135,
+    "end": 25.435
+  },
+  {
+    "word": "the",
+    "start": 25.495,
+    "end": 25.75
+  },
+  {
+    "word": "jacket.",
+    "start": 25.81,
+    "end": 26.245
+  },
+  {
+    "word": "Then",
+    "start": 26.645,
+    "end": 26.945
+  },
+  {
+    "word": "less",
+    "start": 27.005,
+    "end": 27.305
+  },
+  {
+    "word": "lint",
+    "start": 27.365,
+    "end": 27.665
+  },
+  {
+    "word": "gets",
+    "start": 27.725,
+    "end": 28.025
+  },
+  {
+    "word": "in,",
+    "start": 28.085,
+    "end": 28.34
+  },
+  {
+    "word": "and",
+    "start": 28.49,
+    "end": 28.745
+  },
+  {
+    "word": "the",
+    "start": 28.805,
+    "end": 29.06
+  },
+  {
+    "word": "soft",
+    "start": 29.12,
+    "end": 29.42
+  },
+  {
+    "word": "loops",
+    "start": 29.48,
+    "end": 29.825
+  },
+  {
+    "word": "can",
+    "start": 29.885,
+    "end": 30.14
+  },
+  {
+    "word": "reach",
+    "start": 30.2,
+    "end": 30.545
+  },
+  {
+    "word": "the",
+    "start": 30.605,
+    "end": 30.86
+  },
+  {
+    "word": "hooks.",
+    "start": 30.92,
+    "end": 31.31
+  }
+]

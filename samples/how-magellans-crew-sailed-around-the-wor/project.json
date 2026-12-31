@@ -1,0 +1,123 @@
+{
+ "id": "how-magellans-crew-sailed-around-the-wor",
+ "title": "How Magellan's crew sailed around the world",
+ "topic": "How Magellan's crew sailed around the world",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "newgen-portrait-atlas"
+ },
+ "style": "newgen-portrait-atlas",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 25,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "",
+ "styleNotes": "Engraved Faces Map in three.js. Use #FCF8EE, #211711, #E61710, #E4BD78, #87B9BB, #203D62. Raking light reveals paper grain and shallow relief. Etched profiles dissolve into crisp ink coasts. Pan overhead past serif names. Draw routes in hops timed to speech, then hold.",
+ "setting": "One engraved world chart on a wooden navigator’s table. Reuse portraits of Magellan and Elcano, five tiny sailing ships, a scouting boat, eighteen crew figures, a compass rose and a red ink route.",
+ "editNotes": "Open tight on one ship in Spain. Pull back to five. Push into the strait as the boat scouts ahead. Pan across the Pacific. Fade Magellan. Cut to two ships at the Spice Islands. One leaks. Follow Elcano around Africa. Return to the opening shot with eighteen men. Pull back to hold the full loop.",
+ "created": "2026-12-20T03:30:05.442Z",
+ "stage": "scene",
+ "stale": {
+  "video": true,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx2",
+   "t": 2.66,
+   "eventId": "fleet-spreads",
+   "syncOffset": 0.04,
+   "len": 1.23,
+   "name": "canvas sails snap in wind",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 6.626666666666667,
+   "eventId": "boat-launch",
+   "syncOffset": 0.04,
+   "len": 1.45,
+   "name": "oars dip and splash",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx7",
+   "t": 9.56,
+   "eventId": "cross-pacific",
+   "syncOffset": 0.04,
+   "len": 1.53,
+   "name": "brisk wind in rigging",
+   "file": "07.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx8",
+   "t": 11.760000000000002,
+   "eventId": "magellan-fades",
+   "syncOffset": 0.04,
+   "len": 2.1,
+   "name": "deep single bell toll",
+   "file": "08.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx9",
+   "t": 13.56,
+   "eventId": "reach-tidore",
+   "syncOffset": 0.04,
+   "len": 1.25,
+   "name": "water lapping at hull",
+   "file": "09.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx10",
+   "t": 14.693333333333333,
+   "eventId": "hull-breach",
+   "syncOffset": 0.04,
+   "len": 1.25,
+   "name": "wood crack and water gush",
+   "file": "10.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx13",
+   "t": 19.293333333333333,
+   "eventId": "crew-assembles",
+   "syncOffset": 0.04,
+   "len": 0.62,
+   "name": "soft printing press thump",
+   "file": "13.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx14",
+   "t": 20.726666666666667,
+   "eventId": "homecoming",
+   "syncOffset": 0.04,
+   "len": 1.52,
+   "name": "harbor bell",
+   "file": "14.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx15",
+   "t": 23.46,
+   "eventId": "world-reveal",
+   "syncOffset": 0.04,
+   "len": 1.16,
+   "name": "soft resonant chime",
+   "file": "15.wav",
+   "source": "procedural"
+  }
+ ],
+ "sample": true
+}

@@ -1,0 +1,422 @@
+[
+ {
+  "word": "The",
+  "start": 0.1,
+  "end": 0.355
+ },
+ {
+  "word": "gas",
+  "start": 0.415,
+  "end": 0.67
+ },
+ {
+  "word": "in",
+  "start": 0.73,
+  "end": 0.94
+ },
+ {
+  "word": "this",
+  "start": 1,
+  "end": 1.3
+ },
+ {
+  "word": "airbag",
+  "start": 1.36,
+  "end": 1.75
+ },
+ {
+  "word": "was",
+  "start": 1.81,
+  "end": 2.065
+ },
+ {
+  "word": "a",
+  "start": 2.125,
+  "end": 2.29
+ },
+ {
+  "word": "solid",
+  "start": 2.35,
+  "end": 2.695
+ },
+ {
+  "word": "a",
+  "start": 2.755,
+  "end": 2.92
+ },
+ {
+  "word": "moment",
+  "start": 2.98,
+  "end": 3.37
+ },
+ {
+  "word": "ago.",
+  "start": 3.43,
+  "end": 3.73
+ },
+ {
+  "word": "When",
+  "start": 4.13,
+  "end": 4.43
+ },
+ {
+  "word": "the",
+  "start": 4.49,
+  "end": 4.745
+ },
+ {
+  "word": "car",
+  "start": 4.805,
+  "end": 5.06
+ },
+ {
+  "word": "crashes,",
+  "start": 5.12,
+  "end": 5.6
+ },
+ {
+  "word": "the",
+  "start": 5.75,
+  "end": 6.005
+ },
+ {
+  "word": "driver",
+  "start": 6.065,
+  "end": 6.455
+ },
+ {
+  "word": "keeps",
+  "start": 6.515,
+  "end": 6.86
+ },
+ {
+  "word": "moving",
+  "start": 6.92,
+  "end": 7.31
+ },
+ {
+  "word": "toward",
+  "start": 7.37,
+  "end": 7.76
+ },
+ {
+  "word": "the",
+  "start": 7.82,
+  "end": 8.075
+ },
+ {
+  "word": "wheel.",
+  "start": 8.135,
+  "end": 8.525
+ },
+ {
+  "word": "So",
+  "start": 8.925,
+  "end": 9.135
+ },
+ {
+  "word": "a",
+  "start": 9.195,
+  "end": 9.36
+ },
+ {
+  "word": "sensor",
+  "start": 9.42,
+  "end": 9.81
+ },
+ {
+  "word": "detects",
+  "start": 9.87,
+  "end": 10.305
+ },
+ {
+  "word": "the",
+  "start": 10.365,
+  "end": 10.62
+ },
+ {
+  "word": "crash",
+  "start": 10.68,
+  "end": 11.025
+ },
+ {
+  "word": "and",
+  "start": 11.085,
+  "end": 11.34
+ },
+ {
+  "word": "starts",
+  "start": 11.4,
+  "end": 11.79
+ },
+ {
+  "word": "a",
+  "start": 11.85,
+  "end": 12.015
+ },
+ {
+  "word": "tiny",
+  "start": 12.075,
+  "end": 12.375
+ },
+ {
+  "word": "burn.",
+  "start": 12.435,
+  "end": 12.78
+ },
+ {
+  "word": "Its",
+  "start": 13.18,
+  "end": 13.435
+ },
+ {
+  "word": "heat",
+  "start": 13.495,
+  "end": 13.795
+ },
+ {
+  "word": "changes",
+  "start": 13.855,
+  "end": 14.29
+ },
+ {
+  "word": "a",
+  "start": 14.35,
+  "end": 14.515
+ },
+ {
+  "word": "solid",
+  "start": 14.575,
+  "end": 14.92
+ },
+ {
+  "word": "into",
+  "start": 14.98,
+  "end": 15.28
+ },
+ {
+  "word": "gas,",
+  "start": 15.34,
+  "end": 15.64
+ },
+ {
+  "word": "and",
+  "start": 15.79,
+  "end": 16.045
+ },
+ {
+  "word": "the",
+  "start": 16.105,
+  "end": 16.36
+ },
+ {
+  "word": "bag",
+  "start": 16.42,
+  "end": 16.675
+ },
+ {
+  "word": "fills",
+  "start": 16.735,
+  "end": 17.08
+ },
+ {
+  "word": "in",
+  "start": 17.14,
+  "end": 17.35
+ },
+ {
+  "word": "about",
+  "start": 17.41,
+  "end": 17.755
+ },
+ {
+  "word": "30",
+  "start": 17.815,
+  "end": 18.025
+ },
+ {
+  "word": "milliseconds.",
+  "start": 18.085,
+  "end": 18.79
+ },
+ {
+  "word": "But",
+  "start": 19.19,
+  "end": 19.445
+ },
+ {
+  "word": "the",
+  "start": 19.505,
+  "end": 19.76
+ },
+ {
+  "word": "driver",
+  "start": 19.82,
+  "end": 20.21
+ },
+ {
+  "word": "can",
+  "start": 20.27,
+  "end": 20.525
+ },
+ {
+  "word": "reach",
+  "start": 20.585,
+  "end": 20.93
+ },
+ {
+  "word": "the",
+  "start": 20.99,
+  "end": 21.245
+ },
+ {
+  "word": "full",
+  "start": 21.305,
+  "end": 21.605
+ },
+ {
+  "word": "bag",
+  "start": 21.665,
+  "end": 21.92
+ },
+ {
+  "word": "at",
+  "start": 21.98,
+  "end": 22.19
+ },
+ {
+  "word": "about",
+  "start": 22.25,
+  "end": 22.595
+ },
+ {
+  "word": "40",
+  "start": 22.655,
+  "end": 22.865
+ },
+ {
+  "word": "milliseconds.",
+  "start": 22.925,
+  "end": 23.63
+ },
+ {
+  "word": "Small",
+  "start": 24.03,
+  "end": 24.375
+ },
+ {
+  "word": "holes",
+  "start": 24.435,
+  "end": 24.78
+ },
+ {
+  "word": "allow",
+  "start": 24.84,
+  "end": 25.185
+ },
+ {
+  "word": "the",
+  "start": 25.245,
+  "end": 25.5
+ },
+ {
+  "word": "gas",
+  "start": 25.56,
+  "end": 25.815
+ },
+ {
+  "word": "to",
+  "start": 25.875,
+  "end": 26.085
+ },
+ {
+  "word": "escape,",
+  "start": 26.145,
+  "end": 26.58
+ },
+ {
+  "word": "so",
+  "start": 26.73,
+  "end": 26.94
+ },
+ {
+  "word": "the",
+  "start": 27,
+  "end": 27.255
+ },
+ {
+  "word": "bag",
+  "start": 27.315,
+  "end": 27.57
+ },
+ {
+  "word": "becomes",
+  "start": 27.63,
+  "end": 28.065
+ },
+ {
+  "word": "soft.",
+  "start": 28.125,
+  "end": 28.47
+ },
+ {
+  "word": "The",
+  "start": 28.87,
+  "end": 29.125
+ },
+ {
+  "word": "driver",
+  "start": 29.185,
+  "end": 29.575
+ },
+ {
+  "word": "stops",
+  "start": 29.635,
+  "end": 29.98
+ },
+ {
+  "word": "against",
+  "start": 30.04,
+  "end": 30.475
+ },
+ {
+  "word": "gas",
+  "start": 30.535,
+  "end": 30.79
+ },
+ {
+  "word": "that",
+  "start": 30.85,
+  "end": 31.15
+ },
+ {
+  "word": "was",
+  "start": 31.21,
+  "end": 31.465
+ },
+ {
+  "word": "a",
+  "start": 31.525,
+  "end": 31.69
+ },
+ {
+  "word": "solid",
+  "start": 31.75,
+  "end": 32.095
+ },
+ {
+  "word": "a",
+  "start": 32.155,
+  "end": 32.32
+ },
+ {
+  "word": "moment",
+  "start": 32.38,
+  "end": 32.77
+ },
+ {
+  "word": "ago.",
+  "start": 32.83,
+  "end": 33.13
+ }
+]

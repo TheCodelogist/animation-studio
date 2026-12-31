@@ -1,0 +1,16 @@
+{
+  "format": "short",
+  "loop": "The last shot is frame 0 again: the same wall calendar on the divider, the same two desks, with one change: the calendar flips back several days instead of forward, and the YOU label moves from the top desk to the bottom desk.",
+  "allowed_words": [],
+  "beats": [
+    {"role": "hook", "text": "Your exam is tomorrow, and you're only now opening your notes.", "visual": "Frame 0 (0.0 s): the wall calendar on the divider flips to the day before EXAM; a pile of notes drops onto the top desk, labelled YOU. Bottom desk: one full card stack, labelled FRIEND. Text: EXAM TOMORROW.", "facts": ["F6"]},
+    {"role": "naive", "text": "On top, you study all night.", "visual": "Top half: desk lamp stays on, the window goes from night to morning, cards flip onto the pile one by one; top counter ticks up.", "facts": ["F10"]},
+    {"role": "naive", "text": "Below, a friend went through the same cards a little each day.", "visual": "Bottom half: a small week strip slides past behind the friend; the same full stack is opened once per day for a short session; bottom counter climbs in orange.", "facts": ["F6"]},
+    {"role": "problem", "text": "In one study, after a night without sleep, people remembered newly learned things worse.", "visual": "Top half, morning: a NEW card lands on the desk after the all-nighter; later the figure looks at it and shrugs. The top counter stays where it was and goes grey; nothing already counted is taken away.", "facts": ["F10"]},
+    {"role": "problem", "text": "In experiments, over 80 percent felt studying all at once worked as well or better.", "visual": "Two bars: a tall white bar labelled 'RATED AS GOOD OR BETTER: OVER 80%'.", "facts": ["F9"]},
+    {"role": "problem", "text": "Only 15 percent actually did better with it.", "visual": "Next to it a short orange bar grows: 'DID BETTER: 15%'.", "facts": ["F9"]},
+    {"role": "solution", "text": "Spreading the same cards over several days worked better.", "visual": "Split screen, REPLAY of beat 2: same bottom desk and full stack, one change: the top half is dimmed and the bottom counter finishes higher in orange. Small text: A REVIEW OF 317 EXPERIMENTS.", "facts": ["F6", "F7", "F1"], "replay": 2},
+    {"role": "complication", "text": "But you have one night.", "visual": "Hard cut to the calendar on the divider, still the day before EXAM; the top lamp is the only light.", "facts": ["F6"]},
+    {"role": "payoff", "text": "So next time, start days earlier, and be the one below.", "visual": "= frame 0, one change: the calendar flips back several days instead of forward, and the YOU label slides from the top desk down to the bottom desk.", "facts": ["F6"], "replay": 0}
+  ]
+}

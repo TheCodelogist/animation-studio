@@ -1,0 +1,64 @@
+{
+ "id": "how-a-toaster-knows-when-to-pop-the-brea",
+ "title": "How a toaster knows when to pop the bread up",
+ "topic": "How a toaster knows when to pop the bread up",
+ "style": "clay-diorama",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Plasticine from clay() on lumpy() shapes: matte, with thumb dents and tool marks. Warm palette of a butter-yellow toaster, rust-brown bread and a mint paper backdrop(). Soft warm key light and soft shadows from lightDiorama(), with tiltShift blur. Props move on stepped(t) at 12 fps while the camera glides smoothly.",
+ "setting": "A clay kitchen counter in front of a curved paper backdrop. It holds a chunky toaster with a side lever, a cord, a plug, a wall socket, two bread slices and a small child's hand. A cutaway side panel can open to show the hidden spring, a red magnet and a round timer dial.",
+ "editNotes": "Open wide on the counter as the lever springs back up. Push in while the child's hand holds it down, then the hand lifts and the spring flings the bread. Cut to the plug going in and the lever staying down. Show the magnet glowing in the cutaway. Push to the ticking timer as the glow fades. Pull back to the first shot as golden toast pops.",
+ "created": "2026-12-11T06:27:10.413Z",
+ "stage": "done",
+ "manual": false,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 0.4,
+   "syncOffset": 0,
+   "len": 0.6,
+   "name": "Lever springs back click",
+   "file": "01.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx2",
+   "t": 4.7,
+   "syncOffset": 0,
+   "len": 0.6,
+   "name": "Lever pushed down engage",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx4",
+   "t": 12.9,
+   "syncOffset": 0,
+   "len": 0.6,
+   "name": "Plug into socket click",
+   "file": "04.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 23.9,
+   "syncOffset": 0,
+   "len": 0.5,
+   "name": "Timer cuts power click",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 27.1,
+   "syncOffset": 0,
+   "len": 1,
+   "name": "Toast pops up pop",
+   "file": "06.wav",
+   "source": "procedural"
+  }
+ ],
+ "sample": true
+}

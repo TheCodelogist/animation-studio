@@ -1,0 +1,12 @@
+{"format": "short",
+ "loop": "the last shot is frame 0 again: the same glass of lemonade on the table, the cracked cube inside, the person's hand above it",
+ "allowed_words": ["lemonade"],
+ "beats": [
+  {"role": "hook", "text": "This glass just made a loud snap, but the glass is not what broke.", "visual": "a glass of warm lemonade on a table, a person's hand frozen just above it; the glass is whole, the ice cube inside has a white crack", "facts": ["F5"], "replay": null},
+  {"role": "stakes", "text": "It was the ice cube.", "visual": "the camera moves through the glass wall to the cube; a white crack runs through its middle", "facts": ["F1", "F5"], "replay": null},
+  {"role": "problem", "text": "Nothing hit it.", "visual": "short replay: the cube floats still in the lemonade, nothing touches it, and the same crack runs through it again", "facts": ["F1"], "replay": 1},
+  {"role": "mechanism", "text": "You see, the warm drink heats the outer part of the cube first, and that part gets bigger.", "visual": "cross-section of the cube, label 'growth exaggerated': the outer layer turns orange and swells a little", "facts": ["F2"], "replay": null},
+  {"role": "mechanism", "text": "Heat moves slowly through ice, so the cold center does not get bigger.", "visual": "same cross-section: the blue center stays the same size while the orange outer layer pushes outward", "facts": ["F2", "F3"], "replay": null},
+  {"role": "mechanism", "text": "Ice does not bend, so it splits, and that makes the snap.", "visual": "same cross-section: a white crack opens from the center outward, a sound wave ring spreads from it", "facts": ["F4", "F5"], "replay": null},
+  {"role": "payoff", "text": "The glass is fine. Only the ice cracked.", "visual": "the cross-section closes back into the cube; camera pulls back to frame 0: the same glass on the table, the hand above it", "facts": ["F1", "F5"], "replay": 0}
+ ]}

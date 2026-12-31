@@ -1,0 +1,51 @@
+{
+ "id": "how-an-elevators-counterweight-saves-ene",
+ "title": "How an elevator's counterweight saves energy",
+ "topic": "How an elevator's counterweight saves energy",
+ "style": "toy-bricks",
+ "seconds": 25,
+ "format": "shorts",
+ "depth": "fast",
+ "notes": "",
+ "styleNotes": "Glossy snap-together toy bricks with studs, saturated red, blue, yellow and green on a white studio floor. Soft key light, gentle contact shadow. Parts build themselves brick by brick on a stepped clock; the elevator moves in small, clicky steps.",
+ "setting": "A cutaway brick elevator shaft. A red car hangs from a black rope that runs over a yellow motor pulley at the top and down to a hidden grey counterweight block. Props: a blocky figure with a cylinder head, a small brick dog, and stackable passenger figures.",
+ "editNotes": "Open on the front of the shaft as the car rises and the grey block sinks. Cut to the figure and dog stepping in. A side view shows the heavy block pulling while the motor brakes. Bricks stack onto the block: car weight plus half a load. More figures fill the car until both sides level out. Push in on the block, then pull back to the opening shot.",
+ "created": "2026-12-11T06:50:57.447Z",
+ "stage": "done",
+ "manual": false,
+ "sfx": [
+  {
+   "id": "fx2",
+   "t": 5.43,
+   "len": 2,
+   "name": "Owner and dog step",
+   "file": "02.wav",
+   "source": "procedural",
+   "lufs": -31.35
+  },
+  {
+   "id": "fx4",
+   "t": 16.23,
+   "len": 1.5,
+   "name": "Bricks pop off",
+   "file": "04.wav",
+   "source": "procedural",
+   "lufs": -31.85
+  },
+  {
+   "id": "fx5",
+   "t": 19.9,
+   "len": 1.5,
+   "name": "Light bricks snap",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -28.35
+  }
+ ],
+ "look": {
+  "source": "builtin",
+  "style": "toy-bricks"
+ },
+ "baseVideo": "",
+ "sample": true
+}

@@ -1,0 +1,102 @@
+{
+ "current": 1,
+ "list": [
+  {
+   "n": 1,
+   "label": "Scene created",
+   "audio": {
+    "frames": 767,
+    "cues": [
+     {
+      "eventId": "advance",
+      "frame": 30,
+      "name": "wood pieces slide on paper",
+      "seconds": 0.98,
+      "syncOffset": 0.32
+     },
+     {
+      "eventId": "close-ranks",
+      "frame": 151,
+      "name": "wooden counters rattle",
+      "seconds": 0.91,
+      "syncOffset": 0.54
+     },
+     {
+      "eventId": "first-contact",
+      "frame": 194,
+      "name": "shield clash",
+      "seconds": 0.78,
+      "syncOffset": 0.06
+     },
+     {
+      "eventId": "bow-reverses",
+      "frame": 223,
+      "name": "low wood scrape",
+      "seconds": 1.62,
+      "syncOffset": 0.62
+     },
+     {
+      "eventId": "into-gap",
+      "frame": 360,
+      "name": "many counters sliding",
+      "seconds": 1.72,
+      "syncOffset": 0.73
+     },
+     {
+      "eventId": "left-turn",
+      "frame": 442,
+      "name": "swift wooden shuffle",
+      "seconds": 0.65,
+      "syncOffset": 0.18
+     },
+     {
+      "eventId": "left-impact",
+      "frame": 473,
+      "name": "heavy wooden clack",
+      "seconds": 0.71,
+      "syncOffset": 0.04
+     },
+     {
+      "eventId": "cavalry-rout",
+      "frame": 559,
+      "name": "retreating horse hooves",
+      "seconds": 2.22,
+      "syncOffset": 1.23
+     },
+     {
+      "eventId": "cavalry-wheel",
+      "frame": 581,
+      "name": "galloping horses",
+      "seconds": 2.34,
+      "syncOffset": 0.81
+     },
+     {
+      "eventId": "rear-impact",
+      "frame": 632,
+      "name": "solid wooden thud",
+      "seconds": 0.92,
+      "syncOffset": 0.06
+     },
+     {
+      "eventId": "encircle",
+      "frame": 689,
+      "name": "deep drum hit",
+      "seconds": 1.8,
+      "syncOffset": 0.055
+     },
+     {
+      "eventId": "packed",
+      "frame": 723,
+      "name": "soft wood click",
+      "seconds": 0.59,
+      "syncOffset": 0.05
+     }
+    ],
+    "silences": []
+   },
+   "duration": 25.566666666666666,
+   "logo": null,
+   "at": "2026-12-20T03:45:56.170Z"
+  }
+ ]
+}
