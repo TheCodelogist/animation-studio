@@ -96,10 +96,12 @@ try {
         return route.abort();
       });
       await page.goto(host + "/player/index.html");
-      await page.evaluate("audio.loop = true"); // a slow computer needs longer than these two seconds to reach Pause
+      await page.evaluate("audio.playbackRate = 0.1"); // the sound has two seconds; a slow computer needs longer
       await page.getByRole("button", { name: "Play" }).click();
-      await page.waitForFunction("audio.currentTime > 0.15 && +bar.value > 0");
-      await page.getByRole("button", { name: "Pause" }).click();
+      // pressed inside the page: while a slow computer draws, a click from outside waits until the sound is over
+      await page.waitForFunction(
+        "audio.currentTime > 0.15 && +bar.value > 0 && toggle.textContent === 'Pause' && (toggle.click(), true)",
+      );
       await page.locator("input").fill("1");
       assert.ok(await page.evaluate("audio.paused && audio.currentTime === 1 && scene.contentWindow.__edit.t === 1"));
       const standins = await page.evaluate("[...scene.contentWindow.FONT_STANDINS]"); // kit/fonts.js
