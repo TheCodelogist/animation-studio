@@ -7,18 +7,20 @@ Animation Studio turns a topic, or a text you wrote yourself, into a narrated 3D
 
 The agent doesn't generate video. It writes a [three.js](https://threejs.org) scene, and the app renders that scene to an MP4. Since the result is code, you can still change any part of it later: move a camera, rewrite one sentence, or ask for a different colour in a single shot.
 
-![The editor, with the steps on the left, the live scene in the middle, the chat on the right and the timeline below](.github/screenshots/editor.jpg)
+![The editor, with the steps on the left, the live scene in the middle, the chat on the right and the timeline below](website/public/shots/editor.jpg)
 
 - 30 styles, from clay to X-ray. You can also describe your own or upload reference pictures.
 - Videos from 15 seconds to 1 hour, wide or vertical, in 1080p or 4K.
 - An editor with a timeline, camera angles, captions, music, sound effects and a chat with the agent.
 - 30 finished samples that you can open and render without an agent.
 
-![The samples that come with the app](.github/screenshots/samples.jpg)
+![The samples that come with the app](website/public/shots/samples.jpg)
+
+The [website](https://thecodelogist.github.io/animation-studio/) has a step-by-step guide and lets you run the samples in your browser.
 
 ## Example
 
-<a href="https://www.youtube.com/shorts/-DXV9UDc6FQ"><img src=".github/screenshots/example.jpg" width="240" alt="A bee unrolls its tongue around a drop of nectar. Click to watch the video on YouTube."></a>
+<a href="https://www.youtube.com/shorts/-DXV9UDc6FQ"><img src="website/public/shots/example.jpg" width="240" alt="A bee unrolls its tongue around a drop of nectar. Click to watch the video on YouTube."></a>
 
 [**How do bees turn flower nectar into sugary honey?**](https://www.youtube.com/shorts/-DXV9UDc6FQ) (YouTube, 45 seconds)
 

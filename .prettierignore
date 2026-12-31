@@ -7,4 +7,9 @@
 /samples/
 /data/
 *.md
+/website/public/
+/website/samples.json
+/website/package-lock.json
+/website/.vitepress/cache/
+/website/.vitepress/dist/
 /package-lock.json

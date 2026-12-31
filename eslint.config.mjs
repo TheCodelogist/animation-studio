@@ -13,6 +13,7 @@ export default tseslint.config(
       "kit/",
       "styles/",
       "story/",
+      "website/",
       "next-env.d.ts",
     ],
   },

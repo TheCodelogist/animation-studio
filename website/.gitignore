@@ -1,0 +1,7 @@
+node_modules/
+.vitepress/cache/
+.vitepress/dist/
+# made by scenes.mjs from the samples of the app
+public/live/
+public/samples/
+samples.json

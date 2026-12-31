@@ -21,6 +21,7 @@ Code, comments and texts are in English.
 | `styles/`                     | The 30 styles. The code in `example/` is what the agent learns a style from.                             |
 | `story/`                      | How a script is written, and the Python checks it has to pass                                            |
 | `samples/`                    | The finished animations. The app copies each one into `projects/` once.                                  |
+| `website/`                    | The website and its guide. Start it with `npm install` and `npm run dev` in that folder.                 |
 
 Prettier skips `kit/`, `styles/` and `story/` on purpose. The agents read these files while they work, and longer files would use up more of the user's plan.
 
