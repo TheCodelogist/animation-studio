@@ -1,27 +1,27 @@
 # Contributing
 
-Thank you for helping. Small, focused pull requests are the easiest to accept. For a larger change, open an issue first.
+Thank you for helping. Small pull requests with one purpose are the easiest to review. If you are planning something bigger, please open an issue first so we can talk about it.
 
-1. Read the [contributor agreement](CLA.md). The rights to your contribution go to the project owner. You agree by ticking
-   the box in the pull request.
-2. Set the project up as in the [README](../README.md), then use `npm run dev`.
-3. Before you send it: `npm run format`, `npm run lint`, `npm run typecheck` and `npm test`. For a change to the render also `npm run check:render`.
-   Add a line to [CHANGELOG.md](../CHANGELOG.md) when a user would notice the change.
-4. Add only things that may be passed on, also commercially, and list them in [THIRD_PARTY.md](../THIRD_PARTY.md). No brand
-   names, logos or characters of others, no sounds, no videos, no API keys.
+1. Read the [contributor agreement](CLA.md). It assigns the rights to your contribution to the project owner, and you agree to it by ticking the box in the pull request.
+2. Set up the project as described in the [README](../README.md) and start it with `npm run dev`.
+3. Before you open the pull request, run `npm run format`, `npm run lint`, `npm run typecheck` and `npm test`. If you changed the rendering, run `npm run check:render` as well.
+4. If users will notice your change, add a line to [CHANGELOG.md](../CHANGELOG.md).
+
+Only add material that others may use and share, including commercially, and list it in [THIRD_PARTY.md](../THIRD_PARTY.md). Please don't add brand names, logos, characters that belong to someone else, recordings, videos or API keys.
 
 Code, comments and texts are in English.
 
-| Folder | |
-|---|---|
-| `src/app/`, `src/components/` | the pages, the API and their parts |
-| `src/lib/` | the work behind them: `core` (database, settings, jobs), `agents`, `projects`, `script`, `sound`, `scene`, `styles` |
-| `kit/` | what every scene is built with: stage, camera, light, captions, people |
-| `styles/` | the 30 styles; `example/` holds working code that the agent reads |
-| `story/` | the script process and its Python checks |
-| `samples/` | the finished animations; the app copies each one into `projects/` once |
+## Where things are
 
-`kit/`, `styles/` and `story/` are not formatted on purpose: the agents read them while they build a video, and longer files
-use more of the user's plan.
+| Folder                        | What is in it                                                                                            |
+| ----------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `src/app/`, `src/components/` | The pages, the API routes and the interface                                                              |
+| `src/lib/`                    | The logic: `core` (database, settings, jobs), `agents`, `projects`, `script`, `sound`, `scene`, `styles` |
+| `kit/`                        | The building blocks of every scene: stage, camera, light, captions, people                               |
+| `styles/`                     | The 30 styles. The code in `example/` is what the agent learns a style from.                             |
+| `story/`                      | How a script is written, and the Python checks it has to pass                                            |
+| `samples/`                    | The finished animations. The app copies each one into `projects/` once.                                  |
 
-Found a security problem? Do not open an issue: see [SECURITY.md](SECURITY.md).
+Prettier skips `kit/`, `styles/` and `story/` on purpose. The agents read these files while they work, and longer files would use up more of the user's plan.
+
+If you found a security problem, please don't open an issue. [SECURITY.md](SECURITY.md) explains how to report it.

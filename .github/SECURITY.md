@@ -1,13 +1,17 @@
 # Security
 
-Please do not report security problems in a public issue. On GitHub open **Security → Report a vulnerability** in this
-repository. Say what happens, how to repeat it and which version you use. Only the newest version gets fixes.
+Please don't report security problems in a public issue. Use **Security → Report a vulnerability** in this repository instead, and tell us what happens, how to reproduce it and which version you are using. Only the latest version gets fixes.
 
-The app is made for your own computer: it answers only on `127.0.0.1` and has no log-in. Do not put it on the internet or
-behind a tunnel or proxy: whoever reaches it can use your AI accounts and delete your videos.
+## Where the app may run
 
-**What an agent may do.** Building or changing a scene, Codex and Gemini work in a temporary copy of one video, Claude in the
-video's folder under its own tool permissions. The app lets through only the scene files, the narration and the edit request,
-puts back every other change and fails the job. The scene itself runs in a sandboxed frame without access to the app.
-This is a guard, not a wall: an agent can still read files elsewhere on the disk. For stronger isolation run the app under a separate
-user account. `npm run check:codex-jail` tests the guard with one real, small Codex call.
+Animation Studio is made for one person on one computer. It only answers on `127.0.0.1` and has no log-in. Don't put it on the internet or behind a tunnel or proxy, because anyone who can reach it can use your AI accounts and delete your videos.
+
+## What an agent may do
+
+While they build or change a scene, Codex and Gemini work in a temporary copy of that one video. Claude works in the video's own folder with its own tool permissions. In both cases the app only accepts changes to the scene files, the narration and the edit request. It reverts anything else and marks the job as failed.
+
+The scene itself runs in a sandboxed frame and cannot reach the app.
+
+These checks have a limit: an agent can still read other files on your disk. If that worries you, run the app under a separate user account.
+
+`npm run check:codex-jail` tests the protection with one small, real Codex call.

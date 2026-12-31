@@ -1,29 +1,32 @@
 # Third-party parts
 
-What this app contains or downloads that somebody else made. Everything here may be used and passed on, also commercially.
-`test/licences.test.ts` fails when a package with another kind of licence, or a picture of unknown origin, gets in.
+This is everything in Animation Studio that was made by others. All of it may be used and shared, including commercially.
+A test (`test/licences.test.ts`) fails if a package with an unsuitable licence or a picture of unknown origin is added.
 
 ## In this repository
 
-| Part | Where | Licence |
-|---|---|---|
-| 3D objects, 360 degree photographs, scanned surfaces (Poly Haven) | `kit/models/`, `kit/panorama/`, `kit/photo/` | CC0 1.0 |
-| 3D people and motion clips (Microsoft Rocketbox) | `kit/people/` | MIT, `kit/people/LICENSE.md` |
-| 13 font families | `kit/fonts.js` | SIL OFL 1.1 and Apache 2.0, `kit/fonts/LICENSE.md` |
-| Code of the themed style examples (explainer-video) | `styles/newgen-*/reference/` | MIT, `styles/THIRD_PARTY.md` |
-| Text of the contributor agreement (Harmony Agreements 1.0, adapted) | `.github/CLA.md` | CC BY 3.0 |
-| English word list (SCOWL) | `story/data/` | free for any use with its notice, `LICENSE-english_10k.txt` |
+| Part                                                                | Where                                        | Licence                                                     |
+| ------------------------------------------------------------------- | -------------------------------------------- | ----------------------------------------------------------- |
+| 3D objects, 360 degree photographs, scanned surfaces (Poly Haven)   | `kit/models/`, `kit/panorama/`, `kit/photo/` | CC0 1.0                                                     |
+| 3D people and motion clips (Microsoft Rocketbox)                    | `kit/people/`                                | MIT, `kit/people/LICENSE.md`                                |
+| 13 font families                                                    | `kit/fonts.js`                               | SIL OFL 1.1 and Apache 2.0, `kit/fonts/LICENSE.md`          |
+| Code of the themed style examples (explainer-video)                 | `styles/newgen-*/reference/`                 | MIT, `styles/THIRD_PARTY.md`                                |
+| Text of the contributor agreement (Harmony Agreements 1.0, adapted) | `.github/CLA.md`                             | CC BY 3.0                                                   |
+| English word list (SCOWL)                                           | `story/data/`                                | free for any use with its notice, `LICENSE-english_10k.txt` |
 
-## Downloaded on your computer when the app is installed
+If the model files of the 3D people are missing, the app downloads them the first time a video needs them from this repository, or, if that fails, from [rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs) (up to 57 MB, once).
 
-| Part | Licence |
-|---|---|
-| npm packages (`package-lock.json`): Next.js, React, three.js, Playwright, Lucide and what they need | MIT, ISC, Apache 2.0, BSD, 0BSD; `caniuse-lite` CC BY 4.0 (build only) |
-| `sharp` / `libvips`, an optional part of Next.js | Apache 2.0 / LGPL 3.0 |
-| [ffmpeg](https://github.com/shaka-project/static-ffmpeg-binaries) with x264, downloaded by `scripts/get-ffmpeg.mjs` | GPL 3.0 or later. The app starts it as a separate program and does not contain it. Whoever hands out a ready-made package **with** `node_modules` also hands out ffmpeg and must follow the GPL for it (licence text and source code) |
-| Chromium (Playwright), or your own Google Chrome | BSD and others / Google's terms |
+## Downloaded during installation
+
+| Part                                                                                                                | Licence                                                                                                                                                                                                                                       |
+| ------------------------------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| npm packages (`package-lock.json`): Next.js, React, three.js, Playwright, Lucide and what they need                 | MIT, ISC, Apache 2.0, BSD, 0BSD, BlueOak 1.0.0 (development tools only); `caniuse-lite` CC BY 4.0 (build only)                                                                                                                                |
+| `sharp` / `libvips`, an optional part of Next.js                                                                    | Apache 2.0 / LGPL 3.0                                                                                                                                                                                                                         |
+| [ffmpeg](https://github.com/shaka-project/static-ffmpeg-binaries) with x264, downloaded by `scripts/get-ffmpeg.mjs` | GPL 3.0 or later. It is not part of this repository; the app runs it as a separate program. If you share a package that includes `node_modules`, you are sharing ffmpeg too and have to follow the GPL for it (licence text and source code). |
+| Chromium (Playwright), or your own Google Chrome                                                                    | BSD and others / Google's terms                                                                                                                                                                                                               |
 
 ## Services and voices
 
-- The voices built into macOS and Windows are not used: Apple does not allow them in videos that are shared. Narration needs your own ElevenLabs key (a paid plan for commercial videos).
+- Narration needs your own ElevenLabs key, and a paid plan for commercial videos. The app doesn't use the voices built into macOS and Windows, because Apple doesn't allow them in videos you share.
+- The repository contains no recordings. The built-in sound effects are generated by code.
 - Music and effects found through Openverse are CC0, public domain or CC BY. CC BY needs a credit: the app writes it into the video's file and shows the line to put in the description.

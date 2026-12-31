@@ -3,41 +3,73 @@
 [![CI](https://github.com/TheCodelogist/animation-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/TheCodelogist/animation-studio/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 
-Turn a topic or your own text into a narrated 3D animation, on your own computer, with the AI agent you already use.
+Animation Studio turns a topic, or a text you wrote yourself, into a narrated 3D animation. It runs on your own computer and uses the AI agent you already have: Claude Code, Codex or Gemini.
 
-- **It writes code, not pixels.** Claude Code, Codex or Gemini researches the topic, writes the script and builds a real **three.js** scene. You can change everything afterwards.
-- **An editor, not a prompt box.** Move the camera, mark a spot, send a screenshot to the agent, change one sentence. Camera moves and the agent's changes can be undone.
-- **30 styles** from clay to X-ray, or your own from reference pictures.
-- **15 seconds to 1 hour**, wide or vertical, in 1080p or 4K.
-- **Local.** No account with us and no upload to us. Your agent and, if you want a narrator, ElevenLabs are the services it talks to; music from Openverse is optional.
+The agent doesn't generate video. It writes a [three.js](https://threejs.org) scene, and the app renders that scene to an MP4. Since the result is code, you can still change any part of it later: move a camera, rewrite one sentence, or ask for a different colour in a single shot.
 
-![The editor: the steps on the left, the live scene in the middle, the chat on the right, the timeline below](.github/screenshots/editor.jpg)
+![The editor, with the steps on the left, the live scene in the middle, the chat on the right and the timeline below](.github/screenshots/editor.jpg)
+
+- 30 styles, from clay to X-ray. You can also describe your own or upload reference pictures.
+- Videos from 15 seconds to 1 hour, wide or vertical, in 1080p or 4K.
+- An editor with a timeline, camera angles, captions, music, sound effects and a chat with the agent.
+- 30 finished samples that you can open and render without an agent.
 
 ![The samples that come with the app](.github/screenshots/samples.jpg)
 
+## Example
+
+<a href="https://www.youtube.com/shorts/-DXV9UDc6FQ"><img src=".github/screenshots/example.jpg" width="240" alt="A bee unrolls its tongue around a drop of nectar. Click to watch the video on YouTube."></a>
+
+[**How do bees turn flower nectar into sugary honey?**](https://www.youtube.com/shorts/-DXV9UDc6FQ) (YouTube, 45 seconds)
+
+This video was made with Animation Studio. It started with nothing more than that question. No ready-made style was used: the look came from a short description, "sculpted bees, translucent nectar and finely textured wax".
+
+## How it works
+
+1. **Script.** The agent researches the topic and writes the narration. You can edit it or paste your own.
+2. **Voice.** ElevenLabs reads the text. Without a key you get captions and sound effects, but no narrator.
+3. **Scene.** The agent writes the 3D scene to match the timing of the words, opens it in a browser and corrects what looks wrong.
+4. **Render.** A hidden browser draws every frame, and ffmpeg joins the frames with the sound.
+
+A one-minute video takes roughly 25 minutes from topic to MP4. Most of that is the agent working on the scene. Longer videos and 4K take longer.
+
+### What it costs
+
+The app is free. The agent counts against your own Claude, ChatGPT or Google plan, and building a scene is a big job, so expect it to use a noticeable part of a small plan. The narrator uses your ElevenLabs credits, and ElevenLabs asks for a paid plan if you publish commercially. Editing by hand and rendering cost nothing.
+
+### What leaves your computer
+
+Your projects stay on your disk and there is no account to create. The app sends your topic, text and pictures to the agent you chose, and the narration to ElevenLabs if you use it. If you pick Openverse for music or sound effects, it also searches there.
+
 ## Install
 
-Works on macOS, Windows 10/11 and Linux. No Docker needed. You install a few things once; the start file does the rest.
+You need macOS, Windows 10/11 or Linux. Install the following once; the start file takes care of the rest.
 
-**1. Node.js and Python 3**
+### 1. Node.js and Python 3
 
-| | Node.js 22.13 or newer | Python 3 |
-|---|---|---|
-| macOS | LTS installer from [nodejs.org](https://nodejs.org) | The start file offers it when it is missing: click **Install** |
-| Windows | LTS installer from [nodejs.org](https://nodejs.org) | Installer from [python.org](https://www.python.org/downloads/): tick **Add python.exe to PATH** |
-| Linux | [nodejs.org](https://nodejs.org/en/download) or your package manager | Usually there already, else `sudo apt install python3` |
+|         | Node.js 22.13 or newer                                               | Python 3                                                                                         |
+| ------- | -------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| macOS   | LTS installer from [nodejs.org](https://nodejs.org)                  | If it is missing, the start file offers to install it. Click **Install**.                        |
+| Windows | LTS installer from [nodejs.org](https://nodejs.org)                  | Installer from [python.org](https://www.python.org/downloads/). Tick **Add python.exe to PATH**. |
+| Linux   | [nodejs.org](https://nodejs.org/en/download) or your package manager | Usually already there. If not: `sudo apt install python3`                                        |
 
-**2. An AI agent**, to make your own animations. Only want to open and render the samples? Skip this step, you can add one later. One is enough; with more you can switch between them. Paste the command into a terminal (macOS: **Terminal**, Windows: **PowerShell**), then run the agent once and sign in with your own account.
+### 2. An AI agent
 
-| Agent | macOS, Linux | Windows | Sign in |
-|---|---|---|---|
-| Claude Code | `curl -fsSL https://claude.ai/install.sh \| bash` | `irm https://claude.ai/install.ps1 \| iex` | `claude` |
-| Codex CLI | `curl -fsSL https://chatgpt.com/codex/install.sh \| sh` | `irm https://chatgpt.com/codex/install.ps1 \| iex` | `codex` |
-| Antigravity CLI (Gemini) | `curl -fsSL https://antigravity.google/cli/install.sh \| bash` | `irm https://antigravity.google/cli/install.ps1 \| iex` | `agy` |
+You need one of these to make your own animations. If you only want to try the samples, skip this step and come back later.
 
-On Windows use these commands, not `npm install -g`: the app needs the `.exe` they install.
+Paste the command into a terminal (**Terminal** on macOS, **PowerShell** on Windows). Then run the agent once and sign in with your own account.
 
-**3. This project.** On GitHub choose **Code → Download ZIP** and unpack it, or:
+| Agent                    | macOS, Linux                                                   | Windows                                                 | Sign in  |
+| ------------------------ | -------------------------------------------------------------- | ------------------------------------------------------- | -------- |
+| Claude Code              | `curl -fsSL https://claude.ai/install.sh \| bash`              | `irm https://claude.ai/install.ps1 \| iex`              | `claude` |
+| Codex CLI                | `curl -fsSL https://chatgpt.com/codex/install.sh \| sh`        | `irm https://chatgpt.com/codex/install.ps1 \| iex`      | `codex`  |
+| Antigravity CLI (Gemini) | `curl -fsSL https://antigravity.google/cli/install.sh \| bash` | `irm https://antigravity.google/cli/install.ps1 \| iex` | `agy`    |
+
+On Windows, please use these commands and not `npm install -g`. The app needs the `.exe` that they install.
+
+### 3. Animation Studio
+
+On GitHub choose **Code → Download ZIP** and unpack it, or clone it:
 
 ```bash
 git clone https://github.com/TheCodelogist/animation-studio.git
@@ -45,59 +77,55 @@ git clone https://github.com/TheCodelogist/animation-studio.git
 
 ## Start
 
-| | |
-|---|---|
-| macOS | Double-click **`StartOnMac.command`** |
-| Windows | Double-click **`StartOnWindows.bat`** |
-| Linux | `bash StartOnLinux.sh` in a terminal |
+|         |                                          |
+| ------- | ---------------------------------------- |
+| macOS   | Double-click `StartOnMac.command`        |
+| Windows | Double-click `StartOnWindows.bat`        |
+| Linux   | Run `bash StartOnLinux.sh` in a terminal |
 
-The first start installs everything else (packages, ffmpeg, a browser for rendering) and takes a few minutes. Then the app opens at http://127.0.0.1:4800. Keep the window open while you work; close it to stop the app. Next time, start it the same way.
+The first start downloads the packages, ffmpeg and a browser for rendering, which takes a few minutes. After that the app opens at http://127.0.0.1:4800. Leave the window open while you work and close it when you are done.
 
-**First steps**
+To see a result right away, open **Samples**, pick one and press **Render**.
 
-1. Open **Settings → AI agents** and pick your default agent. Claude Code is the initial default.
-   Each tab has separate model and reasoning effort choices for scripts and animations.
-   With **Auto**, the app picks the effort per request and step for every agent.
-2. For a narrator, enter your own ElevenLabs API key in **Settings**. Without a key, videos have captions and sound effects but no voice.
+For your own videos, choose your agent under **Settings → AI agents**. Claude Code is selected at first. If you want a narrator, add your ElevenLabs API key in **Settings** too.
 
-**Update:** download the new version (or `git pull`) and start it again; it installs what changed. Your videos are in `projects/`, your settings in `data/` and `settings.local.json`: with a new ZIP, copy these into the new folder. The app copies its database to `data/backup/` once a day and keeps the last 7.
+### If it does not start
 
-**If it does not start**
+- **macOS says the file cannot be opened or checked.** Go to **System Settings → Privacy & Security**, scroll down, click **Open Anyway** and start it again.
+- **Windows shows "Windows protected your PC".** Click **More info → Run anyway**.
+- **It says "No AI agent found" although you just installed one.** Close the window and start again.
+- **A different program opens at the address.** That program is using port 4800. Close it and start again.
+- **The browser part fails on Linux.** The app can install the system libraries only on Ubuntu and Debian. On other systems, install Chrome or the libraries for Chromium with your package manager.
 
-- **macOS says the file cannot be opened or checked:** open **System Settings → Privacy & Security**, scroll down and click **Open Anyway**, then start it again.
-- **Windows shows “Windows protected your PC”:** click **More info → Run anyway**.
-- **“No AI agent found”** right after installing one: close the window and start again.
-- **Another program opens at the address:** it uses port 4800. Close it and start again.
-- **Linux, the browser component fails:** the system libraries install by themselves on Ubuntu and Debian only. Elsewhere install Chrome or Chromium's libraries with your package manager.
+### Update
 
-## Usage
+Download the new version, or run `git pull`, and start the app as usual. If you downloaded a new ZIP, first copy `projects/`, `data/` and `settings.local.json` from the old folder into the new one. That is where your videos and settings are.
 
-New here? Open **Samples** in the sidebar, pick one and press **Render**: you get an MP4 with captions and sound effects, without an AI agent or a key. Yours are under **Animations**.
+The app also backs up its database to `data/backup/` once a day and keeps the last seven copies.
 
-1. **New animation**: title, topic, length. Let your default agent write the script or paste your own text.
-   Pick a style **or don't**: you can write style/editing notes and upload **style reference images**.
-2. Steps on the left of the editor: **Script → Voice → 3D scene**.
-3. The scene is live in the middle. **Camera angle**: drag with the mouse (right-click/Shift: pan, wheel: zoom), then
-   **Use this angle**. Drag the blue bar on the timeline to change how long that angle holds.
-4. In the **editor chat**, choose the agent, model and effort for that message. Describe the change and attach a screenshot or photo.
-5. **Undo / Redo** (⌘Z / ⇧⌘Z) undoes both camera changes and chat edits. **Save** (⌘S)
-   writes the camera edits to disk.
-6. **Render** makes the saved version into `output.mp4`. If the app closes, it goes on from the last frame next time; **Stop** in the progress window ends it and keeps the last finished video. If only the
-   sound changed, the picture is kept and the render takes seconds.
-   **Download** then saves the video in 1080p or 4K. A size you have not rendered yet opens Render. **Project files (ZIP)** packs a video without captions, separate audio tracks, subtitles and the scene code for other programs.
-7. **File cleanup** tab: pick a video and delete its 1080p video, its 4K video or the whole animation. The single
-   frames of a render are deleted by themselves when it is done. Without the video, the script, voice, scene code and
-   camera settings are still there, and **Render** makes it again.
+## Using the editor
 
-## Brand kit and styles
+**Create a video.** Open **Create Animation**, enter a title, a topic and a length, and let the agent write the script or paste your own. Then pick a style, or describe the look you want and add reference pictures.
 
-**Brand kit.** Under **Settings → Brand kit** give your name, a short description, your colours and your logo. Every new scene uses them.
+**Change the camera.** Click **Camera angle** and drag in the scene. Hold Shift or use the right mouse button to pan, and use the wheel to zoom. **Use this angle** adds it to the timeline, where you can drag the blue bar to change how long it stays.
 
-**Your own styles.** **Styles** in the sidebar shows the 30 styles that come with the app and the ones you saved. Save a finished video as a style, or write one yourself.
+**Ask for a change.** Describe it in the chat. It helps to attach a screenshot or to mark the spot in the scene. You can choose a different agent or model for each message.
 
-**No log-in.** The app is for one person and answers only on this computer. Do not put it on the internet: whoever opens it can use your AI account and your ElevenLabs credits, and delete your videos.
+**Undo and save.** Undo (⌘Z) covers your camera changes and the agent's edits. Save (⌘S) stores the camera changes.
 
-**Posting.** The app makes the MP4; you post it yourself. Say that it was made with AI where the platform asks for it. If the music needs a credit, the editor shows the line to copy into the description.
+**Render.** The app draws the video and saves it as `output.mp4`. If the app closes halfway, the render continues where it stopped. If only the sound changed, a new render takes seconds.
+
+**Download.** Get the video in 1080p or 4K, or choose **Project files (ZIP)** for a version without captions, separate audio tracks, subtitles and the scene code.
+
+**Free some space.** **File cleanup** deletes rendered videos you no longer need. The project itself stays, so you can render it again at any time.
+
+Under **Settings → Brand kit** you can add your name, colours and logo, and new scenes will use them. If you like the look of a finished video, save it as a style and use it again.
+
+The app doesn't post anything for you. When you publish a video, tell people it was made with AI where the platform asks for it. If the music needs a credit, the editor shows the line to copy.
+
+## Keep it on your own computer
+
+There is no log-in, because the app only answers on the computer it runs on. Please don't put it on the internet: anyone who can open it can use your AI account and your ElevenLabs credits, and can delete your videos. [SECURITY.md](.github/SECURITY.md) explains what the agents are allowed to touch.
 
 ## Development
 
@@ -107,24 +135,20 @@ npx playwright install chromium
 npm run dev
 ```
 
-| Command | |
-|---|---|
-| `npm run lint`, `npm run typecheck`, `npm run format` | ESLint, TypeScript (strict), Prettier |
-| `npm test` | the tests; they use stand-ins for the agents and spend nothing |
-| `npm run check:render` | renders a short video with sound |
+| Command                                               | What it does                                                |
+| ----------------------------------------------------- | ----------------------------------------------------------- |
+| `npm run lint`, `npm run typecheck`, `npm run format` | ESLint, TypeScript in strict mode, Prettier                 |
+| `npm test`                                            | Runs the tests. They use fake agents, so they cost nothing. |
+| `npm run check:render`                                | Renders a short video with sound                            |
 
-The folders are listed in [CONTRIBUTING.md](.github/CONTRIBUTING.md).
+[CONTRIBUTING.md](.github/CONTRIBUTING.md) describes the folders and how to send a change. Contributors assign the rights to their contribution to the project owner, as set out in [CLA.md](.github/CLA.md).
 
-## License
+## Licence
 
-[GNU AGPL-3.0](LICENSE). In short:
+Animation Studio is released under the [GNU AGPL-3.0](LICENSE). In short:
 
-- You can use, study, change and share this app for free, including for your own commercial videos.
-- If you change it and let other people use it over a network (for example as a hosted / SaaS service), you must offer those users the complete source code of your changed version under the same licence.
-- Videos you make with the app are yours; the licence covers the app's code, not what it produces.
+- You can use, change and share it for free, also for commercial videos.
+- If you change it and offer it to others over a network, for example as a hosted service, you have to give those users the source code of your version under the same licence.
+- The videos you make are yours. The licence covers the app, not what you create with it.
 
-The 3D people (`kit/people.js`) are Microsoft Rocketbox avatars (MIT, see [kit/people/LICENSE.md](kit/people/LICENSE.md)). If the model files are missing, the app downloads them by itself from this repository the first time a video needs them (up to 57 MB, once); if it cannot be reached, from [rocketbox-threejs](https://github.com/ch-bas/rocketbox-threejs). The wood, plaster, tile and light scans in `kit/photo/` are from Poly Haven (CC0).
-
-**Contributing:** see [CONTRIBUTING.md](.github/CONTRIBUTING.md). The rights to a contribution go to the project owner ([CLA.md](.github/CLA.md)), so contributors cannot claim the code later.
-
-All parts made by others are listed in [THIRD_PARTY.md](THIRD_PARTY.md). Dependencies come with their own licenses (e.g. the install downloads ffmpeg, a separate GPL program; it is not included in the repo). The repo contains no recordings: the sound effects are made by code. Voices come from your own ElevenLabs account, under its terms.
+This summary doesn't replace the licence text. Everything in the app that comes from others is listed in [THIRD_PARTY.md](THIRD_PARTY.md).
