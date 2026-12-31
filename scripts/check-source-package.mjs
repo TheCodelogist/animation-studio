@@ -96,7 +96,8 @@ try {
         return route.abort();
       });
       await page.goto(host + "/player/index.html");
-      await page.evaluate("audio.playbackRate = 0.1"); // the sound has two seconds; a slow computer needs longer
+      // the sound has two seconds; a slow computer needs longer. The default too: loading the sound sets the speed back to it
+      await page.evaluate("audio.defaultPlaybackRate = audio.playbackRate = 0.1");
       await page.getByRole("button", { name: "Play" }).click();
       // pressed inside the page: while a slow computer draws, a click from outside waits until the sound is over
       await page.waitForFunction(
