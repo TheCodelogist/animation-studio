@@ -96,6 +96,7 @@ try {
         return route.abort();
       });
       await page.goto(host + "/player/index.html");
+      await page.evaluate("audio.loop = true"); // a slow computer needs longer than these two seconds to reach Pause
       await page.getByRole("button", { name: "Play" }).click();
       await page.waitForFunction("audio.currentTime > 0.15 && +bar.value > 0");
       await page.getByRole("button", { name: "Pause" }).click();
