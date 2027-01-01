@@ -43,10 +43,17 @@ export function useEditorKeys({
         void edits.editFx({ id: fxClip, copy: true, t });
       } // a copy at the playhead
       else if ((e.key === "Delete" || e.key === "Backspace") && holds.sel) holds.remove();
-      else if (e.key === "ArrowRight") player.seek(t + (e.shiftKey ? 1 : 1 / 30));
-      else if (e.key === "ArrowLeft") player.seek(t - (e.shiftKey ? 1 : 1 / 30));
+      else if (e.key === "ArrowRight" || e.key === "ArrowLeft") seekArrow(e, t, player);
     };
     addEventListener("keydown", k);
     return () => removeEventListener("keydown", k);
   });
+}
+
+export function seekArrow(e: KeyboardEvent, t: number, player: Pick<Player, "seek">) {
+  if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;
+  if ((e.target as HTMLElement).closest("[role=slider],[role=tab],[role=tablist],[role=menu],[role=menuitem]")) return;
+  e.preventDefault();
+  const step = e.shiftKey ? 1 : 1 / 30;
+  player.seek(e.key === "ArrowRight" ? t + step : t - step);
 }

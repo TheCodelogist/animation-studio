@@ -47,6 +47,7 @@ export function PanelTabs<T extends string>({
           onClick={() => onChange(key)}
           onKeyDown={(e) => {
             if (!["ArrowLeft", "ArrowRight", "Home", "End"].includes(e.key)) return;
+            if ((e.metaKey || e.ctrlKey || e.altKey) && e.key.startsWith("Arrow")) return;
             e.preventDefault();
             const next =
               e.key === "Home"

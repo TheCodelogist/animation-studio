@@ -13,6 +13,7 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), the
 
 ### Fixed
 
+- Left and right arrow keys move the playhead without scrolling the timeline.
 - Scene edits survive extra files and changes to protected files. The app tells you which changes it skipped.
 - Looking up public libraries such as three.js no longer cancels a scene edit.
 - Chat keeps the edited scene and previous effects if new sound effects fail.
