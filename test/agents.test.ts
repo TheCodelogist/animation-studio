@@ -91,6 +91,20 @@ if (prompt.includes("Their request: Repaint the clock:")) {
     notes: prompt.includes("no match") ? "owl hoot" : "click",
   }));
 }
+if (prompt === "notes" || prompt.includes("Their request: hands")) {
+  fs.writeFileSync("scene/shotplan.js", prompt.includes("broken") ? "broken" : "hands");
+  fs.writeFileSync("scene/hands.md", "notes");
+}
+if (prompt === "library") {
+  emit({type:"item.completed",item:{type:"command_execution",command:"/bin/zsh -lc 'ls ../../three/build'"}});
+  fs.writeFileSync("scene/shotplan.js", "library");
+}
+if (prompt === "protected") {
+  fs.writeFileSync("scene/shotplan.js", "protected edit");
+  fs.writeFileSync("scene/index.html", "changed");
+  fs.writeFileSync("scene/words.js", "changed");
+  fs.writeFileSync("AGENTS.md", "instructions");
+}
 if (prompt === "touch") fs.utimesSync("scene/index.html", 1, 1);
 if (prompt === "replace") {
   fs.rmSync("scene", { recursive: true });
@@ -145,6 +159,10 @@ if (prompt === "outputs") {
 }
 const ctx = prompt.startsWith("ctx ") ? Number(prompt.slice(4)) : 10;
 const scenario = fs.existsSync("scenario") ? fs.readFileSync("scenario", "utf8") : "";
+if (scenario === "fail-notes" && prompt.startsWith("You are a three.js animator")) {
+  fs.writeFileSync("scene/shotplan.js", "new plan");
+  fs.writeFileSync("scene/hands.md", "notes");
+}
 const script = {format:"short", method:"standard", loop:"back", beats:[
   {role:"hook", text:"A clock ticks.", visual:"Clock", facts:["F1"]},
   {role:"payoff", text:"Unrelated sentence.", visual:"Clock again", facts:["F1"]},
@@ -186,7 +204,7 @@ if ("${agent}" === "claude") {
   if (schema?.properties?.topics) text = JSON.stringify({topics:["How does a clock work?"]});
   if (prompt.startsWith("Use the supplied script")) text = prompt.includes("Disputed source") ? "wrong" : "supported";
   if (prompt.includes("Inspect every tile")) {
-    if (scenario === "fail-review" || scenario === "fail-second" && prompt.includes("review/round-2/")) process.exit(3);
+    if (scenario === "fail-notes" || scenario === "fail-review" || scenario === "fail-second" && prompt.includes("review/round-2/")) process.exit(3);
     if (scenario === "changes" || scenario === "fail-second") {
       fs.writeFileSync("scene/lighting.js", "export const light = 2;");
       text = "Fixed the lighting.";
@@ -1047,6 +1065,26 @@ test("scene generation saves the Codex thread and carries direction into fresh r
   assert.equal(spendsOf(id).at(-1)?.what, "chat");
   assert.ok(last().args.includes("workspace-write"));
   assert.ok(!fs.existsSync(last().cwd));
+  const hands = (text: string) =>
+    editScene(
+      id,
+      "http://example.invalid",
+      { text, t: 0, images: [] },
+      run,
+      () => {},
+      () => {},
+      (_, answer, version) => {
+        reply = answer;
+        assert.equal(!!version, text === "hands");
+      },
+    );
+  await hands("hands");
+  assert.match(reply, /\nSkipped changes to scene\/hands\.md\.$/);
+  assert.ok(!fs.existsSync(path.join(cwd, "scene/hands.md")));
+  sceneErrors.push(...Array(4).fill("bad hands"));
+  await assert.rejects(hands("hands broken"), /still fails after 3 fixes/);
+  assert.match(reply, /^Failed: .*still fails/);
+
   const { suggestBrief } = await import("../src/lib/script/brief");
   directed = false;
   for (const agent of ["codex", "claude"] as const) {
@@ -1162,6 +1200,18 @@ test("clean reviews stop after one call, changes use the round limit, and retrie
   assert.equal(measurements.length, 17);
   assert.equal(new Set(measurements).size, 17);
 
+  await run("fail-notes", ["build"]);
+  const logs: string[] = [];
+  fs.writeFileSync(path.join(cwd, "scenario"), "clean");
+  const start = calls().length;
+  await generateScene(project, "http://example.invalid", (line) => logs.push(line));
+  assert.equal(calls().length, start + 1);
+  assert.deepEqual(
+    logs.filter((line) => line.includes("Skipped changes")),
+    ["Skipped changes to scene/hands.md."],
+  );
+  assert.ok(!fs.existsSync(path.join(cwd, "scene/hands.md")));
+
   await t.test("one round caps fresh and resumed reviews unless the build overrides it", async () => {
     assert.equal((await put({ reviewRounds: 1 })).status, 200);
     await run("changes", ["build", "review"]);
@@ -1242,7 +1292,27 @@ test("staged Codex edits and in-place Claude edits protect the project and share
   await assert.rejects(run("mixed"), /jail violation.*payload.txt.*denied file read/);
   assert.equal(read("scene/index.html"), "original");
   assert.ok(!fs.existsSync(file("scene/payload.txt")) && !fs.existsSync(last().cwd));
-  assert.equal(read("scene/shotplan.js"), "green");
+  assert.equal(read("scene/shotplan.js"), "blue", "a denied read rejects even the allowed edit");
+  await run("library");
+  assert.equal(read("scene/shotplan.js"), "library");
+  for (const agent of ["claude", "codex"] as const) {
+    logs.length = 0;
+    await run("notes", agent);
+    assert.equal(read("scene/shotplan.js"), "hands");
+    assert.ok(!fs.existsSync(file("scene/hands.md")));
+    assert.deepEqual(
+      logs.filter((line) => line.includes("Skipped changes")),
+      ["Skipped changes to scene/hands.md."],
+    );
+    await run("protected", agent);
+    assert.equal(read("scene/shotplan.js"), "protected edit");
+    assert.equal(read("scene/index.html"), "original");
+    assert.equal(read("scene/words.js"), "original");
+    assert.ok(!fs.existsSync(file("AGENTS.md")));
+    assert.ok(
+      logs.some((line) => ["scene/index.html", "scene/words.js", "AGENTS.md"].every((name) => line.includes(name))),
+    );
+  }
   await run("remove");
   assert.ok(!fs.existsSync(file("scene/shotplan.js")));
   const count = calls().length;
@@ -1258,6 +1328,30 @@ test("staged Codex edits and in-place Claude edits protect the project and share
     /rejected an image/,
   );
   assert.equal(calls().length, count);
+});
+
+test("a change in tracked private names still rejects the edit", async (t) => {
+  const { verifyCodexRun } = await import("../src/lib/agents/jail");
+  const root = path.join(fs.realpathSync(tmp), "tracked-test"),
+    project = path.join(root, "projects/video");
+  fs.mkdirSync(project, { recursive: true });
+  fs.mkdirSync(path.join(root, ".git"));
+  t.after(() => fs.rmSync(path.join(bin, "git")));
+  fs.writeFileSync(
+    path.join(bin, "git"),
+    `#!${process.execPath}
+if (process.argv.at(-1) === "data/" && require("node:fs").existsSync(".git/tracked")) console.log("data/private");
+`,
+    { mode: 0o700 },
+  );
+  await assert.rejects(
+    verifyCodexRun(root, project, [], undefined, async (_, workspace) => {
+      fs.writeFileSync(path.join(workspace.cwd, "scene/main.js"), "edited");
+      fs.writeFileSync(path.join(root, ".git/tracked"), "");
+    }),
+    /tracked private file names/,
+  );
+  assert.ok(!fs.existsSync(path.join(project, "scene/main.js")));
 });
 
 test("a failed staged turn restores direct changes in the original app and cleans up", async () => {
@@ -1292,7 +1386,14 @@ fs.appendFileSync(process.env.TRACE, JSON.stringify({agent:"agy", args, prompt, 
 const tool = parameters => console.log(JSON.stringify({event:"step_update",step_update:{step_type:"tool",state:"ACTIVE",tool_name:"read_file",tool_info:{parameters,output:"settings.local.json"}}}));
 if (prompt.endsWith("allowed")) { tool({path:"scene/shotplan.js"}); fs.writeFileSync("scene/shotplan.js", "gemini"); }
 if (prompt.endsWith("runtime")) fs.writeFileSync("scene/index.html", "changed");
-if (prompt.endsWith("private")) tool({path:"../../settings.local.json"});
+if (prompt.endsWith("notes")) {
+  fs.writeFileSync("scene/shotplan.js", "hands");
+  fs.writeFileSync("scene/hands.md", "notes");
+}
+if (prompt.endsWith("private")) {
+  fs.writeFileSync("scene/shotplan.js", "rejected");
+  tool({path:"../../settings.local.json"});
+}
 if (prompt.endsWith("denied")) { console.log(JSON.stringify({event:"result",result:{status:"SUCCESS",response:"",denied_actions:[{action:"write_file"}]}})); process.exit(0); }
 const bad = prompt.endsWith("fail");
 console.log(JSON.stringify({event:"result",result:{conversation_id:"g1",status:bad?"ERROR":"SUCCESS",response:bad?"":"Edited [env.js](file:///tmp/stage/scene/env.js#L1)",error:bad?"Quota reached":undefined,
@@ -1330,7 +1431,10 @@ process.exit(bad ? 3 : 0);
   assert.ok(!last().cwd.startsWith(ROOT));
   await assert.rejects(edit("runtime"), /jail violation.*index.html/);
   assert.equal(fs.readFileSync(scene("index.html"), "utf8"), "original");
+  await edit("notes");
+  assert.ok(!fs.existsSync(scene("hands.md")));
   await assert.rejects(edit("private"), /denied file read/);
+  assert.equal(fs.readFileSync(scene("shotplan.js"), "utf8"), "hands");
   await assert.rejects(edit("fail"), /Quota reached/);
   await assert.rejects(edit("denied"), /does not allow: write_file/);
   const { checkConnection } = await import("../src/lib/agents/connection");
@@ -1349,12 +1453,21 @@ test("the audit recognizes denied paths without treating command output as a rea
     "../../.env.test",
     "../../data/app.db",
     "../neighbor/scene/index.html",
+    "../../three/.env",
     "/app/projects/elsewhere/text",
     "..\\..\\settings.local.json",
   ]) {
     assert.ok(deniedRead(event("cat " + name), id), name);
   }
-  for (const name of ["scene/env.js", "../../kit/stage.js", "../../styles/example/example.js", cwd + "/scene/words.js"])
+  for (const name of [
+    "scene/env.js",
+    "../../three/build",
+    "../../jsm/a.js",
+    "../../geo/world.json",
+    "../../kit/stage.js",
+    "../../styles/example/example.js",
+    cwd + "/scene/words.js",
+  ])
     assert.ok(!deniedRead(event("cat " + name, "Example: settings.local.json"), id), name);
 });
 

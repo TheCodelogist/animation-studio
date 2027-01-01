@@ -23,7 +23,7 @@ The app is made for one person on one computer. It only answers at `127.0.0.1` a
 An agent that writes code should have limits. These are the ones in the app:
 
 - While they build or change a scene, Codex and Antigravity work in a temporary copy of that one video. Claude works in the folder of the video with its own tool permissions.
-- The app only accepts changes to the scene files, the narration and the edit request. It reverts everything else and marks the job as failed.
+- The app only accepts changes to the scene files, the narration and the edit request. It reverts everything else and tells you what it skipped. Unsafe changes or a failed restore still stop the job.
 - The scene runs in a sandboxed frame and cannot reach the app.
 
 ::: warning The limit of these checks

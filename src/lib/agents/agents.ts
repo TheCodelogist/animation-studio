@@ -655,7 +655,12 @@ async function gemini(o: CodexOpts, settings: Settings, audit?: Audit): Promise<
   }
 }
 
-type AgentCall = Omit<ClaudeOpts, "role" | "sessionId"> & { what: string; agent?: Agent; styleFolder?: string };
+type AgentCall = Omit<ClaudeOpts, "role" | "sessionId"> & {
+  what: string;
+  agent?: Agent;
+  styleFolder?: string;
+  skipped?: Set<string>;
+};
 
 /** T: the shape o.schema asks for. The CLIs check their answer against the schema; null when there was none. */
 export async function agentCall<T = unknown>(role: "script" | "animation", o: AgentCall) {
@@ -686,7 +691,7 @@ export async function agentCall<T = unknown>(role: "script" | "animation", o: Ag
         o.log,
         (observe, workspace) =>
           invoke((line) => logs.push(line), { observe, workspace, log: o.log, spend: (write) => spends.push(write) }),
-        { agent, style: o.styleFolder },
+        { agent, style: o.styleFolder, skipped: o.skipped },
       );
       for (const line of logs) o.log?.(line);
       return result;

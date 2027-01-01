@@ -4,7 +4,7 @@ import path from "node:path";
 
 // A project file cannot grant permission to skip a build. Lose the checkpoint
 // on process restart, successful delivery, or any change to inputs or outputs.
-type Checkpoint = { key: string; round: number; changed: string[] };
+type Checkpoint = { key: string; round: number; changed: string[]; skipped: string[] };
 const pending = new Map<string, Checkpoint>();
 
 export function sceneFiles(project: string) {
@@ -72,14 +72,17 @@ export function sceneRetry(project: string, brief: string, examples: string, sty
   };
   const saved = pending.get(project);
   pending.delete(project);
+  const resume = saved && saved.key === key() ? saved : undefined;
+  const skipped = new Set(resume?.skipped);
   return {
-    resume: saved && saved.key === key() ? saved : undefined,
+    resume,
+    skipped,
     remember(round: number, changed: string[]) {
       const current = key();
       pending.delete(project);
       if (!current) return;
       if (pending.size >= 64) pending.delete(pending.keys().next().value);
-      pending.set(project, { key: current, round, changed });
+      pending.set(project, { key: current, round, changed, skipped: [...skipped] });
     },
     clear() {
       pending.delete(project);

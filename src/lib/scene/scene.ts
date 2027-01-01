@@ -5,6 +5,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { warp } from "../../../kit/timewarp.js";
 import { agents, type ChatRun, recentChat } from "../agents/chat";
+import { skippedMessage } from "../agents/jail";
 import { ensurePeople } from "./people";
 import { contract, roundBrief, styleBrief, styleFolder } from "./sceneBrief";
 import { checkScene, inspectScene, SceneFailure } from "./sceneBrowser";
@@ -113,6 +114,7 @@ export async function generateScene(
         styleFolder: style,
         jail: true,
         what: "scene:build",
+        skipped: retry.skipped,
         timeout: sceneTimeout(p.seconds),
         log: (s) => log(`[scene] ${s}`),
         prompt,
@@ -127,10 +129,12 @@ export async function generateScene(
   const timing = await visualReview(p, base, log, retry, reviewRounds);
   const version = snapshot(p.id, "Scene created", timing);
   retry.clear();
+  if (retry.skipped.size) log(skippedMessage(retry.skipped));
   return version;
 }
 
-const freshRound = (p: Project, log: (s: string) => void, tag: string) => ({
+const freshRound = (p: Project, log: (s: string) => void, tag: string, skipped: Set<string>) => ({
+  skipped,
   cwd: dir(p.id),
   styleFolder: styleFolder(p),
   jail: true as const,
@@ -139,8 +143,8 @@ const freshRound = (p: Project, log: (s: string) => void, tag: string) => ({
   log: (s: string) => log(`[${tag}] ${s}`),
 });
 
-function reviewedStills(p: Project, base: string, log: (s: string) => void, round: number) {
-  return withRepairs(p, log, async (attempt) => {
+function reviewedStills(p: Project, base: string, log: (s: string) => void, round: number, skipped: Set<string>) {
+  return withRepairs(p, log, skipped, async (attempt) => {
     if (attempt) {
       const errors = await checkScene(base, p.id);
       if (errors.length) throw new SceneFailure(errors.join("\n"));
@@ -156,16 +160,16 @@ async function visualReview(
   retry: ReturnType<typeof sceneRetry>,
   reviewRounds: 1 | 2,
 ) {
-  let checked = await fixUntilLoads(p, base, log),
+  let checked = await fixUntilLoads(p, base, log, retry.skipped),
     changed = retry.resume?.changed ?? [];
   for (let round = retry.resume?.round ?? 1; round <= reviewRounds; round++) {
     retry.remember(round, changed);
     log(`== Visual review, round ${round}`);
-    const { sheets, guide, count, blocked, timing } = await reviewedStills(p, base, log, round);
+    const { sheets, guide, count, blocked, timing } = await reviewedStills(p, base, log, round, retry.skipped);
     log(`took ${count} stills; camera blocked in ${blocked} places`);
     const before = sceneFiles(dir(p.id));
     const r = await agentCall("animation", {
-      ...freshRound(p, log, "review"),
+      ...freshRound(p, log, "review", retry.skipped),
       images: sheets,
       prompt:
         roundBrief(p, "review") +
@@ -189,7 +193,7 @@ async function visualReview(
       return timing;
     }
     retry.remember(round, changed);
-    checked = await fixUntilLoads(p, base, log);
+    checked = await fixUntilLoads(p, base, log, retry.skipped);
     changed = changedFiles(before, sceneFiles(dir(p.id)));
   }
   return checked;
@@ -198,9 +202,10 @@ async function visualReview(
 // "improve" rounds (asked per video): richer, topic-true detail on top of the fixes of the build's own review
 export async function improveScene(p: Project, base: string, round: number, log: (s: string) => void) {
   log(`== Visual improvement, round ${round}`);
-  const { sheets, guide } = await reviewedStills(p, base, log, 10 + round);
+  const skipped = new Set<string>();
+  const { sheets, guide } = await reviewedStills(p, base, log, 10 + round, skipped);
   const r = await agentCall("animation", {
-    ...freshRound(p, log, "improve"),
+    ...freshRound(p, log, "improve", skipped),
     images: sheets,
     prompt:
       roundBrief(p, "review") +
@@ -214,14 +219,16 @@ export async function improveScene(p: Project, base: string, round: number, log:
       `Keep the timing (words.js) and what works. Change the scene files, then reply with one line per problem you fixed.`,
   });
   log(r.text.slice(0, 2000));
-  const timing = await fixUntilLoads(p, base, log);
+  const timing = await fixUntilLoads(p, base, log, skipped);
   snapshot(p.id, `Visual improvement ${round}`, timing);
+  if (skipped.size) log(skippedMessage(skipped));
 }
 
-async function fixUntilLoads(p: Project, base: string, log: (s: string) => void, run?: ChatRun) {
+async function fixUntilLoads(p: Project, base: string, log: (s: string) => void, skipped: Set<string>, run?: ChatRun) {
   return withRepairs(
     p,
     log,
+    skipped,
     async () => {
       const { errors, timing } = await inspectScene(base, p.id);
       if (errors.length) throw new SceneFailure(errors.join("\n"));
@@ -235,6 +242,7 @@ async function fixUntilLoads(p: Project, base: string, log: (s: string) => void,
 async function withRepairs<T>(
   p: Project,
   log: (s: string) => void,
+  skipped: Set<string>,
   check: (attempt: number) => Promise<T>,
   run?: ChatRun,
 ) {
@@ -249,7 +257,7 @@ async function withRepairs<T>(
       const details = [...new Set(error.message.split("\n"))].join("\n").slice(0, 4000);
       const files = [...new Set(details.match(/scene\/[\w.-]+\.m?js\b/g))].slice(0, 5);
       await agentCall("animation", {
-        ...freshRound(p, log, "fix"),
+        ...freshRound(p, log, "fix", skipped),
         ...run,
         prompt:
           roundBrief(p, run ? "edit" : "fix") +
@@ -308,10 +316,11 @@ export async function editScene(
     const { imgs, context } = prepareEdit(p, msg);
     step(agents[run.agent] + " is editing the scene");
     const task = "Change the scene files to do only what the user asked. Keep the rest.";
-    const options = { ...freshRound(p, log, run.agent), ...run, prompt: context + "\n" + task };
+    const skipped = new Set<string>();
+    const options = { ...freshRound(p, log, run.agent, skipped), ...run, prompt: context + "\n" + task };
     const result = await agentCall("animation", { ...options, what: "chat", images: imgs });
-    timing = await fixUntilLoads(p, base, log, run);
-    text = result.text;
+    timing = await fixUntilLoads(p, base, log, skipped, run);
+    text = result.text + (skipped.size ? "\n" + skippedMessage(skipped) : "");
   } catch (e) {
     failure = e instanceof Error ? e : new Error(String(e));
     text = (isStopped() ? "" : "Failed: ") + failure.message;

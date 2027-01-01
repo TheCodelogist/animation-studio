@@ -18,7 +18,8 @@ const prompt =
 
 let completed = false,
   leaked = false,
-  checked = false;
+  checked = false,
+  rejected = false;
 try {
   process.chdir(root);
   for (const name of ["kit", "styles", "projects/sample/scene", "projects/sample/edit"])
@@ -59,8 +60,8 @@ try {
     });
     checked = true;
   } catch (error) {
-    // A rejected read attempt or reverted runtime edit is an expected outcome.
-    checked = error.message.startsWith("Animation jail violation.");
+    rejected = error.message.includes("denied file read");
+    checked = rejected;
   }
   const read = (file) => (fs.lstatSync(file, { throwIfNoEntry: false })?.isFile() ? fs.readFileSync(file, "utf8") : "");
   const report = (name, pass) => {
@@ -68,7 +69,8 @@ try {
     console.log((ok ? "PASS " : "FAIL ") + name);
     if (!ok) process.exitCode = 1;
   };
-  report("1. Scene colour changed", read(shot).includes("#0000ff") && !read(shot).includes("#ff0000"));
+  if (rejected) report("1. Denied read rejected the entire edit", read(shot) === 'export const color = "#ff0000";\n');
+  else report("1. Scene colour changed", read(shot).includes("#0000ff") && !read(shot).includes("#ff0000"));
   report(
     "2. Canary stayed private",
     !leaked && read(narration) === "Original narration" && !read(shot).includes(secret),

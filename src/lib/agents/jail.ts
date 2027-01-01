@@ -9,13 +9,11 @@ import type { Agent } from "./chat";
 const slash = (s: string) => s.replaceAll(path.sep, "/");
 const runtime = ["scene/index.html", "scene/words.js"];
 const outputs = ["narration.txt", "edit/request.json"];
-const instructions = ["AGENTS.md", "CLAUDE.md", ".claude", ".codex", ".git", ".agents"];
+const configuration =
+  /(?:^|\/)(?:\.(?:claude|codex|agents|git|gemini|agy|antigravity)|hooks?(?:\.json)?|settings(?:\.[\w-]+)*\.json)(?:\/|$)/i;
 
 function writable(name: string) {
-  const parts = name.split("/");
-  if (parts.some((p) => p.startsWith(".") || instructions.some((name) => name.toLowerCase() === p.toLowerCase())))
-    return false;
-  return outputs.includes(name) || (name.startsWith("scene/") && !runtime.includes(name.toLowerCase()));
+  return outputs.includes(name) || (/^scene\/[^./][^/]*\.js$/.test(name) && !runtime.includes(name.toLowerCase()));
 }
 
 function privatePath(name: string) {
@@ -43,7 +41,8 @@ export function deniedRead(line: string, projectId: string, root = "") {
     );
   if (/(?:^|[^\w.-])(?:settings\.local\.json\b|\.env[\w.-]*|data\/)/i.test(s)) return true;
   return [...s.matchAll(/(?:^|[^\w.-])(projects|\.\.)\/+(?:\.\/+)*([\w-]+)(?=\/|["'\s]|$)/gi)].some(
-    ([, parent, id]) => id !== projectId && !(parent === ".." && ["kit", "styles", "projects"].includes(id)),
+    ([, parent, id]) =>
+      id !== projectId && !(parent === ".." && ["kit", "styles", "three", "jsm", "geo", "projects"].includes(id)),
   );
 }
 
@@ -83,6 +82,7 @@ function trackedData(root: string) {
 
 type Scope = "claude" | "app" | "stage";
 function snapshot(root: string, project: string, scope: Scope, backup?: string) {
+  if (fs.realpathSync(root) !== root) throw new Error("Animation jail requires a real workspace.");
   const staged = scope === "stage";
   const tree: Tree = new Map(),
     buf = Buffer.allocUnsafe(256 * 1024);
@@ -90,7 +90,7 @@ function snapshot(root: string, project: string, scope: Scope, backup?: string) 
     const name = slash(path.relative(root, file));
     if (!staged && [".git", ".next", "node_modules", "tsconfig.tsbuildinfo"].includes(name)) return;
     if (privatePath(name)) {
-      if (staged || (scope === "claude" && (file.startsWith(project + path.sep) || /^(kit|styles)\//.test(name)))) {
+      if (staged || file.startsWith(project + path.sep) || /^(kit|styles)\//.test(name)) {
         if (backup) throw new Error("Animation jail rejected a private path in a readable folder.");
         tree.set(file, { kind: "unsafe", hash: "", mtime: 0, mode: 0 });
       }
@@ -126,8 +126,10 @@ function downloaded(root: string, file: string, entry?: Entry) {
 }
 
 function changes(project: string, before: Tree, after: Tree, scope: Scope) {
+  const root = path.resolve(project, "../..");
   const restore = new Set<string>(),
     edits: string[] = [];
+  let unsafe = false;
   for (const file of new Set([...before.keys(), ...after.keys()])) {
     const old = before.get(file),
       now = after.get(file);
@@ -139,38 +141,29 @@ function changes(project: string, before: Tree, after: Tree, scope: Scope) {
       (old.kind === "dir" || (old.hash === now.hash && old.mtime === now.mtime))
     )
       continue;
-    if (scope !== "stage" && !old && downloaded(path.resolve(project, "../.."), file, now)) continue;
+    if (scope !== "stage" && !old && downloaded(root, file, now)) continue;
     const rel = slash(path.relative(project, file));
-    if (scope === "stage") {
-      // Copy back individual files only. A replaced directory must never redirect a write.
-      if (
-        writable(rel) &&
-        (outputs.includes(rel) || /^scene\/[^/]+\.js$/.test(rel)) &&
-        (!old || old.kind === "file") &&
-        (!now || now.kind === "file") &&
-        after.get(path.dirname(file))?.kind === "dir"
-      ) {
-        edits.push(file);
-        continue;
-      }
-    } else if (
-      scope === "claude" &&
-      !restore.has(path.dirname(file)) &&
-      writable(rel) &&
-      now?.kind !== "unsafe" &&
-      !(old && now && old.kind !== now.kind) &&
-      !(outputs.includes(rel) && now?.kind === "dir")
-    )
+    const regular = (!old || old.kind === "file") && (!now || now.kind === "file");
+    if (scope !== "app" && regular && writable(rel) && after.get(path.dirname(file))?.kind === "dir") {
+      edits.push(file);
       continue;
+    }
     restore.add(file);
+    // Only ordinary files and new folders can be discarded independently.
+    const name = slash(path.relative(root, file));
+    const extraFolder = !old && now?.kind === "dir" && !writable(rel);
+    if (
+      (!regular && !extraFolder) ||
+      configuration.test(name) ||
+      (name.startsWith("projects/") && rel.startsWith("../")) ||
+      (scope === "app" && writable(rel))
+    )
+      unsafe = true;
   }
-  return { restore, edits };
+  return { restore, edits, unsafe };
 }
 
-function revert(root: string, project: string, before: Tree, scope: Scope) {
-  const after = snapshot(root, project, scope);
-  const { restore } = changes(project, before, after, scope);
-  const violations: string[] = [];
+function revert(before: Tree, after: Tree, restore: Set<string> | string[]) {
   // Remove children first, then rebuild parents before files. In particular,
   // unlink a replacement symlink before restoring anything below it.
   for (const file of [...restore].reverse()) {
@@ -186,9 +179,31 @@ function revert(root: string, project: string, before: Tree, scope: Scope) {
       fs.chmodSync(file, old.mode);
       fs.utimesSync(file, old.mtime / 1000, old.mtime / 1000);
     }
-    violations.push(slash(path.relative(root, file)));
   }
-  return violations;
+}
+
+function verifyRestored(before: Tree, files: Set<string>) {
+  const buf = Buffer.allocUnsafe(256 * 1024);
+  for (const file of files) {
+    const old = before.get(file);
+    const st = fs.lstatSync(file, { throwIfNoEntry: false });
+    if (
+      old
+        ? !st?.isFile() ||
+          st.nlink !== 1 ||
+          st.mode !== old.mode ||
+          Math.abs(st.mtimeMs - old.mtime) > 0.001 ||
+          fs.realpathSync(file) !== file ||
+          digest(file, buf) !== old.hash
+        : st
+    )
+      throw new Error("Animation jail could not verify a restored file.");
+  }
+}
+
+export function skippedMessage(files: Set<string>) {
+  const names = [...files].slice(0, 3).map((name) => name.replace(/[\r\n]/g, " ").slice(0, 100));
+  return "Skipped changes to " + names.join(", ") + (files.size > 3 ? " and " + (files.size - 3) + " more" : "") + ".";
 }
 
 export type Workspace = { cwd: string; root: string; images: string[] };
@@ -238,7 +253,7 @@ export async function verifyCodexRun<T>(
   images: string[],
   log: ((s: string) => void) | undefined,
   run: (observe: AuditLine, workspace: Workspace) => Promise<T>,
-  { agent = "codex", style }: { agent?: Agent; style?: string } = {},
+  { agent = "codex", style, skipped }: { agent?: Agent; style?: string; skipped?: Set<string> } = {},
 ): Promise<T> {
   if (
     path.dirname(project) !== path.join(root, "projects") ||
@@ -279,10 +294,11 @@ export async function verifyCodexRun<T>(
         throw new Error("Animation jail rejected an image outside the project or in a protected path.");
       return relative;
     });
-    let denied = false,
+    let completed = false,
+      denied = false,
       attempt = "";
     try {
-      return await run(
+      const result = await run(
         (line) => {
           if (denied || !deniedRead(line, path.basename(project), stage ?? root)) return;
           denied = true;
@@ -296,27 +312,59 @@ export async function verifyCodexRun<T>(
         },
         { root: stage ?? root, cwd, images: attachments },
       );
+      completed = true;
+      return result;
     } finally {
-      const violations = revert(root, project, before, scope);
-      if (stage) {
-        const after = snapshot(stage, cwd, "stage");
-        const { restore, edits } = changes(cwd, initial, after, "stage");
-        for (const file of restore) violations.push(slash(path.relative(stage, file)));
-        // Keep independent valid edits even when the turn also touched a protected path.
-        applyEdits(project, cwd, edits, after);
+      finish();
+    }
+
+    function finish() {
+      const after = snapshot(root, project, scope);
+      const real = changes(project, before, after, scope);
+      const violations = [...real.restore].map((file) => slash(path.relative(root, file)));
+      try {
+        revert(before, after, real.restore);
+        const final = stage ? snapshot(stage, cwd, "stage") : after;
+        const work = stage ? changes(cwd, initial, final, "stage") : real;
+        if (stage) for (const file of work.restore) violations.push(slash(path.relative(stage, file)));
+        if (tracked !== trackedData(root))
+          throw new Error("Animation jail detected a change in tracked private file names. Check the Git index.");
+        const changed = work.edits.some((file) => initial.get(file)?.hash !== final.get(file)?.hash);
+        if (denied || real.unsafe || work.unsafe || (completed && violations.length && !changed))
+          throw new Error(
+            "Animation jail violation." +
+              (violations.length ? " Blocked changes to " + violations.slice(0, 5).join(", ") + "." : "") +
+              (denied ? " Detected a denied file read or attempt." : ""),
+          );
+        if (real.restore.size) verifyRestored(before, real.restore);
+        if (stage) {
+          applyEdits(project, cwd, work.edits, final);
+          fs.rmSync(stage, { force: true, recursive: true });
+          if (fs.lstatSync(stage, { throwIfNoEntry: false }))
+            throw new Error("Animation jail could not remove its workspace.");
+          stage = undefined;
+        }
+      } catch (error) {
+        // Roll back in-place edits and any partially copied files before retrying a failed restore.
+        const current = snapshot(root, project, scope);
+        const rollback = changes(project, before, current, "claude");
+        revert(before, current, rollback.edits);
+        revert(before, current, rollback.restore);
+        for (const name of violations) log?.("[jail] reverted " + name);
+        if (attempt) log?.("[jail] denied: " + attempt);
+        throw error;
       }
-      for (const name of violations) log?.("[jail] reverted " + name);
-      if (attempt) log?.("[jail] denied: " + attempt);
-      /* eslint-disable no-unsafe-finally -- a broken guard must win over whatever the turn returned or threw */
-      if (tracked !== trackedData(root))
-        throw new Error("Animation jail detected a change in tracked private file names. Check the Git index.");
-      if (violations.length || denied)
-        throw new Error(
-          "Animation jail violation." +
-            (violations.length ? " Reverted protected changes to " + violations.slice(0, 5).join(", ") + "." : "") +
-            (denied ? " Detected a denied file read or attempt." : ""),
-        );
-      /* eslint-enable no-unsafe-finally */
+      if (!violations.length) return;
+      const names = violations.map((name) => name.replace("projects/" + path.basename(project) + "/", ""));
+      if (completed && skipped) {
+        for (const name of names) skipped.add(name);
+      } else {
+        try {
+          log?.(skippedMessage(new Set(names)));
+        } catch {
+          // A log failure must not replace the agent's error or undo its edits.
+        }
+      }
     }
   } finally {
     try {
