@@ -60,7 +60,7 @@ export async function gate(cwd: string, seconds: number, words = false) {
   // A Python exception also exits with code 1, but it is not a review of the script.
   if (out.includes("FileNotFoundError") && out.includes("english_10k.txt"))
     throw new Error(
-      "The script gate needs its English word list (story/data/english_10k.txt). Copy it back from the original app folder.",
+      "The script gate needs its English word list (story/data/english_10k.txt). Restore it from a fresh download of the app.",
     );
   const verdict = out.match(/^GATE (OPEN|CLOSED)\b/m)?.[1];
   if (!verdict || (verdict === "OPEN" && code !== 0) || (verdict === "CLOSED" && !/^FAIL\s*\|/m.test(out)))

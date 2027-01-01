@@ -1,6 +1,6 @@
 import { after, test } from "node:test";
 import assert from "node:assert/strict";
-import { mkdtempSync, realpathSync, rmSync, symlinkSync } from "node:fs";
+import { mkdirSync, mkdtempSync, realpathSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { assistantLabel, chatDefaults, chatRun, isAgent, recentChat } from "../src/lib/agents/chat";
@@ -26,9 +26,18 @@ after(() => {
 const { codexEffortFor, PROJECTS } = await import("../src/lib/core/server");
 const { claudeArgs, codexArgs, codexEvent, rule } = await import("../src/lib/agents/agents");
 assert.equal(PROJECTS, join(tmp, "projects"));
-const { pairs, METHODS, METHOD_DESCRIPTIONS } = await import("../src/lib/script/story");
+const { gate, pairs, METHODS, METHOD_DESCRIPTIONS } = await import("../src/lib/script/story");
 const { wordsFromAlignment, chunks, fitToOld, spliceInto, warpMap, tightenPauses, setPace, withRedone } =
   await import("../src/lib/sound/voice");
+
+test("the real script gate returns a verdict using the bundled English word list", async () => {
+  const cwd = mkdtempSync(join(tmp, "gate-"));
+  mkdirSync(join(cwd, "story_panel"));
+  const script = { format: "short", beats: [{ role: "hook", text: "Why is the sky blue?" }] };
+  writeFileSync(join(cwd, "story_panel", "script.json"), JSON.stringify(script));
+  writeFileSync(join(cwd, "FACTS.md"), "");
+  assert.match((await gate(cwd, 30)).out, /^GATE (OPEN|CLOSED)\b/m);
+});
 
 test("each story method has a plain-English description in the picker", () => {
   assert.deepEqual(Object.keys(METHOD_DESCRIPTIONS).sort(), METHODS.map((m) => m.id).sort());

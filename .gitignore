@@ -15,7 +15,7 @@ next-env.d.ts
 tsconfig.tsbuildinfo
 
 # the app database (settings, costs), the logo and the copies of saved styles: private data
-data/
+/data/
 
 # local settings
 .env*.local
