@@ -45,7 +45,17 @@ Your projects stay on your disk and there is no account to create. The app sends
 
 ## Install
 
-You need macOS, Windows 10/11 or Linux. Install the following once; the start file takes care of the rest.
+If you already use Claude Code, Codex or Antigravity, open it in an empty folder and paste this:
+
+```text
+Install this app for me and open it: https://github.com/TheCodelogist/animation-studio
+```
+
+Your agent may ask for permission. This was tested with Codex on a Mac that already had Node.js and Python.
+
+Next time, double-click the start file. On Linux, run `bash StartOnLinux.sh`.
+
+**To install it yourself**, follow the steps below. You need macOS, Windows 10/11 or Linux.
 
 ### 1. Node.js and Python 3
 
@@ -85,11 +95,11 @@ git clone https://github.com/TheCodelogist/animation-studio.git
 | Windows | Double-click `StartOnWindows.bat`        |
 | Linux   | Run `bash StartOnLinux.sh` in a terminal |
 
-The first start downloads the packages, ffmpeg and a browser for rendering, which takes a few minutes. After that the app opens at http://127.0.0.1:4800. Leave the window open while you work and close it when you are done.
+The first start downloads the packages, ffmpeg and a browser for rendering. Then the app opens at http://127.0.0.1:4800. Leave the window open while you work and close it when you are done.
 
 To see a result right away, open **Samples**, pick one and press **Render**.
 
-For your own videos, choose your agent under **Settings → AI agents**. Claude Code is selected at first. If you want a narrator, add your ElevenLabs API key in **Settings** too.
+For your own videos, choose your agent under **Settings → AI agents**. Claude Code is selected at first. If you want a narrator, add your [ElevenLabs API key](website/guide/sound.md#the-narrator) in **Settings** too.
 
 ### If it does not start
 

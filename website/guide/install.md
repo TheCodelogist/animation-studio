@@ -1,6 +1,16 @@
 # Install
 
-You need a computer with macOS, Windows 10/11 or Linux. The whole thing takes about ten minutes, and most of that is downloading.
+If you already use Claude Code, Codex or Antigravity, open it in an empty folder and paste this:
+
+```text
+Install this app for me and open it: https://github.com/TheCodelogist/animation-studio
+```
+
+Your agent may ask for permission. This was tested with Codex on a Mac that already had Node.js and Python.
+
+Next time, double-click the start file. On Linux, run `bash StartOnLinux.sh`.
+
+**To install it yourself**, follow the steps below. You need macOS, Windows 10/11 or Linux, and about ten minutes, most of it for downloading.
 
 ## 1. Node.js and Python 3
 
@@ -76,7 +86,7 @@ git clone https://github.com/TheCodelogist/animation-studio.git
 | Windows | Double-click `StartOnWindows.bat`        |
 | Linux   | Run `bash StartOnLinux.sh` in a terminal |
 
-The first start downloads the packages, ffmpeg and a browser for rendering. After a few minutes the app opens at `http://127.0.0.1:4800`. Leave the window open while you work, and close it when you are done.
+The first start downloads the packages, ffmpeg and a browser for rendering. Then the app opens at `http://127.0.0.1:4800`. Leave the window open while you work, and close it when you are done.
 
 If macOS or Windows warns you about the file, see [Problems and answers](./help#the-app-does-not-start).
 
@@ -88,7 +98,7 @@ If macOS or Windows warns you about the file, see [Problems and answers](./help#
 
 ![The settings with the agent, its models and the test button](/shots/settings.jpg)
 
-A narrator is optional. If you want one, paste an [ElevenLabs](https://elevenlabs.io/app/developers/api-keys) API key in **Settings** as well.
+A narrator is optional. If you want one, paste an [ElevenLabs API key](/guide/sound#the-narrator) in **Settings** as well.
 
 ## Update
 

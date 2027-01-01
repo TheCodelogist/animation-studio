@@ -17,7 +17,7 @@ The **default agent** writes the scripts and builds the scenes. For each agent y
 
 ## Keys
 
-The ElevenLabs key is stored in `settings.local.json` in the folder of the app. It never appears on the screen again, apart from the last four characters, and it isn't part of the git repository.
+The [ElevenLabs key](/guide/sound#the-narrator) is stored in `settings.local.json` in the folder of the app. It never appears on the screen again, apart from the last four characters, and it isn't part of the git repository.
 
 ## Brand kit
 

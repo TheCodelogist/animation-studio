@@ -42,7 +42,7 @@ If a font is missing, the app uses a free one that looks similar.
 ## The sound
 
 **Nobody speaks.**
-The narrator needs an ElevenLabs key. Add one in **Settings** and press **Make voice again**.
+The narrator needs an [ElevenLabs key](/guide/sound#the-narrator). Add one in **Settings** and press **Make voice again**.
 
 **An effect comes too late.**
 Drag it on the **Effects** lane, or move by single frames with the arrow keys and paste a copy at the red line.

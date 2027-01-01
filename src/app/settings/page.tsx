@@ -312,9 +312,17 @@ function ApiKeys() {
           {s.hasKey && <span className="font-mono text-xs text-muted-foreground">saved ····{s.last4}</span>}
         </div>
         <p className="text-xs text-muted-foreground">
-          The narrator reads your script with your own ElevenLabs account. Without a key, videos have captions and sound
-          effects but no voice. Get a key at elevenlabs.io → Profile → API keys; to publish or earn money with the voice
-          you need a paid plan.
+          For narration,{" "}
+          <a
+            className="text-primary underline"
+            target="_blank"
+            rel="noopener noreferrer"
+            href="https://elevenlabs.io/app/developers/api-keys"
+          >
+            create an ElevenLabs key
+          </a>{" "}
+          with Text to Speech, Voices: Read and Models: Read. Without a key you still get captions and effects. To
+          publish or earn money with the voice you need a paid plan.
         </p>
         <div className="flex gap-2">
           <input

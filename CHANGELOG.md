@@ -7,6 +7,8 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), the
 
 ### Changed
 
+- Settings links to the ElevenLabs API Keys page and lists the permissions needed for narration.
+- The README and install guide show how to ask your agent to install Animation Studio.
 - The agent name now matches the Google Antigravity CLI. Saved settings and videos still work.
 
 ### Fixed

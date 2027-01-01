@@ -19,7 +19,7 @@ Choose **Settings** in the left menu to decide who writes and builds, and where 
 | 9   | **Reference analysis effort**            | Set how closely the animation model studies examples. Higher levels take longer and use more of your plan.                     |
 | 10  | **Automatic scene review rounds**        | Choose **1** to use fewer tokens or **2** for a second pass over the pictures.                                                 |
 | 11  | **Default source for effects and music** | Choose the free offline library, free Openverse recordings or ElevenLabs with credit. You can change this per video.           |
-| 12  | **ElevenLabs** key                       | Paste your API key to enable narration and paid sound options. Without it you still have captions and offline sound.           |
+| 12  | **ElevenLabs** key                       | Paste your [API key](/guide/sound#the-narrator) for narration. Without it you still have captions and offline sound.           |
 | 13  | **Save**                                 | Store the key on this computer. Only its last four characters are shown afterwards.                                            |
 
 Antigravity runs Google’s Gemini models. The agent and sound menus save each choice as you make it. If an agent isn't ready, **How to fix** shows sign-in steps and a link to the **official installation guide**. Use **Check again** after following the instructions or **Close** to go back. [Editor chat](./editor#chat) can override the agent, model and effort for a message.
