@@ -3,7 +3,7 @@
 [![CI](https://github.com/TheCodelogist/animation-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/TheCodelogist/animation-studio/actions/workflows/ci.yml)
 [![License: AGPL-3.0](https://img.shields.io/badge/license-AGPL--3.0-blue.svg)](LICENSE)
 
-Animation Studio turns a topic, or a text you wrote yourself, into a narrated 3D animation. It runs on your own computer and uses the AI agent you already have: Claude Code, Codex or Gemini.
+Animation Studio turns a topic, or a text you wrote yourself, into a narrated 3D animation. It runs on your own computer and uses the AI agent you already have: Claude Code, Codex or Antigravity.
 
 The agent doesn't generate video. It writes a [three.js](https://threejs.org) scene, and the app renders that scene to an MP4. Since the result is code, you can still change any part of it later: move a camera, rewrite one sentence, or ask for a different colour in a single shot.
 
@@ -65,7 +65,7 @@ Paste the command into a terminal (**Terminal** on macOS, **PowerShell** on Wind
 | ------------------------ | -------------------------------------------------------------- | ------------------------------------------------------- | -------- |
 | Claude Code              | `curl -fsSL https://claude.ai/install.sh \| bash`              | `irm https://claude.ai/install.ps1 \| iex`              | `claude` |
 | Codex CLI                | `curl -fsSL https://chatgpt.com/codex/install.sh \| sh`        | `irm https://chatgpt.com/codex/install.ps1 \| iex`      | `codex`  |
-| Antigravity CLI (Gemini) | `curl -fsSL https://antigravity.google/cli/install.sh \| bash` | `irm https://antigravity.google/cli/install.ps1 \| iex` | `agy`    |
+| Google Antigravity CLI   | `curl -fsSL https://antigravity.google/cli/install.sh \| bash` | `irm https://antigravity.google/cli/install.ps1 \| iex` | `agy`    |
 
 On Windows, please use these commands and not `npm install -g`. The app needs the `.exe` that they install.
 

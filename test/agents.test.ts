@@ -1279,7 +1279,7 @@ test("a failed staged turn restores direct changes in the original app and clean
   assert.ok(stage && !fs.existsSync(stage));
 });
 
-test("Gemini runs agy on stdin with denied tools, structured data, usage and the staged jail", async () => {
+test("Antigravity runs agy on stdin with denied tools, structured data, usage and the staged jail", async () => {
   const agy = path.join(bin, "agy");
   fs.writeFileSync(
     agy,
@@ -1337,7 +1337,7 @@ process.exit(bad ? 3 : 0);
   assert.equal((await checkConnection("gemini", true)).status, "Not signed in");
   fs.rmSync(agy);
   assert.equal((await checkConnection("gemini", true)).status, "Not installed");
-  await assert.rejects(edit("allowed"), /Install Google's Antigravity CLI/);
+  await assert.rejects(edit("allowed"), /Could not start Antigravity\. Install the Google Antigravity CLI/);
 });
 
 test("the audit recognizes denied paths without treating command output as a read request", async () => {

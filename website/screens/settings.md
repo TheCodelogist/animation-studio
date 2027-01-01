@@ -9,7 +9,7 @@ Choose **Settings** in the left menu to decide who writes and builds, and where 
 |     | Control                                  | What it does                                                                                                                   |
 | --- | ---------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
 | 1   | **Default agent**                        | Choose who writes scripts and builds scenes.                                                                                   |
-| 2   | Agent tabs                               | Select **Claude Code**, **Codex** or **Gemini** to check that agent and adjust its models. **Default** marks the usual choice. |
+| 2   | Agent tabs                               | Pick **Claude Code**, **Codex** or **Antigravity** to check access and set models. **Default** marks your usual agent.  |
 | 3   | **Check again**                          | Refresh the connection status after installing or signing in.                                                                  |
 | 4   | **Run a tiny test**                      | Send a small request to check the agent works. It uses a little of your plan.                                                  |
 | 5   | **Script model**                         | Choose the model for research, openings and writing. A smaller model can save plan allowance across many calls.                |
@@ -22,7 +22,7 @@ Choose **Settings** in the left menu to decide who writes and builds, and where 
 | 12  | **ElevenLabs** key                       | Paste your API key to enable narration and paid sound options. Without it you still have captions and offline sound.           |
 | 13  | **Save**                                 | Store the key on this computer. Only its last four characters are shown afterwards.                                            |
 
-The agent and sound menus save each choice as you make it. If an agent isn't ready, **How to fix** shows sign-in steps and a link to the **official installation guide**. Use **Check again** after following the instructions or **Close** to go back. [Editor chat](./editor#chat) can override the agent, model and effort for a message.
+Antigravity runs Google’s Gemini models. The agent and sound menus save each choice as you make it. If an agent isn't ready, **How to fix** shows sign-in steps and a link to the **official installation guide**. Use **Check again** after following the instructions or **Close** to go back. [Editor chat](./editor#chat) can override the agent, model and effort for a message.
 
 With a key saved, **Voice model** picks the speech model available to your account. Paste a replacement and press **Save**, or press the bin and choose **Remove** to delete the key.
 

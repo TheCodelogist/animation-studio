@@ -37,7 +37,7 @@ curl -fsSL https://claude.ai/install.sh | bash
 # Codex CLI. Sign in with: codex
 curl -fsSL https://chatgpt.com/codex/install.sh | sh
 
-# Antigravity CLI (Gemini). Sign in with: agy
+# Google Antigravity CLI. Sign in with: agy
 curl -fsSL https://antigravity.google/cli/install.sh | bash
 ```
 
@@ -48,7 +48,7 @@ irm https://claude.ai/install.ps1 | iex
 # Codex CLI. Sign in with: codex
 irm https://chatgpt.com/codex/install.ps1 | iex
 
-# Antigravity CLI (Gemini). Sign in with: agy
+# Google Antigravity CLI. Sign in with: agy
 irm https://antigravity.google/cli/install.ps1 | iex
 ```
 

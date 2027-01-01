@@ -162,7 +162,7 @@ Use the panel on the right to ask for a scene edit. Give a time and a clear chan
 |     | Control            | What it does                                                                                            |
 | --- | ------------------ | ------------------------------------------------------------------------------------------------------- |
 | 1   | Message box        | Describe the change and what should stay as it is.                                                      |
-| 2   | Agent tabs         | Choose **Claude**, **Codex** or **Gemini** for this request. **Default** marks your usual agent.        |
+| 2   | Agent tabs         | Choose **Claude**, **Codex** or **Antigravity**. **Default** marks your usual agent.             |
 | 3   | Model              | Choose which model handles the edit.                                                                    |
 | 4   | Effort             | Set how much reasoning to use or let **Auto** decide.                                                   |
 | 5   | **Upload image**   | Attach a PNG, JPEG or WebP as a reference.                                                              |

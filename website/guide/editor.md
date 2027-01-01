@@ -36,7 +36,7 @@ One wish per message gives the best results. You can add pictures, and you can c
 
 ![A circle on the picture with a note](/shots/mark.jpg)
 
-Some things are easier to show than to describe. Press **Mark for Claude** (or Codex or Gemini) and draw on the picture: a circle, a line, an arrow or just a click. Write what should change and press **OK**. You can collect several marks at different moments and send them all together.
+Some things are easier to show than to describe. Press **Mark for Claude** (or Codex or Antigravity) and draw on the picture: a circle, a line, an arrow or just a click. Write what should change and press **OK**. You can collect several marks at different moments and send them all together.
 
 **Take screenshot** adds the current picture to your message.
 

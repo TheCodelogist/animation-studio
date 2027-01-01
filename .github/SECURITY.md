@@ -8,7 +8,7 @@ Animation Studio is made for one person on one computer. It only answers on `127
 
 ## What an agent may do
 
-While they build or change a scene, Codex and Gemini work in a temporary copy of that one video. Claude works in the video's own folder with its own tool permissions. In both cases the app only accepts changes to the scene files, the narration and the edit request. It reverts anything else and marks the job as failed.
+While they build or change a scene, Codex and Antigravity work in a temporary copy of that one video. Claude works in the video's own folder with its own tool permissions. In both cases the app only accepts changes to the scene files, the narration and the edit request. It reverts anything else and marks the job as failed.
 
 The scene itself runs in a sandboxed frame and cannot reach the app.
 

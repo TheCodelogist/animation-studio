@@ -1,19 +1,17 @@
 "use client";
 
 import { useCallback, useEffect, useRef, useState } from "react";
-import type { Agent } from "@/lib/agents/chat";
+import { agentLabels, type Agent } from "@/lib/agents/chat";
 import type { Connection } from "@/lib/agents/connection";
 
-const clis: Record<Agent, { name: string; command: string; login: string; guide: string }> = {
+const clis: Record<Agent, { command: string; login: string; guide: string }> = {
   claude: {
-    name: "Claude Code",
     command: "claude",
     login: "claude",
     guide: "https://code.claude.com/docs/en/quickstart",
   },
-  codex: { name: "Codex", command: "codex", login: "codex login", guide: "https://developers.openai.com/codex/cli/" },
+  codex: { command: "codex", login: "codex login", guide: "https://developers.openai.com/codex/cli/" },
   gemini: {
-    name: "Gemini",
     command: "agy",
     login: "agy login",
     guide: "https://antigravity.google/docs/getting-started?tab=cli",
@@ -24,7 +22,8 @@ export function AgentConnection({ agent }: { agent: Agent }) {
   const [result, setResult] = useState<Connection>();
   const [busy, setBusy] = useState("");
   const dialog = useRef<HTMLDialogElement>(null);
-  const { name, command, login, guide } = clis[agent];
+  const name = agentLabels[agent];
+  const { command, login, guide } = clis[agent];
   const check = useCallback(
     async (test = false) => {
       setBusy(test ? "Running test…" : "Checking…");
@@ -104,7 +103,7 @@ export function AgentConnection({ agent }: { agent: Agent }) {
           <li>
             {agent === "gemini" ? (
               <>
-                Gemini runs through Google’s Antigravity CLI, the <code>agy</code> command. If it is missing, open
+                Antigravity runs Google’s Gemini models. If the <code>agy</code> command is missing, open
               </>
             ) : (
               <>If {name} is missing, open</>

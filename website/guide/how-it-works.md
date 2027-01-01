@@ -13,11 +13,11 @@ You [approve the script and the look](/screens/create#review-and-look) between s
 
 ## Who does what
 
-|                                                  | Does                                                         | Runs                                                |
-| ------------------------------------------------ | ------------------------------------------------------------ | --------------------------------------------------- |
-| **Animation Studio**                             | The editor, the checks, the sound mix and the render         | On your computer                                    |
-| **Your AI agent** (Claude Code, Codex or Gemini) | Research, script, scenes and changes                         | Its app on your computer, its model at the provider |
-| **ElevenLabs** (optional)                        | The narrator, and music or effects if you choose it for them | At ElevenLabs                                       |
+|                                                              | Does                                                         | Runs                                                |
+| ------------------------------------------------------------ | ------------------------------------------------------------ | --------------------------------------------------- |
+| **Animation Studio**                                         | The editor, the checks, the sound mix and the render         | On your computer                                    |
+| **Your AI agent** (Claude Code, Codex or Antigravity) | Research, script, scenes and changes                         | Its app on your computer, its model at the provider |
+| **ElevenLabs** (optional)                                    | The narrator, and music or effects if you choose it for them | At ElevenLabs                                       |
 
 The app has no AI of its own and no server. It uses the agent you have signed in to, with the plan you already pay for.
 

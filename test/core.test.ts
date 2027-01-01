@@ -405,6 +405,15 @@ test("sentencesOf: a decimal point does not end a sentence", () => {
   ]);
 });
 
+test("editor chat shows Antigravity for the saved gemini agent", () => {
+  const defaults = chatDefaults({ defaultAgent: "gemini" });
+  assert.equal(defaults.defaultAgent, "gemini");
+  assert.equal(
+    assistantLabel({ role: "assistant", agent: defaults.defaultAgent, model: "gemini-4-neon", text: "" }),
+    "Antigravity · Gemini 4 Neon",
+  );
+});
+
 test("editor chat validates agents, model IDs and efforts, even for inactive agents", () => {
   assert.deepEqual(["claude", "codex", "both", "Claude", "constructor", null, undefined, []].map(isAgent), [
     true,

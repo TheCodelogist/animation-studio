@@ -100,7 +100,7 @@ body:
       options:
         - Claude Code
         - Codex
-        - Gemini
+        - Antigravity
         - No agent involved
     validations:
       required: true

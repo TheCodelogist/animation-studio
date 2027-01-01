@@ -44,7 +44,7 @@ const facts = [
   ["Sharp at any size", "The frames are drawn from geometry. A 4K render has real 4K detail."],
   ["Timed to the words", "The pictures, the captions and the effects follow the timing of each spoken word."],
   ["On your computer", "There is no account and no upload of your videos. The app only answers on your own machine."],
-  ["Three agents", "Works with Claude Code, Codex and Gemini. You can switch for every single message."],
+  ["Three agents", "Works with Claude Code, Codex and Antigravity. You can switch for every single message."],
   [
     "Works without a voice too",
     "With an ElevenLabs key you get a narrator. Without one you get captions and sound effects.",
@@ -65,7 +65,7 @@ const facts = [
           <a class="main" :href="withBase('/guide/install')">Install it</a>
           <a :href="withBase('/guide/first-video')">See how a video is made</a>
         </p>
-        <small>macOS, Windows and Linux · Claude Code, Codex or Gemini</small>
+        <small>macOS, Windows and Linux · Claude Code, Codex or Antigravity</small>
       </div>
       <LiveScene
         id="why-we-can-see-the-far-side-of-a-black-h"

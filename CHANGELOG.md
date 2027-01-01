@@ -5,6 +5,10 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), the
 
 ## [Unreleased]
 
+### Changed
+
+- The agent name now matches the Google Antigravity CLI. Saved settings and videos still work.
+
 ### Fixed
 
 - Chat keeps the edited scene and previous effects if new sound effects fail.

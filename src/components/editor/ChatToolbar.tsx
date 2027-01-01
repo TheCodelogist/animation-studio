@@ -66,7 +66,7 @@ export function ChatToolbar({
               checked={a === agent}
               onChange={() => selectAgent(a)}
             />
-            <span className="flex items-center justify-center gap-1.5 whitespace-nowrap rounded-md border border-transparent px-2 py-1.5 font-medium text-muted-foreground transition-colors hover:text-foreground peer-checked:border-primary/40 peer-checked:bg-background peer-checked:font-semibold peer-checked:text-foreground peer-checked:shadow-sm peer-focus-visible:ring-2 peer-focus-visible:ring-ring">
+            <span className="flex items-center justify-center gap-1 whitespace-nowrap rounded-md border border-transparent px-1 py-1.5 font-medium text-muted-foreground transition-colors hover:text-foreground peer-checked:border-primary/40 peer-checked:bg-background peer-checked:font-semibold peer-checked:text-foreground peer-checked:shadow-sm peer-focus-visible:ring-2 peer-focus-visible:ring-ring">
               <span
                 aria-hidden
                 className={`h-1.5 w-1.5 shrink-0 rounded-full transition-colors ${a === agent ? "bg-primary" : "bg-muted-foreground/40"}`}

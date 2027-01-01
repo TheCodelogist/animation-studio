@@ -1,4 +1,4 @@
-// The agents: Claude Code, Codex and Gemini (Google's agy) as command line programs, one call at a time.
+// The agents: Claude Code, Codex and Antigravity (agy) as command line programs, one call at a time.
 // agentCall() is the only way in; the rest builds the arguments, keeps each agent inside its folder and reads its answer.
 import { checkStopped } from "../core/stop";
 import { randomUUID } from "node:crypto";
@@ -551,7 +551,7 @@ export function geminiArgs(s: Settings, o: CodexRequest & { schema?: object }) {
       ...["settings.local.json", ".env", ".env.local", "data"].map((name) => `read_file(${path.join(ROOT, name)})`),
     ],
   };
-  o.log?.(`Gemini ${model} · effort ${effort}`);
+  o.log?.(`${agents.gemini} ${model} · effort ${effort}`);
   return [
     "--no-server",
     "--input-format",
@@ -574,7 +574,7 @@ export function geminiArgs(s: Settings, o: CodexRequest & { schema?: object }) {
 async function gemini(o: CodexOpts, settings: Settings, audit?: Audit): Promise<RawResult> {
   const id = projectOfDir(o.cwd);
   if (!readOnly(o) && (!id || dir(id) !== o.cwd || fs.lstatSync(o.cwd).isSymbolicLink()))
-    throw new Error("Gemini requires a project folder.");
+    throw new Error("Antigravity requires a project folder.");
   // As with Codex, a call without tools runs in an empty folder.
   const temp = o.tools === "" ? fs.mkdtempSync(path.join(os.tmpdir(), "animation-gemini-")) : undefined;
   const workspace = audit?.workspace,
@@ -618,7 +618,7 @@ async function gemini(o: CodexOpts, settings: Settings, audit?: Audit): Promise<
       });
       p.stderr.resume(); // may contain a sign-in link
       p.on("error", () =>
-        reject(new Error("Could not start Gemini. Install Google's Antigravity CLI (agy), then check it in Settings.")),
+        reject(new Error("Could not start Antigravity. Install the Google Antigravity CLI (agy) and check Settings.")),
       );
       p.stdin.on("error", () => {
         /* close reports the command failure */
@@ -631,7 +631,7 @@ async function gemini(o: CodexOpts, settings: Settings, audit?: Audit): Promise<
         if (ctx + output)
           measure(o, audit, { kind: "gemini", units: ctx + output, ctx, cached: u?.cache_read_tokens, output, usd: 0 });
         if (signal || Date.now() - started >= limit - 1000)
-          return reject(new Error(`Gemini timed out after ${Math.round(limit / 60_000)} min or was interrupted.`));
+          return reject(new Error(`Antigravity timed out after ${Math.round(limit / 60_000)} min or was interrupted.`));
         // it links the files it changed to the staged copy, which is gone by now: keep the name only
         const text = String(result?.response ?? "").replace(/\[([^\]]+)\]\(file:[^)]*\)/g, "$1");
         if (code || result?.status !== "SUCCESS" || (o.schema ? !result.structured_output : !text.trim())) {
@@ -641,7 +641,7 @@ async function gemini(o: CodexOpts, settings: Settings, audit?: Audit): Promise<
             (refused && `It stopped after asking for something the app does not allow: ${refused}.`);
           return reject(
             new Error(
-              `Gemini failed (exit ${code}). ${reason || "Check the agy sign-in and model access in Settings."}`,
+              `Antigravity failed (exit ${code}). ${reason || "Check the agy sign-in and model access in Settings."}`,
             ),
           );
         }
@@ -664,7 +664,7 @@ export async function agentCall<T = unknown>(role: "script" | "animation", o: Ag
   const model = o.model ?? agentSettings(settings)[agent][`${role}Model`];
   const persist = role === "animation" && o.what === "scene:build";
   const sessionId = agent === "claude" ? randomUUID() : undefined;
-  // Codex receives verified attachments on the command line. Claude and Gemini need a Read per path.
+  // Codex receives verified attachments on the command line. Claude and Antigravity need a Read per path.
   const images = o.images?.length
     ? agent === "codex"
       ? "The listed images are attached in order. Inspect them here, without opening them again.\n"

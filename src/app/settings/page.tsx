@@ -9,6 +9,7 @@ import { PanelTabs } from "@/components/ui/PanelTabs";
 import { BrandKit } from "@/components/settings/BrandKit";
 import {
   agentIds,
+  agentLabels,
   chatModels,
   chatEfforts,
   scriptEfforts,
@@ -32,7 +33,6 @@ type S = {
   voiceName: string;
 };
 type Model = { id: string; name: string; description: string };
-const agentLabels: Record<Agent, string> = { claude: "Claude Code", codex: "Codex", gemini: "Gemini" };
 const TABS = { keys: "API keys", brand: "Brand kit" };
 type Tab = keyof typeof TABS;
 

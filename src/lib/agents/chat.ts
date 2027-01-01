@@ -1,4 +1,5 @@
-export const agents = { claude: "Claude", codex: "Codex", gemini: "Gemini" };
+export const agents = { claude: "Claude", codex: "Codex", gemini: "Antigravity" };
+export const agentLabels = { ...agents, claude: "Claude Code" };
 export const agentIds = Object.keys(agents) as (keyof typeof agents)[];
 export type Agent = keyof typeof agents;
 export function isAgent(value: unknown): value is Agent {
@@ -191,7 +192,7 @@ export function chatRun(
   defaults: ChatOptions,
   images: number,
 ): ChatRun {
-  if (!isAgent(body.agent)) throw new Error("Choose Claude, Codex or Gemini.");
+  if (!isAgent(body.agent)) throw new Error("Choose Claude, Codex or Antigravity.");
   const options = { models: { ...defaults.models }, efforts: { ...defaults.efforts } };
   for (const key of ["models", "efforts"] as const) {
     const values = body[key];
