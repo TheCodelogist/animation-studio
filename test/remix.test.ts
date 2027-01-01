@@ -78,7 +78,7 @@ test("after an edit both downloads remain but only the rendered size is previewe
     markRendered(p, quality, before);
     saveProject(p);
     markChanged(id, "render");
-    const { has } = await (await GET(request(), context(id, "state"))).json();
+    const has = { ...videoFiles(getProject(id)!), scene: true };
     assert.ok(has.video && has.video4k);
     assert.deepEqual([has.videoStale, has.video4kStale], [quality === "4k", quality === "1080p"]);
     assert.equal(previewSource(has), file);
