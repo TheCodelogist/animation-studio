@@ -14,6 +14,9 @@ updates:
       # Tailwind 4 has another way of configuration: a move of its own
       - dependency-name: tailwindcss
         update-types: ["version-update:semver-major"]
+      # typescript-eslint sets which TypeScript versions work: move both together
+      - dependency-name: typescript
+        update-types: ["version-update:semver-major"]
       # every three.js release (0.x) can change how the scenes look: compare the samples first
       - dependency-name: three
         update-types: ["version-update:semver-minor"]
