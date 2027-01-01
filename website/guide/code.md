@@ -29,7 +29,7 @@ GitHub runs the first two rows for every pull request. The render check is start
 | `src/app/`, `src/components/` | The pages, the API routes and the interface                                                              |
 | `src/lib/`                    | The logic: `core` (database, settings, jobs), `agents`, `projects`, `script`, `sound`, `scene`, `styles` |
 | `kit/`                        | The building blocks of every [scene](./scene)                                                            |
-| `styles/`                     | The 30 styles                                                                                            |
+| `styles/`                     | The 32 styles                                                                                            |
 | `story/`                      | How a script is written, and the Python checks it has to pass                                            |
 | `samples/`                    | The finished animations you can open in [**Samples**](/screens/library)                                  |
 | `website/`                    | This website                                                                                             |

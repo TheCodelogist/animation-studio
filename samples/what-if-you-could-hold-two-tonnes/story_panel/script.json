@@ -1,0 +1,142 @@
+{
+ "format": "long",
+ "method": "standard",
+ "loop": "The harbour bell is an alarm clock. The captain asks for five more minutes, so Vela sets it again.",
+ "term": "block and tackle",
+ "allowed_words": [
+  "tonnes",
+  "metres",
+  "strands",
+  "friction",
+  "newtons",
+  "centimetres"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "Midnight. Two tonnes.",
+   "visual": "Open tight on Vela straining against the rope.",
+   "facts": [
+    "F1",
+    "F2"
+   ]
+  },
+  {
+   "role": "hook",
+   "text": "You're holding the harbour's alarm clock.",
+   "visual": "Race back along the rope to reveal the two-tonne bell and a midnight dial.",
+   "facts": [
+    "F4"
+   ]
+  },
+  {
+   "role": "setup",
+   "text": "At noon, the captain picks you last.",
+   "visual": "Sweep to noon. A pointing hand searches the crew and finds Vela.",
+   "facts": []
+  },
+  {
+   "role": "problem",
+   "text": "\"You're too small to lift a pillow!\"",
+   "visual": "The captain brandishes a pillow. Vela flexes and gives the tiny bicep a dry look.",
+   "facts": []
+  },
+  {
+   "role": "problem",
+   "text": "The crew howls.",
+   "visual": "Vela looks both ways. A sailor slaps a knee and loses a cap. Another wipes tears.",
+   "facts": []
+  },
+  {
+   "role": "naive",
+   "text": "He pulls a metre and bows.",
+   "visual": "A two-frame impact. The captain hauls in one metre, then bows.",
+   "facts": [
+    "F5"
+   ]
+  },
+  {
+   "role": "clue",
+   "text": "One daisy applauds.",
+   "visual": "Replay at deck level. A bent flower springs up beside the gauge.",
+   "facts": [
+    "F5"
+   ],
+   "replay": 5
+  },
+  {
+   "role": "clue",
+   "text": "It springs up. You look up.",
+   "visual": "Vela follows the movement from the flower to the rig.",
+   "facts": []
+  },
+  {
+   "role": "solution",
+   "text": "You sprint across the gantry.",
+   "visual": "Track Vela running along the high walkway.",
+   "facts": []
+  },
+  {
+   "role": "mechanism",
+   "text": "Forty rope strands share the weight.",
+   "visual": "Vela walks a hand along the forty vertical parts. Each one lights on contact.",
+   "facts": [
+    "F3"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "Without friction, about 490 newtons can hold the lot.",
+   "visual": "Vela draws a strand sideways and lets it sing beside the chalk estimate for the ideal hold.",
+   "facts": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F7"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "\"Wake me when you lift it!\"",
+   "visual": "The captain raises his pillow to his chin. Vela smiles.",
+   "facts": []
+  },
+  {
+   "role": "setup",
+   "text": "You wait eleven hours.",
+   "visual": "The window darkens as Vela watches the hands sweep from one in the afternoon to midnight.",
+   "facts": []
+  },
+  {
+   "role": "solution",
+   "text": "At midnight, you pull four metres of rope.",
+   "visual": "Follow four metres of rope through alternating grips. The tail lengthens towards the deck.",
+   "facts": [
+    "F6"
+   ]
+  },
+  {
+   "role": "payoff",
+   "text": "The bell climbs ten centimetres. Ding!",
+   "visual": "Replay wide. The inset shows the lift to the red mark. A striker rings the bell.",
+   "facts": [
+    "F4",
+    "F6"
+   ],
+   "replay": 13
+  },
+  {
+   "role": "payoff",
+   "text": "\"Five more minutes?\"",
+   "visual": "Feathers fly. The captain clutches his pillow and Vela gives him a look.",
+   "facts": []
+  },
+  {
+   "role": "payoff",
+   "text": "You set the alarm for five past.",
+   "visual": "Vela turns the red alarm pointer to five past, then looks straight at us.",
+   "facts": []
+  }
+ ]
+}

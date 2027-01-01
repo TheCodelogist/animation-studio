@@ -1,0 +1,506 @@
+{
+ "id": "what-if-you-could-hold-two-tonnes",
+ "title": "What if you could hold two tonnes?",
+ "topic": "What if you could hold two tonnes?",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "ink-hero"
+ },
+ "style": "ink-hero",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 45,
+ "format": "long",
+ "depth": "lite",
+ "method": "auto",
+ "notes": "Vela is the viewer. The two tonnes include the moving block. The holding force assumes an ideal system.",
+ "styleNotes": "Ink Hero Cartoon. Vela has a white round head, a single swept crest, a teal jacket with paired yellow sleeve bands, navy trousers and red shoes. The angular crew have hair and caps.",
+ "setting": "Noon at the harbour, a sunlit gantry above sea haze, a clock cabin fading from one in the afternoon to midnight and the dock at midnight.",
+ "editNotes": "Cut on named word cues. Replay the captain’s pull at the daisy. Follow Vela up to the strands. Repeat the midnight pull wide with a magnified gauge. The little clock answers the opening bell.",
+ "created": "2027-01-01T00:00:00.000Z",
+ "stage": "done",
+ "stale": {
+  "video": false,
+  "voice": false,
+  "scene": false,
+  "effects": false
+ },
+ "suggestedStyle": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 0.0667,
+   "len": 0.2,
+   "name": "grip snap",
+   "file": "01.wav",
+   "source": "procedural",
+   "lufs": -28
+  },
+  {
+   "id": "fx2",
+   "t": 0.5,
+   "len": 0.4,
+   "name": "metal chime",
+   "file": "02.wav",
+   "source": "procedural",
+   "lufs": -33
+  },
+  {
+   "id": "fx3",
+   "t": 1.0333,
+   "len": 0.23,
+   "name": "clock tick",
+   "file": "03.wav",
+   "source": "procedural",
+   "lufs": -27
+  },
+  {
+   "id": "fx4",
+   "t": 2.1667,
+   "len": 0.65,
+   "name": "wide sweep",
+   "file": "04.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx5",
+   "t": 2.9667,
+   "len": 0.24,
+   "name": "clock tick",
+   "file": "05.wav",
+   "source": "procedural",
+   "lufs": -28
+  },
+  {
+   "id": "fx6",
+   "t": 3.9667,
+   "len": 0.24,
+   "name": "clock tick",
+   "file": "06.wav",
+   "source": "procedural",
+   "lufs": -28
+  },
+  {
+   "id": "fx7",
+   "t": 4.9667,
+   "len": 0.39,
+   "name": "flashback sweep",
+   "file": "07.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx8",
+   "t": 6.3667,
+   "len": 0.41,
+   "name": "sleeve swish",
+   "file": "08.wav",
+   "source": "procedural",
+   "lufs": -31
+  },
+  {
+   "id": "fx9",
+   "t": 6.9,
+   "len": 0.16,
+   "name": "flick",
+   "file": "09.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx10",
+   "t": 8.5667,
+   "len": 0.36,
+   "name": "pillow thump",
+   "file": "10.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx11",
+   "t": 9.3333,
+   "len": 0.25,
+   "name": "soft pop",
+   "file": "11.wav",
+   "source": "procedural",
+   "lufs": -32
+  },
+  {
+   "id": "fx12",
+   "t": 11.3333,
+   "len": 0.5,
+   "name": "crew swish",
+   "file": "12.wav",
+   "source": "procedural",
+   "lufs": -32
+  },
+  {
+   "id": "fx13",
+   "t": 11.5333,
+   "len": 0.15,
+   "name": "knee tap",
+   "file": "13.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx14",
+   "t": 11.8667,
+   "len": 0.16,
+   "name": "knee tap",
+   "file": "14.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx15",
+   "t": 12.2,
+   "len": 0.16,
+   "name": "knee tap",
+   "file": "15.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx16",
+   "t": 12.4333,
+   "len": 0.18,
+   "name": "cap thud",
+   "file": "16.wav",
+   "source": "procedural",
+   "lufs": -32
+  },
+  {
+   "id": "fx17",
+   "t": 13.0333,
+   "len": 0.33,
+   "name": "boot impact",
+   "file": "17.wav",
+   "source": "procedural",
+   "lufs": -26
+  },
+  {
+   "id": "fx18",
+   "t": 13.1333,
+   "len": 0.63,
+   "name": "pulley gear",
+   "file": "18.wav",
+   "source": "procedural",
+   "lufs": -31
+  },
+  {
+   "id": "fx19",
+   "t": 14.1,
+   "len": 0.31,
+   "name": "bow swish",
+   "file": "19.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx20",
+   "t": 15.9333,
+   "len": 0.25,
+   "name": "daisy pop",
+   "file": "20.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx21",
+   "t": 16.0667,
+   "len": 0.47,
+   "name": "tiny twinkle",
+   "file": "21.wav",
+   "source": "procedural",
+   "lufs": -33
+  },
+  {
+   "id": "fx22",
+   "t": 18.2,
+   "len": 0.3,
+   "name": "quick swish",
+   "file": "22.wav",
+   "source": "procedural",
+   "lufs": -31
+  },
+  {
+   "id": "fx23",
+   "t": 19.1333,
+   "len": 0.62,
+   "name": "wind",
+   "file": "23.wav",
+   "source": "procedural",
+   "lufs": -32
+  },
+  {
+   "id": "fx24",
+   "t": 19.6667,
+   "len": 0.21,
+   "name": "first step",
+   "file": "24.wav",
+   "source": "procedural",
+   "lufs": -28
+  },
+  {
+   "id": "fx25",
+   "t": 20.1,
+   "len": 0.2,
+   "name": "second step",
+   "file": "25.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx26",
+   "t": 20.5,
+   "len": 0.21,
+   "name": "third step",
+   "file": "26.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx27",
+   "t": 20.9,
+   "len": 0.2,
+   "name": "fourth step",
+   "file": "27.wav",
+   "source": "procedural",
+   "lufs": -31
+  },
+  {
+   "id": "fx28",
+   "t": 21.3333,
+   "len": 0.21,
+   "name": "last step",
+   "file": "28.wav",
+   "source": "procedural",
+   "lufs": -28
+  },
+  {
+   "id": "fx29",
+   "t": 21.6,
+   "len": 0.51,
+   "name": "fast whoosh",
+   "file": "29.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx30",
+   "t": 22.4333,
+   "len": 0.2,
+   "name": "wheel tick",
+   "file": "30.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx31",
+   "t": 22.8333,
+   "len": 0.2,
+   "name": "wheel tick",
+   "file": "31.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx32",
+   "t": 23.2,
+   "len": 0.2,
+   "name": "wheel tick",
+   "file": "32.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx33",
+   "t": 23.6333,
+   "len": 0.2,
+   "name": "wheel tick",
+   "file": "33.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx34",
+   "t": 25.5667,
+   "len": 0.74,
+   "name": "chalk scrape",
+   "file": "34.wav",
+   "source": "procedural",
+   "lufs": -31
+  },
+  {
+   "id": "fx35",
+   "t": 26.5667,
+   "len": 0.36,
+   "name": "rope ping",
+   "file": "35.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx36",
+   "t": 27.0667,
+   "len": 0.45,
+   "name": "chalk chime",
+   "file": "36.wav",
+   "source": "procedural",
+   "lufs": -33
+  },
+  {
+   "id": "fx37",
+   "t": 30.4333,
+   "len": 0.44,
+   "name": "pillow swish",
+   "file": "37.wav",
+   "source": "procedural",
+   "lufs": -32
+  },
+  {
+   "id": "fx38",
+   "t": 31.1333,
+   "len": 0.17,
+   "name": "clock tick",
+   "file": "38.wav",
+   "source": "procedural",
+   "lufs": -26
+  },
+  {
+   "id": "fx39",
+   "t": 31.6,
+   "len": 0.17,
+   "name": "clock tick",
+   "file": "39.wav",
+   "source": "procedural",
+   "lufs": -26
+  },
+  {
+   "id": "fx40",
+   "t": 32.0333,
+   "len": 0.17,
+   "name": "clock tick",
+   "file": "40.wav",
+   "source": "procedural",
+   "lufs": -26
+  },
+  {
+   "id": "fx41",
+   "t": 32.4333,
+   "len": 0.17,
+   "name": "clock tick",
+   "file": "41.wav",
+   "source": "procedural",
+   "lufs": -26
+  },
+  {
+   "id": "fx42",
+   "t": 32.9,
+   "len": 0.35,
+   "name": "swish",
+   "file": "42.wav",
+   "source": "procedural",
+   "lufs": -28
+  },
+  {
+   "id": "fx43",
+   "t": 33.3667,
+   "len": 1.44,
+   "name": "rope gear",
+   "file": "43.wav",
+   "source": "procedural",
+   "lufs": -31
+  },
+  {
+   "id": "fx44",
+   "t": 34.3,
+   "len": 0.2,
+   "name": "boot step",
+   "file": "44.wav",
+   "source": "procedural",
+   "lufs": -30
+  },
+  {
+   "id": "fx45",
+   "t": 34.8,
+   "len": 0.21,
+   "name": "boot step",
+   "file": "45.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx46",
+   "t": 35.3,
+   "len": 0.19,
+   "name": "boot step",
+   "file": "46.wav",
+   "source": "procedural",
+   "lufs": -29
+  },
+  {
+   "id": "fx47",
+   "t": 36.2333,
+   "len": 0.38,
+   "name": "braking thud",
+   "file": "47.wav",
+   "source": "procedural",
+   "lufs": -28
+  },
+  {
+   "id": "fx48",
+   "t": 36.6667,
+   "len": 1.8,
+   "name": "gear",
+   "file": "48.wav",
+   "source": "procedural",
+   "lufs": -33
+  },
+  {
+   "id": "fx49",
+   "t": 38.9333,
+   "len": 1.49,
+   "name": "harbour bell",
+   "file": "49.wav",
+   "source": "procedural",
+   "lufs": -23
+  },
+  {
+   "id": "fx50",
+   "t": 39.8667,
+   "len": 0.2,
+   "name": "feather pop",
+   "file": "50.wav",
+   "source": "procedural",
+   "lufs": -31
+  },
+  {
+   "id": "fx51",
+   "t": 42.8667,
+   "len": 0.22,
+   "name": "clock click",
+   "file": "51.wav",
+   "source": "procedural",
+   "lufs": -26
+  },
+  {
+   "id": "fx52",
+   "t": 43.2,
+   "len": 0.91,
+   "name": "chime",
+   "file": "52.wav",
+   "source": "procedural",
+   "lufs": -32
+  }
+ ],
+ "sample": true,
+ "captions": {
+  "on": true,
+  "pos": "bottom",
+  "color": "#fefdfc"
+ }
+}

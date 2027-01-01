@@ -22,6 +22,20 @@
   "example": "styles/block-buddies/example"
  },
  {
+  "id": "ink-hero",
+  "name": "Ink Hero Cartoon",
+  "group": "General styles",
+  "prompt": "Action cartoon with cel shading and painted locations. Read styles/ink-hero/STYLE.md and its example. Build with styles/ink-hero/ink.js (movie, createHero, walk, run, hand, cel, chalk, burst). Build around Vela in nearly every shot. One white round head, white neck and hands, one expressive swept crest, teal track jacket with yellow bands, navy trousers, red shoes. Keep the head against colour, with a crisp blue-grey shadow and a soft reflected wash. Always design your own supporting characters with hair, angular faces and detailed clothes. Use original unbranded props and settings. Heavy plum outside contour, fine interior folds, two hard tones with cool violet shadows and a fine warm rim. Brush marks, deep parallax, blue sky, green trees or teal-violet night with one amber light. Stage the question as a physical challenge. Hard cuts on words, ground-level chase, tight eyes, extreme close hands pinned to objects. Wind in hair and cloth, plant the feet, anticipate, overshoot, settle. Speed streaks, two-frame silhouette impacts, a chalk sketch drawn in the air on the reveal. Compose for the chosen format with faces and contacts clear of captions.",
+  "example": "styles/ink-hero/example"
+ },
+ {
+  "id": "deadpan-toon",
+  "name": "Deadpan Toon World",
+  "group": "General styles",
+  "prompt": "Dry comedy in a bright 3D toy world. Read styles/deadpan-toon/STYLE.md and example. Use world 'painted', createPip from styles/deadpan-toon/pip.js and studio, createToon, journey and cuts from styles/deadpan-toon/toon.js. Pip is you, the one simple bald lead in nearly every shot. Every turn follows your choices. White ball head with soft two-part shading, three orange freckles, bevelled brows, violet half-closed eyes with one catch and a tiny mouth. Orange-red jacket, teal zip, dark pocket trousers and white trainers. Keep a coloured backdrop behind the head. Always design your own supporting characters with hair, varied skin tones, clothes and details. Use original places and unbranded props. Real articulated fingers close on the prop. Keep the detailed 3D backgrounds uninked, with sunny floors, windows, trees, glossy bevels and strong background blur for inserts. Stage an ordinary decision with an unexpected result. Look first, anticipate, snap to the pose, let the hair follow, then give the joke half a second. Have a whole crowd react. Hard cuts on words between tracking wides, slow pushes on faces and extreme close-ups of the hand that does the work. Leave room for captions near the bottom.",
+  "example": "styles/deadpan-toon/example"
+ },
+ {
   "id": "clay-diorama",
   "name": "Thumbprint Clay",
   "group": "General styles",

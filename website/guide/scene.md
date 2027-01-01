@@ -104,4 +104,4 @@ direction: {
 
 The safest way to edit by hand is **Download → Project files (ZIP)**. The ZIP contains the scene, everything it loads and a small player that works without the app. Start a local web server in it, change `source/scene/shotplan.js` and reload the page.
 
-The 30 folders in [`samples/`](https://github.com/TheCodelogist/animation-studio/tree/main/samples) are finished scenes to learn from. A short one is [How a dam makes electricity](https://github.com/TheCodelogist/animation-studio/tree/main/samples/how-a-dam-makes-electricity/scene).
+The 32 folders in [`samples/`](https://github.com/TheCodelogist/animation-studio/tree/main/samples) are finished scenes to learn from. A short one is [How a dam makes electricity](https://github.com/TheCodelogist/animation-studio/tree/main/samples/how-a-dam-makes-electricity/scene).

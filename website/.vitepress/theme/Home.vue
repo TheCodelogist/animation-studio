@@ -16,7 +16,7 @@ const steps = [
   },
   {
     title: "Check it before anything is made",
-    text: "You read the script first and change what you want. Pick one of 30 styles, describe your own look, or upload pictures of what you have in mind. The work on the scenes starts when you say so.",
+    text: "You read the script first and change what you want. Pick one of 32 styles, describe your own look, or upload pictures of what you have in mind. The work on the scenes starts when you say so.",
     link: ["All ways to choose a look", "/guide/looks"],
     shot: "review",
     alt: "The review step with the script, the look and the brief",
@@ -103,7 +103,7 @@ const facts = [
     </section>
 
     <section>
-      <h2>30 styles, and any look you can describe</h2>
+      <h2>32 styles, and any look you can describe</h2>
       <p class="lead">These run live as well. Press one, then drag it.</p>
       <div class="picks">
         <div v-for="s in picks" :key="s.id">
@@ -120,7 +120,7 @@ const facts = [
         </div>
       </div>
       <p class="after">
-        <a :href="withBase('/guide/gallery')">Open the gallery with all 30 →</a>
+        <a :href="withBase('/guide/gallery')">Open the gallery with all 32 →</a>
       </p>
     </section>
 
@@ -155,7 +155,7 @@ const facts = [
     <section class="end">
       <h2>Try it with a finished sample first</h2>
       <p>
-        The app comes with 30 animations. You can open them, change them and render them without an agent and without a
+        The app comes with 32 animations. You can open them, change them and render them without an agent and without a
         key.
       </p>
       <p class="actions">

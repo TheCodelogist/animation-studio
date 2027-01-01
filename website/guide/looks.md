@@ -9,7 +9,7 @@ The look is separate from the story. The same script can become a clay film or a
 |                           | When to use it                                                                                                |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------- |
 | **Auto**                  | You have no picture in mind. The agent suggests a look that fits the script, and you can edit the suggestion. |
-| **Built-in style**        | You want a result you can predict. There are 30, and each one has a [sample you can run](./gallery).          |
+| **Built-in style**        | You want a result you can predict. There are 32, and each one has a [sample you can run](./gallery).          |
 | **My saved styles**       | You make a series and it should look the same every time.                                                     |
 | **From one of my videos** | You liked a video and want a new one with its look. You decide which details carry over.                      |
 | **Custom**                | You know what you want. Write a description or ask the agent to draft one from pictures.                      |

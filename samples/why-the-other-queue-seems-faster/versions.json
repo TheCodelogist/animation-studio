@@ -1,0 +1,130 @@
+{
+ "current": 1,
+ "list": [
+  {
+   "n": 1,
+   "label": "Scene created",
+   "audio": {
+    "frames": 1327,
+    "cues": [
+     {
+      "eventId": "glint",
+      "frame": 11,
+      "name": "sparkle",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "times",
+      "frame": 61,
+      "name": "pop",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "lose",
+      "frame": 195,
+      "name": "bell",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "drip",
+      "frame": 306,
+      "name": "soft pop",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "dash",
+      "frame": 351,
+      "name": "quick swish",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "brake",
+      "frame": 386,
+      "name": "soft pop",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "point",
+      "frame": 493,
+      "name": "snap",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "crowd",
+      "frame": 513,
+      "name": "crowd rush",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "block",
+      "frame": 579,
+      "name": "swoosh",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "ask",
+      "frame": 666,
+      "name": "pop",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "idea",
+      "frame": 750,
+      "name": "ping",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "line",
+      "frame": 776,
+      "name": "quick swish",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "free",
+      "frame": 873,
+      "name": "checkout beep",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "next",
+      "frame": 940,
+      "name": "checkout beep",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "straw",
+      "frame": 1194,
+      "name": "click",
+      "seconds": 0.65,
+      "syncOffset": 0
+     },
+     {
+      "eventId": "drink",
+      "frame": 1249,
+      "name": "soft pop",
+      "seconds": 0.65,
+      "syncOffset": 0
+     }
+    ],
+    "silences": []
+   },
+   "duration": 44.233333333333334,
+   "logo": null,
+   "at": "2027-01-01T01:03:00.000Z"
+  }
+ ]
+}

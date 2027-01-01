@@ -1,0 +1,191 @@
+{
+ "id": "why-the-other-queue-seems-faster",
+ "title": "What if you could see every queue time?",
+ "topic": "Why the other supermarket queue so often moves faster",
+ "pasted": false,
+ "look": {
+  "source": "builtin",
+  "style": "deadpan-toon"
+ },
+ "style": "deadpan-toon",
+ "baseVideo": "",
+ "manual": false,
+ "seconds": 44,
+ "format": "long",
+ "captions": {
+  "on": true,
+  "pos": "bottom",
+  "color": "#fefdfc"
+ },
+ "depth": "lite",
+ "method": "auto",
+ "notes": "You are Pip. Three different waits appear above three tills. Cold ice cream becomes a drink while everyone asks you for advice.",
+ "styleNotes": "One white ball head with three orange freckles and an orange-red jacket. Teal zip, violet ink, one catch per eye. A single pale crescent above, soft reflected light below.",
+ "setting": "A supermarket with skylights, the winding line outside at sunset and a kitchen after dark.",
+ "editNotes": "Cut on the choice, hold the look, then reveal the crowd. Echo the opening sundae in the last shot with a straw. Use the three distinct times for the random choice.",
+ "created": "2027-01-01T01:03:00.000Z",
+ "stage": "done",
+ "sample": true,
+ "sfx": [
+  {
+   "id": "fx1",
+   "t": 0.36666666666666664,
+   "eventId": "glint",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "sparkle",
+   "file": "01.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx2",
+   "t": 2.033333333333333,
+   "eventId": "times",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "pop",
+   "file": "02.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx3",
+   "t": 6.5,
+   "eventId": "lose",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "bell",
+   "file": "03.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx4",
+   "t": 10.2,
+   "eventId": "drip",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "soft pop",
+   "file": "04.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx5",
+   "t": 11.7,
+   "eventId": "dash",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "quick swish",
+   "file": "05.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx6",
+   "t": 12.866666666666667,
+   "eventId": "brake",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "soft pop",
+   "file": "06.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx7",
+   "t": 16.433333333333334,
+   "eventId": "point",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "snap",
+   "file": "07.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx8",
+   "t": 17.1,
+   "eventId": "crowd",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "crowd rush",
+   "file": "08.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx9",
+   "t": 19.3,
+   "eventId": "block",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "swoosh",
+   "file": "09.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx10",
+   "t": 22.2,
+   "eventId": "ask",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "pop",
+   "file": "10.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx11",
+   "t": 25,
+   "eventId": "idea",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "ping",
+   "file": "11.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx12",
+   "t": 25.866666666666667,
+   "eventId": "line",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "quick swish",
+   "file": "12.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx13",
+   "t": 29.1,
+   "eventId": "free",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "checkout beep",
+   "file": "13.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx14",
+   "t": 31.333333333333332,
+   "eventId": "next",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "checkout beep",
+   "file": "14.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx15",
+   "t": 39.8,
+   "eventId": "straw",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "click",
+   "file": "15.wav",
+   "source": "procedural"
+  },
+  {
+   "id": "fx16",
+   "t": 41.63333333333333,
+   "eventId": "drink",
+   "syncOffset": 0,
+   "len": 0.65,
+   "name": "soft pop",
+   "file": "16.wav",
+   "source": "procedural"
+  }
+ ]
+}

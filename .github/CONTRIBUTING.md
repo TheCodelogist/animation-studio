@@ -18,7 +18,7 @@ Code, comments and texts are in English.
 | `src/app/`, `src/components/` | The pages, the API routes and the interface                                                              |
 | `src/lib/`                    | The logic: `core` (database, settings, jobs), `agents`, `projects`, `script`, `sound`, `scene`, `styles` |
 | `kit/`                        | The building blocks of every scene: stage, camera, light, captions, people                               |
-| `styles/`                     | The 30 styles. The code in `example/` is what the agent learns a style from.                             |
+| `styles/`                     | The 32 styles. The code in `example/` is what the agent learns a style from.                             |
 | `story/`                      | How a script is written, and the Python checks it has to pass                                            |
 | `samples/`                    | The finished animations. The app copies each one into `projects/` once.                                  |
 | `website/`                    | The website and its guide. Start it with `npm install` and `npm run dev` in that folder.                 |

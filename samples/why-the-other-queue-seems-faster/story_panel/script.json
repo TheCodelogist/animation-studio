@@ -1,0 +1,127 @@
+{
+ "format": "long",
+ "method": "standard",
+ "loop": "The cherry sundae returns as a drink.",
+ "term": "shared queue",
+ "allowed_words": [
+  "queue",
+  "till",
+  "straw"
+ ],
+ "beats": [
+  {
+   "role": "hook",
+   "text": "What if you could see",
+   "visual": "Pip looks up from a cherry sundae as a light catches the eye.",
+   "facts": []
+  },
+  {
+   "role": "stakes",
+   "text": "how long every queue will take?",
+   "visual": "Look down three lanes as the outer queues move up. Three times appear over the tills. You look from five to eight to one.",
+   "facts": []
+  },
+  {
+   "role": "mechanism",
+   "text": "Guess at random and another line wins two times in three.",
+   "visual": "Close your eyes and pick the middle. Both alternatives beat eight minutes.",
+   "facts": [
+    "F1"
+   ]
+  },
+  {
+   "role": "problem",
+   "text": "Your ice cream has two minutes.",
+   "visual": "Push into your grip. The pink scoop starts to drip. A second timer gives it two minutes.",
+   "facts": []
+  },
+  {
+   "role": "naive",
+   "text": "You sprint for one.",
+   "visual": "You lean forward and sprint past the checkouts, then skid to a stop at the one-minute wait.",
+   "facts": []
+  },
+  {
+   "role": "complication",
+   "text": "\"Which line?\" asks a stranger.",
+   "visual": "A stranger in glasses raises a finger. You pause, then turn.",
+   "facts": []
+  },
+  {
+   "role": "naive",
+   "text": "You point.",
+   "visual": "You point past the stranger with your free hand.",
+   "facts": []
+  },
+  {
+   "role": "complication",
+   "text": "Six shoppers follow.",
+   "visual": "The camera pulls back behind your sprint to reveal six shoppers copying you.",
+   "facts": []
+  },
+  {
+   "role": "complication",
+   "text": "By sunset, there's a queue round the block",
+   "visual": "Outside, pull up from the same orange jacket. The first two people ask for help. The line winds round the shop and out of sight. People yawn, check phones and put baskets down.",
+   "facts": []
+  },
+  {
+   "role": "problem",
+   "text": "to ask you where to queue.",
+   "visual": "The new line waits sixty-four minutes for you. Your scoop is nearly gone.",
+   "facts": []
+  },
+  {
+   "role": "mechanism",
+   "text": "Then you spot it.",
+   "visual": "Push in as your eyes follow the single line. A glint marks the idea.",
+   "facts": []
+  },
+  {
+   "role": "solution",
+   "text": "One line. Three tills.",
+   "visual": "Cut back inside to one line between red barriers feeding three checkouts.",
+   "facts": []
+  },
+  {
+   "role": "mechanism",
+   "text": "First in line gets the next free till,",
+   "visual": "The third light turns green. The first shopper takes it.",
+   "facts": [
+    "F2"
+   ]
+  },
+  {
+   "role": "mechanism",
+   "text": "so one slow till can't trap you.",
+   "visual": "The first till is still busy with a stack of boxes. The second shopper takes the second till.",
+   "facts": [
+    "F2"
+   ]
+  },
+  {
+   "role": "solution",
+   "text": "You wave them through.",
+   "visual": "You lift a hand to the shoppers as they go.",
+   "facts": []
+  },
+  {
+   "role": "payoff",
+   "text": "You're out in ninety seconds.",
+   "visual": "You stride out with a ninety-second time and a cup of pink liquid.",
+   "facts": []
+  },
+  {
+   "role": "payoff",
+   "text": "At home, your brother offers you a straw.",
+   "visual": "Under the kitchen lights your brother holds out a bent straw.",
+   "facts": []
+  },
+  {
+   "role": "payoff",
+   "text": "\"For your ice cream.\"",
+   "visual": "Cut to the straw in your cup. Pull back to your opening pose and hold the stare.",
+   "facts": []
+  }
+ ]
+}

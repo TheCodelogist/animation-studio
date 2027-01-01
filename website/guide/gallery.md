@@ -4,7 +4,7 @@ aside: false
 
 # Gallery
 
-All 30 samples run live here, one for each style. **Real People 3D** is a larger download. Its button shows the size before you load it.
+All 32 samples run live here, one for each style. **Real People 3D** is a larger download. Its button shows the size before you load it.
 
 You can also open [**Samples** in the app](/screens/library) to change a scene and render it.
 

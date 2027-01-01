@@ -6,7 +6,7 @@ Animation Studio is free. There is no account and no credit to buy from us. What
 
 |                                                                    | Cost                                                                                  |
 | ------------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
-| The app, all 30 styles, editing by hand, rendering in 1080p and 4K | Free                                                                                  |
+| The app, all 32 styles, editing by hand, rendering in 1080p and 4K | Free                                                                                  |
 | The AI agent                                                       | Counts against your own Claude, ChatGPT or Google plan                                |
 | The offline sounds and Openverse                                   | Free                                                                                  |
 | The ElevenLabs narrator, music and effects                         | Your ElevenLabs credits. ElevenLabs asks for a paid plan if you publish commercially. |

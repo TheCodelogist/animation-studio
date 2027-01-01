@@ -9,10 +9,10 @@ The agent doesn't generate video. It writes a [three.js](https://threejs.org) sc
 
 ![The editor, with the steps on the left, the live scene in the middle, the chat on the right and the timeline below](website/public/shots/editor.jpg)
 
-- 30 styles, from clay to X-ray. You can also describe your own or upload reference pictures.
+- 32 styles, from clay to X-ray. You can also describe your own or upload reference pictures.
 - Videos from 15 seconds to 1 hour, wide or vertical, in 1080p or 4K.
 - An editor with a timeline, camera angles, captions, music, sound effects and a chat with the agent.
-- 30 finished samples that you can open and render without an agent.
+- 32 finished samples that you can open and render without an agent.
 
 ![The samples that come with the app](website/public/shots/samples.jpg)
 
