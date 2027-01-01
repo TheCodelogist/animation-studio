@@ -3,6 +3,13 @@
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), the versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Fixed
+
+- Chat keeps the edited scene and previous effects if new sound effects fail.
+- A failed pace check no longer undoes a completed voice recording.
+
 ## [1.0.1] - 2027-01-01
 
 ### Fixed

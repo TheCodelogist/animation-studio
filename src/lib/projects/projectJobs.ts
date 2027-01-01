@@ -94,7 +94,15 @@ export async function voiceJob({ id, p, body, log, step }: Job) {
           : undefined,
       model: /^eleven_[a-z0-9_]{1,40}$/.test(String(body.model ?? "")) ? String(body.model) : undefined,
     });
-  if (fs.existsSync(path.join(d, "story_panel", "script.json"))) log((await gate(d, p.seconds, true)).out); // after voice: pace + cap, report only
+  // The pace report is optional once the voice is recorded.
+  if (fs.existsSync(path.join(d, "story_panel", "script.json"))) {
+    try {
+      log((await gate(d, p.seconds, true)).out);
+    } catch (e) {
+      checkStopped();
+      log("Voice pace check failed: " + (e as Error).message);
+    }
+  }
   if (p.stage !== "scene" && p.stage !== "done") {
     saveProject({ ...getProject(id)!, stage: "voice" });
   }
@@ -237,27 +245,40 @@ export async function chatJob({
     step(only ? `Voice: sentence ${only.map((i) => i + 1).join(", ")} again` : "Voice: all of it again");
     try {
       await makeVoice(id, log, { only, tight: fs.existsSync(path.join(d, "words.json")) });
+      checkStopped();
       say(
         only
           ? `Voice made again for sentence ${only.map((i) => i + 1).join(", ")}; the rest is unchanged.`
           : "The whole voice is made again at its natural pace; the scene follows it.",
       );
     } catch (e) {
+      checkStopped();
       say("Voice failed: " + (e as Error).message);
     }
   }
   if (want.sfx === "elevenlabs" || want.sfx === "free" || want.sfx === "procedural" || want.sfx === "auto") {
     const src = want.sfx;
     const add = want.mode !== "replace"; // only an explicit "replace" removes the effects already there
-    await effectsJob(
-      id,
-      src,
-      log,
-      step,
-      `${String(want.notes ?? "").slice(0, 1000)} (playhead at ${t.toFixed(1)} s)`,
-      add,
-      want.eventIds,
-    );
+    try {
+      await effectsJob(
+        id,
+        src,
+        log,
+        step,
+        `${String(want.notes ?? "").slice(0, 1000)} (playhead at ${t.toFixed(1)} s)`,
+        add,
+        want.eventIds,
+      );
+    } catch (e) {
+      checkStopped();
+      say(
+        e instanceof NoMatchingEffects
+          ? "No matching sound effects were found."
+          : "Sound effects failed: " + (e as Error).message,
+      );
+      return;
+    }
+    checkStopped();
     say(`Sound effects ${add ? "added" : "remade"}. See the Effects lane.`);
   }
 }

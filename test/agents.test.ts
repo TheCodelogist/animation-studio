@@ -83,6 +83,14 @@ const schema = args.includes("--output-schema") ? JSON.parse(fs.readFileSync(arg
 fs.appendFileSync(process.env.TRACE, JSON.stringify({agent:"${agent}", args, prompt, schema, cwd:process.cwd()}) + "\\n");
 const emit = e => console.log(JSON.stringify(e));
 if (prompt === "runtime" || prompt.includes("Their request: runtime")) fs.writeFileSync("scene/index.html", "changed");
+if (prompt.includes("Their request: Repaint the clock:")) {
+  fs.writeFileSync("scene/shotplan.js", "repainted");
+  fs.writeFileSync("edit/request.json", JSON.stringify({
+    sfx: prompt.includes("stop sound") ? "elevenlabs" : "procedural", mode: "replace",
+    voice: prompt.includes("stop voice") ? "all" : undefined,
+    notes: prompt.includes("no match") ? "owl hoot" : "click",
+  }));
+}
 if (prompt === "touch") fs.utimesSync("scene/index.html", 1, 1);
 if (prompt === "replace") {
   fs.rmSync("scene", { recursive: true });
@@ -164,7 +172,9 @@ if (prompt.includes("fix these failures only")) fs.appendFileSync("repaired", "y
 const flags = n => items(n).map((_, i) => ({flags:i === 0 ? ["boring"] : [], note:""}));
 const reject = prompt.includes("Rejected Choice") && (prompt.includes("sceptic") || prompt.includes("domain expert"));
 const frames = reject ? items(7).map((_, i) => ({flags:[i % 2 ? "no_event" : "not_relatable"], note:""})) : flags(7);
-const data = schema?.properties?.style ? {style:"Mock",setting:"Room",story:"Open"} : schema?.properties?.beats ? script : schema?.properties?.hooks ? {hooks:flags(10),frames} :
+const data = schema?.properties?.effects ? {effects:[{
+  t:0, name:prompt.includes("owl hoot") ? "owl hoot" : "click", seconds:1, queries:[], prompt:"sound"
+}]} : schema?.properties?.style ? {style:"Mock",setting:"Room",story:"Open"} : schema?.properties?.beats ? script : schema?.properties?.hooks ? {hooks:flags(10),frames} :
   schema?.properties?.votes && prompt.startsWith("You are a typical viewer") ? {votes:[]} : null;
 if ("${agent}" === "claude") {
   emit({type:"result", result:prompt.includes("Inspect every tile") ? "LOOKS GOOD" : prompt.startsWith("Use the supplied script") && scenario === "wrong" ? "wrong" : "ok", structured_output:data, session_id:"claude-thread", total_cost_usd:0.02,
@@ -618,6 +628,109 @@ test("gate repairs send only failures and affected beat text", async () => {
   assert.match(prompt, /FAIL.*beat 0/);
   assert.match(prompt, /A clock ticks/);
   assert.doesNotMatch(prompt, /Unrelated sentence|PASS|WARN|GATE CLOSED/);
+});
+
+test("chat keeps the edited scene and the previous effects when optional sound fails", async (t) => {
+  const { chromium } = await import("playwright");
+  const { chatJob } = await import("../src/lib/projects/projectJobs");
+  const { startStep } = await import("../src/lib/projects/steps");
+  const { stopJob, writeJSON } = await import("../src/lib/core/server");
+  t.mock.method(chromium, "launch", async () => ({
+    async close() {},
+    newPage: async () => ({
+      route() {},
+      on() {},
+      once() {},
+      async goto() {},
+      async waitForFunction() {},
+      evaluate: async (s: string) => (s === "window.FRAMES" ? 300 : null),
+    }),
+  }));
+  const run = { agent: "claude" as const, model: agents.claude.animationModel, effort: "low" };
+  for (const scenario of ["no match", "late error", "stop sound", "stop voice"]) {
+    await t.test(scenario, async (sub) => {
+      const id = "chat-" + randomUUID(),
+        d = dir(id),
+        scene = path.join(d, "scene/shotplan.js"),
+        sounds = path.join(d, "audio/sfx");
+      const sfx = [{ id: "fx1", t: 0, name: "tick", file: "01.wav", source: "procedural" as const }];
+      const p = { id, title: "Clock", created: "", topic: "Clock", style: "", seconds: 10, sfx };
+      saveProject(p);
+      fs.mkdirSync(path.dirname(scene));
+      fs.mkdirSync(sounds, { recursive: true });
+      fs.mkdirSync(path.join(d, "edit"));
+      fs.writeFileSync(scene, "original");
+      fs.writeFileSync(path.join(sounds, "01.wav"), "original sound");
+      fs.writeFileSync(path.join(d, "narration.txt"), "A clock ticks.");
+      writeJSON(path.join(d, "words.json"), [{ word: "Clock", start: 0, end: 1 }]);
+      saveSettings({ defaultAgent: run.agent, agents, elevenKey: "stub" });
+      sub.mock.method(globalThis, "fetch", async (url: string) => {
+        if (url.endsWith("/subscription")) return Response.json({ character_count: 10 });
+        stopJob(id);
+        throw new Error("Request cancelled");
+      });
+      const body = { text: "Repaint the clock: " + scenario };
+      const job = startStep(id, "chat", (log, step) =>
+        chatJob({
+          id,
+          p,
+          body,
+          base: "http://example.invalid",
+          run,
+          images: [],
+          t: 0,
+          step,
+          log(line) {
+            // Fail after replace has saved the new record and removed the old file.
+            if (scenario === "late error" && line.endsWith("sound effects in")) throw new Error("Log unavailable");
+            log(line);
+          },
+        }),
+      );
+      for (let i = 0; i < 500 && job.status === "running"; i++) await new Promise((r) => setTimeout(r, 20));
+      const reply = JSON.parse(fs.readFileSync(path.join(d, "chat.json"), "utf8")).at(-1);
+      assert.equal(reply.role, run.agent);
+      if (scenario.startsWith("stop")) {
+        assert.deepEqual([job.status, job.stopped], ["error", true]);
+        assert.equal(reply.text, "ok");
+        assert.equal(fs.readFileSync(scene, "utf8"), "original");
+      } else {
+        assert.equal(job.status, "done", job.error);
+        assert.equal(fs.readFileSync(scene, "utf8"), "repainted");
+        assert.equal(
+          fs.readFileSync(path.join(d, "versions", String(reply.version), "shotplan.js"), "utf8"),
+          "repainted",
+        );
+        assert.match(
+          reply.text,
+          scenario === "no match" ? /^ok\nNo matching sound effects/ : /^ok\nSound effects failed: Log unavailable/,
+        );
+      }
+      assert.deepEqual(getProject(id)?.sfx, sfx);
+      assert.deepEqual(fs.readdirSync(sounds), ["01.wav"]);
+      assert.equal(fs.readFileSync(path.join(sounds, "01.wav"), "utf8"), "original sound");
+    });
+  }
+});
+
+test("a failed pace report keeps the completed voice timing", async () => {
+  const { voiceJob } = await import("../src/lib/projects/projectJobs");
+  const { startStep } = await import("../src/lib/projects/steps");
+  const id = "voice-report",
+    d = dir(id);
+  const p = { id, created: "", title: "Clock", topic: "Clock", seconds: 10, style: "" };
+  saveProject(p);
+  saveSettings({});
+  fs.mkdirSync(path.join(d, "story_panel"));
+  fs.writeFileSync(path.join(d, "story_panel/script.json"), "{}");
+  fs.writeFileSync(path.join(d, "scenario"), "missing-list");
+  fs.writeFileSync(path.join(d, "narration.txt"), "A clock ticks.");
+  const job = startStep(id, "voice", (log, step) => voiceJob({ id, p, body: {}, base: "", log, step }));
+  for (let i = 0; i < 500 && job.status === "running"; i++) await new Promise((r) => setTimeout(r, 20));
+  assert.equal(job.status, "done", job.error);
+  assert.equal(getProject(id)?.stage, "voice");
+  assert.ok(fs.existsSync(path.join(d, "words.json")));
+  assert.match(job.log.join("\n"), /English word list/);
 });
 
 test("card poster requests cannot write into a project during an agent turn", async (t) => {

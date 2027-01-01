@@ -169,6 +169,9 @@ test("directed effects, offline music and undo use only app-owned audio in memor
     files.delete(file);
   });
   t.mock.method(fs, "mkdirSync", noop);
+  t.mock.method(fs, "realpathSync", (file: string) => file);
+  t.mock.method(fs, "mkdtempSync", () => "backup");
+  t.mock.method(fs, "lstatSync", () => undefined);
   t.mock.method(fs, "existsSync", (file: string) => files.has(file) || file === dir("unit"));
   t.mock.method(fs, "readdirSync", () => []);
   saveProject({ id: "unit" } as Project);

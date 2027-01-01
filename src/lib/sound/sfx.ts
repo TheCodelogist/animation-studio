@@ -1,7 +1,8 @@
 // Directed scenes supply their own cues. For older scenes the agent infers them. Sounds are found free on
 // Openverse, synthesised locally or generated with ElevenLabs (uses credit).
 // Stored on the project: sfx = [{ id, t, name, file, source, credit, volume }], files in audio/sfx/.
-import { stopSignal } from "../core/stop";
+import { checkStopped, stopSignal } from "../core/stop";
+import { RECORD, withRollback } from "../projects/steps";
 import fs from "node:fs";
 import path from "node:path";
 import { defaultAgentName, dir, getProject, getSettings, run, saveProject } from "../core/server";
@@ -344,9 +345,9 @@ export async function makeSfx(
   eventIds?: unknown,
   options?: { cuesOnly: boolean },
 ) {
-  const d = dir(id),
-    p = getProject(id)!;
-  const { audio, map, duration } = sceneTiming(id);
+  const p = getProject(id)!;
+  const timing = sceneTiming(id);
+  const { audio, map, duration } = timing;
   if (!audio && options?.cuesOnly) throw new NoMatchingEffects("No scene sound cues.");
   const previous = p.sfx ?? [];
   if (audio) validateCues(audio);
@@ -373,10 +374,26 @@ export async function makeSfx(
   }
   log(`${effects.length} effects planned: ${effects.map((e) => `${e.t.toFixed(1)}s ${e.name}`).join(", ")}`);
 
+  // A replacement can fail after saving the new list or deleting old files.
+  return withRollback(id, [RECORD, "audio/sfx"], () =>
+    writeEffects(id, source, log, step, add, effects, previous, timing),
+  );
+}
+
+async function writeEffects(
+  id: string,
+  source: SfxSource,
+  log: (s: string) => void,
+  step: (s: string) => void,
+  add: boolean,
+  effects: Effect[],
+  previous: Sfx[],
+  { audio, map }: ReturnType<typeof sceneTiming>,
+) {
   const hasKey = source !== "procedural" && !!getSettings().elevenKey;
   const local = effects.map((e) => effectFor(e.name) ?? e.queries.slice(0, 3).map(effectFor).find(Boolean));
   const search = effects.filter((_, i) => source === "free" && (hasKey || !local[i]));
-  const got = await freeRecordings(d, search, !!audio, log, step);
+  const got = await freeRecordings(dir(id), search, !!audio, log, step);
 
   const out: Sfx[] = [],
     sd = sfxDir(id);
@@ -482,6 +499,7 @@ export async function makeSfx(
       log(`skipped ${e.name}: ${(x as Error).message}`);
     }
   }
+  checkStopped();
   if (!out.length) throw new NoMatchingEffects("No sound effect could be added.");
   const q = getProject(id)!;
   delete q.effectsCleared;
