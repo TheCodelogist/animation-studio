@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Problems and answers
+    url: https://thecodelogist.github.io/animation-studio/guide/help
+    about: Find answers to common questions in the guide.
+  - name: Report a security problem privately
+    url: https://github.com/TheCodelogist/animation-studio/security/advisories/new
+    about: Tell the maintainers in private about a security problem.

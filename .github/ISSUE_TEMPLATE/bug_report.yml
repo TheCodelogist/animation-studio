@@ -1,0 +1,116 @@
+name: Report a bug
+description: Tell us what went wrong and how to repeat it.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        [Search existing issues](https://github.com/TheCodelogist/animation-studio/issues?q=is%3Aissue) first. Report one problem per issue.
+        For security problems, follow [SECURITY.md](https://github.com/TheCodelogist/animation-studio/blob/main/.github/SECURITY.md) instead.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What went wrong, and what did you expect?
+      description: Copy the exact error from the screen or attach a screenshot. Hide any private details.
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where did it happen?
+      description: Pick the step or page you were on when the problem started.
+      options:
+        - Install or start
+        - Script
+        - Voice
+        - Scenes
+        - Music and sound effects
+        - Captions, camera or timeline
+        - Render 1080p
+        - Render 4K
+        - Project files (ZIP)
+        - Styles and Samples
+        - Settings
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: How can we repeat it?
+      description: List what you clicked or typed, in order. If you used a sample, include its name.
+      placeholder: |
+        1. Open …
+        2. Choose …
+        3. Click …
+    validations:
+      required: true
+  - type: dropdown
+    id: sample
+    attributes:
+      label: Does it also happen with a ready-made sample?
+      description: Open Samples and try the same steps. A sample is the same on every computer, so we can repeat it at once.
+      options:
+        - "Yes"
+        - No, only with my animation
+        - Not tried
+    validations:
+      required: true
+  - type: textarea
+    id: log
+    attributes:
+      label: Last lines of the log
+      description: |
+        Open the animation. On the left, click **Files**, expand **Project** and click **jobs.log**.
+        It lists job steps, messages and errors. If the preview is cut short, click **Open in new tab**.
+        Paste the last few lines from `projects/<name>/jobs.log` or the text in the window that opened when you started the app.
+
+        Remove names, paths or text you do not want to publish. **Never paste an API key.**
+      render: shell
+  - type: dropdown
+    id: system
+    attributes:
+      label: Which operating system do you use?
+      description: Choose the system on the computer running Animation Studio.
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: computer
+    attributes:
+      label: System version and processor
+      description: |
+        Windows or Linux — look in **Settings → System → About**.
+        On a Mac, open **Apple menu → About This Mac** and look for the macOS version and chip or processor.
+  - type: input
+    id: versions
+    attributes:
+      label: Node.js and Animation Studio versions
+      description: |
+        Run `node -v` in Terminal or Command Prompt.
+        In the app folder (even from a ZIP), open `package.json` in a text editor and copy the number next to `"version"` near the top.
+  - type: dropdown
+    id: agent
+    attributes:
+      label: Which agent was involved?
+      description: Check the agent in Settings or the one you chose in the editor chat.
+      options:
+        - Claude Code
+        - Codex
+        - Gemini
+        - No agent involved
+    validations:
+      required: true
+  - type: input
+    id: model
+    attributes:
+      label: Which model did you use?
+      description: Check Script model or Animation model in Settings. For a chat message, check the model in the chat.
+  - type: textarea
+    id: extra
+    attributes:
+      label: Anything else?
+      description: Add any other clues, like a change that made the problem go away.

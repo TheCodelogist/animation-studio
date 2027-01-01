@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping. Small pull requests with one purpose are the easiest to review. If you are planning something bigger, please open an issue first so we can talk about it.
+Thank you for helping. Small pull requests with one purpose are the easiest to review. If you are planning something bigger, please [report the bug](https://github.com/TheCodelogist/animation-studio/issues/new?template=bug_report.yml) or [request the feature](https://github.com/TheCodelogist/animation-studio/issues/new?template=feature_request.yml) first so we can talk about it.
 
 1. Read the [contributor agreement](CLA.md). It assigns the rights to your contribution to the project owner, and you agree to it by ticking the box in the pull request.
 2. Set up the project as described in the [README](../README.md) and start it with `npm run dev`.

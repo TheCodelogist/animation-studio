@@ -1,0 +1,16 @@
+name: Request a feature
+description: Tell us what you would like to do in Animation Studio.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: goal
+    attributes:
+      label: What do you want to make or do, and what stops you?
+      description: Give an example and tell us where you get stuck.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How could it work?
+      description: If you have an idea, describe what you would click and what would happen.

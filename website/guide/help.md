@@ -66,4 +66,4 @@ Editing by hand, the offline sounds and rendering do. The agent and the narrator
 
 ## Still stuck?
 
-Open an [issue](https://github.com/TheCodelogist/animation-studio/issues) and say which system you use, what you did and what the window of the app shows. Please remove keys and private paths first.
+[Report a bug](https://github.com/TheCodelogist/animation-studio/issues/new?template=bug_report.yml). Please remove keys and private paths first.

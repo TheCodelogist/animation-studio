@@ -147,6 +147,8 @@ npm run dev
 
 ## Support
 
+[Report a bug](https://github.com/TheCodelogist/animation-studio/issues/new?template=bug_report.yml) or [request a feature](https://github.com/TheCodelogist/animation-studio/issues/new?template=feature_request.yml).
+
 Animation Studio is free. If it saved you time, you can [buy me a coffee](https://buymeacoffee.com/thecodelogist). A star helps too.
 
 ## Licence
