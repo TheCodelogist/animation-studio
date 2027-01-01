@@ -98,12 +98,9 @@ export function Stage({
               { method: "PUT", body: JSON.stringify({ captions: c }) },
               true,
             );
-            if (result.error) {
-              onError("Could not save captions.");
-              await load();
-              return;
-            }
-            reloadScene();
+            await load();
+            if (result.error) onError("Could not save captions.");
+            else reloadScene();
           }}
         />
         <button

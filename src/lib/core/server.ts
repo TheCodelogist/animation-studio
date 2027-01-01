@@ -43,7 +43,7 @@ export type Project = {
   method?: string;
   captions?: CaptionStyle;
   music?: import("../sound/music").Music;
-  stale?: { voice?: boolean; scene?: boolean; effects?: boolean; video?: boolean };
+  stale?: { voice?: boolean; scene?: boolean; effects?: boolean; video?: boolean; video4k?: boolean };
   cinematic?: boolean;
   effectsCleared?: boolean;
   sfxDeleted?: string[]; // movement ids muted by deleting their clips
@@ -61,6 +61,7 @@ export type Project = {
 };
 export type Job = {
   agent?: Agent;
+  quality?: "1080p" | "4k";
   kind: string;
   status: "running" | "done" | "error";
   step: string;

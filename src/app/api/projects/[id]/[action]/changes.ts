@@ -40,6 +40,7 @@ const narration: Change = (_p, id, b) => {
 };
 
 const project: Change = (p, _id, b) => {
+  const captions = p.captions;
   if (["look", "style", "manual", "baseVideo"].some((key) => key in b)) {
     Object.assign(p, resolveLook(p, submittedLook(b)));
     applyLookCaptions(p);
@@ -54,10 +55,8 @@ const project: Change = (p, _id, b) => {
       story: typeof b.editNotes === "string" ? b.remixSuggestions?.story === true : p.remixSuggestions?.story,
     };
   }
-  if (b.captions !== undefined) {
-    editProjectCaptions(p, b.captions);
-    p.stale = { ...p.stale, video: true };
-  }
+  if (b.captions !== undefined) editProjectCaptions(p, b.captions);
+  if (JSON.stringify(captions) !== JSON.stringify(p.captions)) p.stale = { ...p.stale, video: true, video4k: true };
   saveProject(p);
   return Response.json(p);
 };

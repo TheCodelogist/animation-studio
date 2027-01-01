@@ -207,7 +207,7 @@ export async function improveScene(p: Project, base: string, round: number, log:
       `Visual improvement pass ${round} for this scene. ${guide}` +
       `Watch it like a critical viewer seeing it on a phone for the first time. Go through the stills one by one and list everything that catches the eye as wrong, ugly or confusing: ` +
       `objects clipping into each other or floating, broken or stretched shapes, z-fighting or flicker, a camera inside or behind something, the subject too small, cut off or hidden, ` +
-      `text that is cut off, overlapping, too small to read, overlapping the captions or outside the safe area (top 14 %, bottom 35 %, left 6 %, right 11 %), ` +
+      `text that is cut off, overlapping, too small to read, overlapping the captions${p.format === "long" ? "" : " or outside the safe area (top 14 %, bottom 35 %, left 6 %, right 11 %)"}, ` +
       `a shot that does not show what its sentence says, an empty or plain frame, a generic block where a real object belongs, colours or light that drift from the style, anything that looks cheap or unfinished. ` +
       `Fix them, worst first (read narration.txt, SCRIPT.md and FACTS.md for what each shot must show). Where a frame is empty or vague, add real, topic-true detail (the actual parts, the real place, a clear diagram from FACTS.md), never unrelated decoration or invented facts. ` +
       `${round > 1 ? "The previous round's changes are in these stills: check they look right and fix what they broke. " : ""}` +

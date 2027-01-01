@@ -4,7 +4,7 @@
 import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
-import { createHash } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 import { ffmpegPath } from "../core/ffmpeg";
 import { dir, frameOf, getProject, readJSON, run, writeJSON } from "../core/server";
 import { applySavedCamera, launch, sealed } from "./sceneBrowser";
@@ -89,11 +89,12 @@ export async function render(
   const mix = audio ? audioMix(audio, n / 30) : { inputs: [], filter: null, map: null };
   const output = clean ? path.join(clean.layers, "video_clean.mp4") : path.join(d, "out", Q.file);
   const credit = musicCredit(audio?.music?.credit);
-  const args = [
+  const inputs = [
     "-y",
     ...(finished ? ["-i", video] : ["-framerate", "30", "-i", path.join(fd, "f%05d.jpg")]),
-    ...mix.inputs,
-    ...(mix.filter ? ["-filter_complex", mix.filter] : []),
+    ...mix.inputs.map((arg) => (path.isAbsolute(arg) ? path.relative(d, arg) : arg)),
+  ];
+  const r = await runMix(ff, d, inputs, mix.filter, [
     "-map",
     "0:v",
     ...(mix.map ? ["-map", mix.map] : []),
@@ -108,8 +109,7 @@ export async function render(
     "-movflags",
     "+faststart",
     output,
-  ];
-  const r = await run(ff, args, d);
+  ]);
   if (r.code) throw new Error("ffmpeg failed:\n" + r.out.slice(-1500));
   if (clean) return;
   fs.renameSync(output, video);
@@ -202,6 +202,22 @@ async function drawFrames(
     return n;
   } finally {
     await b.close();
+  }
+}
+
+// Per-sentence volume and effect filters can exceed the Windows command line.
+export async function runMix(ff: string, cwd: string, inputs: string[], filter: string | null, outputs: string[]) {
+  if (!filter) return run(ff, [...inputs, ...outputs], cwd);
+  const graph = path.join(os.tmpdir(), `mix-${randomUUID()}.ffgraph`);
+  try {
+    fs.writeFileSync(graph, filter);
+    const mix = (flag: string) => run(ff, [...inputs, flag, graph, ...outputs], cwd);
+    const result = await mix("-/filter_complex");
+    return result.code && result.out.includes("Unrecognized option '/filter_complex'")
+      ? await mix("-filter_complex_script")
+      : result;
+  } finally {
+    fs.rmSync(graph, { force: true });
   }
 }
 

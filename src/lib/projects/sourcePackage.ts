@@ -13,7 +13,6 @@ import {
   dir,
   frameOf,
   readJSON,
-  run,
   runPy,
   writeJSON,
   type Project,
@@ -23,7 +22,7 @@ import { ensurePeople } from "../scene/people";
 import { sceneTiming } from "../scene/sceneVersions";
 import { audioMix } from "../sound/music";
 import { ffmpegPath } from "../core/ffmpeg";
-import { render, renderAudio } from "../scene/render";
+import { render, renderAudio, runMix } from "../scene/render";
 import { allowedSource, moduleGraph, subtitles, type Chunk } from "./sourceFiles";
 import { guide, player } from "./sourcePlayer";
 import type { Word } from "../sound/voice";
@@ -198,11 +197,7 @@ async function writeAudio(id: string, folder: string, frames: number) {
       if (lane === "sfx" ? tracks.sfx.length : tracks[lane])
         outputs.push("-map", `[${lane}]`, "-c:a", "pcm_s24le", `../layers/${lane}.wav`);
     }
-    const r = await run(
-      ff,
-      ["-v", "error", ...mix.inputs, "-filter_complex", mix.filter, ...outputs],
-      path.join(folder, "source"),
-    );
+    const r = await runMix(ff, path.join(folder, "source"), ["-v", "error", ...mix.inputs], mix.filter, outputs);
     if (r.code) throw new Error("Audio export failed. " + r.out.slice(-500));
   }
   fs.writeFileSync(path.join(folder, "player/index.html"), player(!!mix.filter));

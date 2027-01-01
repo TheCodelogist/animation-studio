@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { dir, getJob, listProjects, readJSON, type Project } from "@/lib/core/server";
+import { videoState } from "@/lib/projects/steps";
 import { recordTime } from "@/lib/projects/projectStore";
 import { getVersions, hasScene } from "@/lib/scene/sceneVersions";
 import { createProject } from "@/lib/projects/createProject";
@@ -25,8 +26,7 @@ const card = (p: Project) => {
     lines: narration.split("\n").filter((l) => l.trim()).length,
     duration: words.at(-1)?.end ?? 0,
     updated: new Date(updated).toISOString(),
-    video: has("output.mp4"),
-    video4k: has("output-4k.mp4"),
+    ...videoState(p),
     scene: hasScene(p.id),
     sourceVersion: getVersions(p.id).current,
     running: job?.status === "running" ? job.step || "Working" : null,

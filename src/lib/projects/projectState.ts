@@ -1,11 +1,11 @@
 // Everything the editor and the creation flow show for one video, read together.
-import { stepState } from "./steps";
+import { stepState, videoFiles } from "./steps";
 import { chatDefaults } from "../agents/chat";
 import fs from "node:fs";
 import path from "node:path";
 import { dir, getSettings, getJob, readJSON, type Project } from "../core/server";
 import { voiceLane } from "../sound/voice";
-import { hasScene, getVersions } from "../scene/sceneVersions";
+import { hasScene, sceneTiming } from "../scene/sceneVersions";
 import { listRefs } from "./refs";
 import { sfxOf } from "../sound/sfx";
 import { ensureMeasured, gains, levelsOf } from "../sound/mix";
@@ -54,7 +54,7 @@ export async function projectState(p: Project, id: string) {
     sfx: sfxOf(id).filter((x) => fs.existsSync(path.join(d, "audio", "sfx", x.file))),
     levels: levelsOf(id),
     gains: gains(id),
-    versions: getVersions(id),
+    versions: sceneTiming(id).versions,
     refs: listRefs(d),
     camera: readJSON(path.join(d, "edit", "camera.json"), { shots: [] }),
     chatDefaults: chatDefaults(getSettings()),
@@ -77,8 +77,7 @@ export async function projectState(p: Project, id: string) {
       script: fs.existsSync(path.join(d, "narration.txt")),
       voice: fs.existsSync(path.join(d, "audio", "voice.wav")),
       scene: hasScene(id),
-      video: fs.existsSync(path.join(d, "output.mp4")),
-      video4k: fs.existsSync(path.join(d, "output-4k.mp4")),
+      ...videoFiles(p),
       music: !!musicPath(id),
       // the text was edited after the voice was made: the voice (and the scene timing) is out of date
       voiceStale: state.voiceStale,

@@ -25,7 +25,7 @@ export function useJobDialog(job: EditorState["job"] | undefined) {
     shownFor.current = job.started;
     open(kindOf(job.kind), true);
   }, [job, kind]);
-  return { kind, following, quality, open, close };
+  return { kind, following, quality: following && job?.quality ? job.quality : quality, open, close };
 }
 
 /** the API action of a step and its request body */

@@ -166,11 +166,6 @@ export function EditorSteps({
               Wait for the current job to finish. Progress appears below.
             </p>
           )}
-          {s.project.stale?.video && (s.has.video || s.has.video4k) && (
-            <p className="p-3 text-xs text-attention">
-              The saved video may be out of date. Render again before sharing.
-            </p>
-          )}
           {step(
             1,
             "Script",

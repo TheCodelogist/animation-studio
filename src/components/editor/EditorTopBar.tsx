@@ -15,9 +15,19 @@ import {
 } from "lucide-react";
 import { ThemeToggle } from "@/components/ui/ThemeToggle";
 import { type JobKind, type Quality } from "@/components/editor/jobInfo";
+import { freshVideos, videoFile } from "@/lib/projects/createFlow";
 import { remixHref } from "@/lib/styles/look";
 import { SaveStyleDialog } from "@/components/styles/SaveStyleDialog";
 import type { EditorState } from "@/components/editor/editorState";
+
+function qualities(has: EditorState["has"]) {
+  const list = [
+    ["1080p", "1080p", "Full HD", "output.mp4", has.video, has.videoStale],
+    ["4k", "4K", "Ultra HD, a bigger file", "output-4k.mp4", has.video4k, has.video4kStale],
+  ] as const;
+  const first = videoFile(has) ?? (has.video4kNewer ? "output-4k.mp4" : "output.mp4");
+  return first === "output-4k.mp4" ? [list[1], list[0]] : list;
+}
 
 /** what to download: the video (a size that is not there yet opens Render with it chosen) or the project files as a ZIP */
 function DownloadMenu({
@@ -58,12 +68,7 @@ function DownloadMenu({
       </button>
       {open && (
         <div className="absolute right-0 top-full z-30 mt-1 w-56 rounded-lg border border-border bg-background p-1 text-xs shadow-lg">
-          {(
-            [
-              ["1080p", "1080p", "Full HD", "output.mp4", s.has.video],
-              ["4k", "4K", "Ultra HD, a bigger file", "output-4k.mp4", s.has.video4k],
-            ] as const
-          ).map(([q, name, about, file, ready]) =>
+          {qualities(s.has).map(([q, name, about, file, ready, stale]) =>
             ready ? (
               <a
                 key={q}
@@ -74,7 +79,9 @@ function DownloadMenu({
               >
                 <b className="text-sm">{name}</b>
                 <br />
-                <span className="text-muted-foreground">{about}</span>
+                <span className={stale ? "text-attention" : "text-muted-foreground"}>
+                  {stale ? "Out of date" : about}
+                </span>
               </a>
             ) : (
               <button
@@ -157,7 +164,7 @@ export function EditorTopBar({
   const [saving, setSaving] = useState(false); // the "Save as style" popup
   const v = s.versions.list.find((x) => x.n === version);
   return (
-    <div className="flex shrink-0 flex-wrap items-center gap-2 border-b border-border bg-recessed px-3 py-1.5">
+    <div className="flex shrink-0 flex-wrap items-center gap-2 border-b border-border bg-recessed px-3 py-1.5 xl:flex-nowrap">
       <a
         href={s.project.sample ? "/samples" : "/animations"}
         className="btn w-8 justify-center px-0"
@@ -245,11 +252,21 @@ export function EditorTopBar({
           )}
         </button>
       )}
-      {s.has.video && (
-        <a className="btn" href={`/files/p/${id}/output.mp4`} target="_blank">
-          <Video className="h-4 w-4" />
-          Open video
-        </a>
+      {qualities(s.has).map(
+        ([q, name, , file, ready, stale], i) =>
+          ready && (
+            <a
+              key={q}
+              className="btn shrink-0"
+              href={`/files/p/${id}/${file}`}
+              target="_blank"
+              title={`Open ${name}${stale ? " · Out of date" : ""}`}
+            >
+              {i === 0 && <Video className="h-4 w-4" />}
+              {i === 0 ? "Open video" : name}
+              {stale && <span className="text-attention">{i === 0 ? "Out of date" : "!"}</span>}
+            </a>
+          ),
       )}
       {(s.has.scene || s.has.video || s.has.video4k) && (
         <DownloadMenu
@@ -268,16 +285,9 @@ export function EditorTopBar({
             title: s.project.title,
             format: s.project.format === "long" ? "long" : "shorts",
             scene: s.has.scene,
-            video: s.has.video,
-            video4k: !!s.has.video4k,
+            ...freshVideos(s.has),
           }}
         />
-      )}
-      {s.has.video4k && (
-        <a className="btn" href={`/files/p/${id}/output-4k.mp4`} target="_blank" title="The 4K render">
-          <Video className="h-4 w-4" />
-          4K
-        </a>
       )}
       <button
         className="btn btn-primary"

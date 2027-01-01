@@ -1,4 +1,5 @@
 "use client";
+import { videoFile } from "@/lib/projects/createFlow";
 import { mmss } from "@/lib/browser/client";
 import { remixHref } from "@/lib/styles/look";
 // One project in the Animations grid / Continue creating strip.
@@ -34,13 +35,13 @@ export const ago = (iso: string) => {
 };
 function status(c: Card): [string, string] {
   if (c.running) return ["Working", "text-attention bg-attention/10 border-attention/30"];
-  if (c.video) return ["Exported", "text-ready bg-ready/10 border-ready/30"];
+  if (videoFile(c)) return ["Exported", "text-ready bg-ready/10 border-ready/30"];
   const m: Record<string, string> = {
     scene: "Scene ready",
     voice: "Voice ready",
     script: "Script ready",
     done: "Scene ready",
-  }; // done without output.mp4 = the video was cleaned up
+  };
   return [m[c.stage ?? ""] ?? "Draft", "text-muted-foreground bg-muted border-border"];
 }
 
@@ -60,7 +61,8 @@ export function ProjectCard({
   const [label, tone] = status(c);
   const [live, setLive] = useState(false),
     [poster, setPoster] = useState(true); // no render: a still, and the scene plays live on hover
-  const still = !c.video && c.scene;
+  const file = videoFile(c),
+    still = !file && c.scene;
   return (
     <article className="flex flex-col overflow-hidden rounded-xl border border-border bg-card transition hover:border-primary/50 hover:shadow-lg">
       <a
@@ -70,9 +72,9 @@ export function ProjectCard({
         className="group flex flex-1 flex-col"
       >
         <div className="relative aspect-video overflow-hidden bg-[repeating-linear-gradient(135deg,hsl(var(--recessed))_0_10px,hsl(var(--muted))_10px_20px)]">
-          {c.video ? (
+          {file ? (
             <video
-              src={`/files/p/${c.id}/output.mp4#t=1`}
+              src={`/files/p/${c.id}/${file}#t=1`}
               muted
               preload="metadata"
               playsInline
@@ -107,7 +109,7 @@ export function ProjectCard({
               {c.running ? c.running : "No preview yet"}
             </div>
           )}
-          {(c.video || (still && poster)) && (
+          {(file || (still && poster)) && (
             <span className="pointer-events-none absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 rounded-full bg-white/90 p-2.5 text-black opacity-90 group-hover:opacity-0">
               <Play className="h-4 w-4 fill-current" />
             </span>

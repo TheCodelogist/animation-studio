@@ -1,6 +1,6 @@
 // The long jobs of one video (voice, build, music, render, chat). The route checks the request, these do the work.
 import { checkStopped, isStopped } from "../core/stop";
-import { stepState, markChanged, withRollback, RECORD } from "./steps";
+import { stepState, videoFiles, markRendered, markChanged, withRollback, RECORD } from "./steps";
 import { type ChatEntry, type ChatRun } from "../agents/chat";
 import fs from "node:fs";
 import path from "node:path";
@@ -168,6 +168,7 @@ export async function musicJob({ id, p, body, log, step }: Job) {
 export async function renderJob({ id, p, body, base, log, step, cinematic }: Job & { cinematic?: boolean }) {
   if (cinematic !== undefined && cinematic !== (p.cinematic === true)) {
     p.cinematic = cinematic;
+    p.stale = { ...p.stale, video: true, video4k: true };
     saveProject(p);
   }
   // Quiet scenes and manually deleted cues stay quiet. Missing optional
@@ -186,6 +187,7 @@ export async function renderJob({ id, p, body, base, log, step, cinematic }: Job
     }
   }
   const quality = body.quality === "4k" ? "4k" : "1080p";
+  const before = videoFiles(p);
   try {
     await render(id, base, log, step, quality);
   } catch (e) {
@@ -194,6 +196,7 @@ export async function renderJob({ id, p, body, base, log, step, cinematic }: Job
   }
   const now = getProject(id) ?? p;
   now.stage = "done";
+  markRendered(now, quality, before);
   saveProject(now);
 }
 

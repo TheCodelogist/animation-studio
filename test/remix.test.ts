@@ -47,6 +47,50 @@ const source = (id: string) => {
   return dir(id);
 };
 
+test("new wide videos put captions near the bottom unless a position was chosen", async () => {
+  const { contract, roundBrief } = await import("../src/lib/scene/sceneBrief");
+  const make = async (body: object) => getProject((await (await createWith(body)).json()).id)!;
+  const wide = await make({ format: "long" });
+  assert.equal(wide.captions?.pos, "bottom");
+  assert.match(contract(wide, "build"), /baseline y 929/);
+  assert.match(roundBrief(wide, "review"), /baseline y 929/);
+  const top = await make({ format: "long", captions: { pos: "top" } });
+  assert.match(contract(top, "build"), /baseline y 216/);
+  const short = await make({ format: "shorts" });
+  assert.match(contract(short, "build"), /baseline y 1190/);
+  assert.match(contract({ ...short, format: "long" }, "build"), /baseline y 670/);
+});
+
+test("after an edit both downloads remain but only the rendered size is previewed", async () => {
+  const { markChanged, markRendered, videoFiles } = await import("../src/lib/projects/steps");
+  const { previewSource } = await import("../src/lib/projects/createFlow");
+  const { videoPreview } = await import("../src/lib/projects/videoPreview");
+  const id = "sizes",
+    folder = source(id);
+  fs.writeFileSync(join(folder, "output.mp4"), "old");
+  for (const quality of ["4k", "1080p"] as const) {
+    markChanged(id, "camera");
+    const p = getProject(id)!;
+    const before = videoFiles(p);
+    assert.equal(previewSource(videoPreview(p)), "live");
+    const file = quality === "4k" ? "output-4k.mp4" : "output.mp4";
+    fs.writeFileSync(join(folder, file), "new");
+    markRendered(p, quality, before);
+    saveProject(p);
+    markChanged(id, "render");
+    const { has } = await (await GET(request(), context(id, "state"))).json();
+    assert.ok(has.video && has.video4k);
+    assert.deepEqual([has.videoStale, has.video4kStale], [quality === "4k", quality === "1080p"]);
+    assert.equal(previewSource(has), file);
+    assert.equal(previewSource(videoPreview(getProject(id)!)), file);
+  }
+  markChanged(id, "camera");
+  fs.utimesSync(join(folder, "output.mp4"), 1, 1);
+  const bothStale = videoFiles(getProject(id)!);
+  assert.equal(bothStale.video4kNewer, true);
+  assert.equal(previewSource({ ...bothStale, scene: true }), "live");
+});
+
 test("Create to Review keeps the frozen scene when a different version becomes current", async () => {
   const folder = source("clock");
   const archive = join(folder, "versions/1");
@@ -207,6 +251,7 @@ test("selective Remix saves overrides and applies only enabled runtime captions"
   };
   const project = await (await createWith({ look })).json();
   assert.deepEqual(project.captions, captions);
+  assert.deepEqual((await (await createWith({ format: "long", look })).json()).captions, captions);
   const disabled = { ...look, inherit: { ...inherit, captions: false } };
   const save = (body: object) => PUT(request(body), context(project.id));
   const fonts = [

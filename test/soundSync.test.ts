@@ -6,6 +6,7 @@ import { execFileSync } from "node:child_process";
 import { peakSpeed } from "../kit/direction.js";
 import { validateReview } from "../src/lib/scene/directionChecks";
 import { audioMix, silenceFilter } from "../src/lib/sound/music";
+import { runMix } from "../src/lib/scene/render";
 import { ffmpegPath } from "../src/lib/core/ffmpeg";
 import { needsEffects, setSfx, sfxOf, type Sfx } from "../src/lib/sound/sfx";
 import {
@@ -152,6 +153,36 @@ test("a one-frame music pause inside a large decoder block reaches the exported 
   assert.equal(sample(50), 0);
   assert.ok(sample(85) > 0 && sample(85) < sample(25));
   assert.equal(sample(110), sample(25));
+});
+
+test("render and source mixes can exceed the Windows command line", async () => {
+  const spans = Array.from({ length: 700 }, (_, i) => ({ start: i * 4, end: i * 4 + 3, gain: 0.5 }));
+  for (const stems of [false, true]) {
+    const { filter } = audioMix({ voice: { path: "voice.wav", gain: 1, spans } }, 2800, stems);
+    assert.ok(filter && filter.length > 32767);
+    const inputs = ["-f", "lavfi", "-i", "anullsrc=d=0.01"];
+    if (!stems) inputs.push(...inputs);
+    const outputs = ["-map", "[aout]", ...(stems ? ["-map", "[voice]"] : []), "-t", "0.01", "-f", "null", "-"];
+    const r = await runMix(ffmpegPath(), process.cwd(), inputs, filter, outputs);
+    assert.equal(r.code, 0, r.out);
+  }
+});
+
+test("a sound in a cut sentence does not trigger another recording", (t) => {
+  const timing = { ...audio, cues: [audio.cues[1]] };
+  t.mock.method(fs, "readFileSync", (path: string) => {
+    if (path.endsWith("versions.json")) return JSON.stringify({ current: 1, list: [{ n: 1, audio: timing }] });
+    if (path.endsWith("timewarp.json"))
+      return JSON.stringify({
+        map: [
+          [0, 0],
+          [0.5, 0.5],
+          [0.501, 2],
+        ],
+      });
+    throw Error("No other files");
+  });
+  assert.equal(needsEffects("cut"), false);
 });
 
 test("regeneration respects moved clips, deletions and existing ids in add mode", () => {

@@ -94,11 +94,20 @@ export function styleBrief(p: Project, examples: string) {
     .join("\n");
 }
 
+function captionBrief(p: Project) {
+  const baseline = Math.round(frameOf(p).H * CAPTION_POS[p.captions?.pos ?? "lower"]);
+  if (p.format !== "long")
+    return `- Fill frame. Safe area for all text, labels, numbers and logos: x 65-960, y 270-1250. Avoid caption baseline y ${baseline}.\n`;
+  return p.captions?.on === false
+    ? ""
+    : `- Keep faces and labels clear of the centred caption line at baseline y ${baseline}.\n`;
+}
+
 export type Round = "review" | "fix" | "edit";
 export const contract = (p: Project, task: "build" | Round) =>
   `Only edit project scene files for animation. Protect scene/index.html and scene/words.js. App, kit and styles are read-only.
 - scene/shotplan.js exports plan. Deterministic time only, seeded randomness. Cover speech plus ~1 s at 30 fps, ${frameOf(p).W}x${frameOf(p).H}.
-${p.format === "long" ? "" : `- Fill frame. Safe area for all text, labels, numbers and logos: x 65-960, y 270-1250. Avoid caption baseline y ${Math.round(1920 * CAPTION_POS[p.captions?.pos ?? "lower"])}.\n`}- Give every sentence a literal visual on its word timing. narration.txt and words.json override SCRIPT.md. Use its beat sheet only for unchanged sentences and design the rest from the brief.` +
+${captionBrief(p)}- Give every sentence a literal visual on its word timing. narration.txt and words.json override SCRIPT.md. Use its beat sheet only for unchanged sentences and design the rest from the brief.` +
   (task === "edit"
     ? ""
     : `\n- Keep the facts, story structure and chosen style. ${task === "build" ? "Plan" : "Preserve"} each beat's movement, lighting, camera and sound cues together on the actual WORDS timings. The app makes the audio.`) +

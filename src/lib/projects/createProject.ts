@@ -1,6 +1,6 @@
 import fs from "node:fs";
 import path from "node:path";
-import { applyLookCaptions, dir, frameOf, saveProject, slug, type Project } from "@/lib/core/server";
+import { applyLookCaptions, captionStyle, dir, frameOf, saveProject, slug, type Project } from "@/lib/core/server";
 import { saveRefs } from "@/lib/projects/refs";
 import { submittedLook } from "@/lib/styles/look";
 import { resolveLook } from "@/lib/scene/sceneLook";
@@ -35,6 +35,7 @@ export function createProject(b: Record<string, unknown>) {
     created: new Date().toISOString(),
     stage: script ? "script" : "new",
   };
+  if (p.format === "long") p.captions = captionStyle(b.captions) ?? captionStyle({ pos: "bottom" });
   applyLookCaptions(p);
   saveRefs(dir(p.id), b.refs ?? []);
   fs.mkdirSync(dir(p.id), { recursive: true });

@@ -3,7 +3,7 @@ import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { dir, readJSON, writeJSON } from "../core/server";
-import { type SceneAudio, type TimeMap } from "../sound/soundSync";
+import { unseen, type SceneAudio, type TimeMap } from "../sound/soundSync";
 
 // everything the agent wrote in scene/, subfolders included (words.js and index.html belong to the app, not to a version)
 export const KEEP = new Set(["words.js", "index.html"]);
@@ -18,7 +18,9 @@ export function sceneTiming(id: string) {
   const v = getVersions(id);
   const version = v.list.find((x) => x.n === v.current);
   const map = readJSON<{ map?: TimeMap }>(path.join(dir(id), "edit", "timewarp.json"), {}).map ?? null;
-  return { audio: version?.audio, duration: version?.duration, map };
+  // Cut movements need no sound. Keep the saved cues for when the sentence returns.
+  if (map && version?.audio) version.audio.cues = version.audio.cues.filter((c) => !unseen(map, c.frame / 30));
+  return { versions: v, audio: version?.audio, duration: version?.duration, map };
 }
 // The logo module lives outside scene/. Keep one copy per distinct logo for Undo,
 // outside both the saved-style example and the staged generation inputs.

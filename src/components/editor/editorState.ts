@@ -11,7 +11,7 @@ export type EditorState = {
   hasKey: boolean;
   project: LookProject & {
     sample?: boolean;
-    stale?: { scene?: boolean; effects?: boolean; video?: boolean };
+    stale?: { scene?: boolean; effects?: boolean };
     cinematic?: boolean;
     cinematicAllowed?: boolean;
     sfxDeleted?: string[];
@@ -29,6 +29,7 @@ export type EditorState = {
   };
   job: {
     agent?: ChatDefaults["defaultAgent"];
+    quality?: "1080p" | "4k";
     kind: string;
     status: string;
     step: string;
@@ -56,6 +57,9 @@ export type EditorState = {
     scene: boolean;
     video: boolean;
     video4k?: boolean;
+    video4kNewer?: boolean;
+    videoStale?: boolean;
+    video4kStale?: boolean;
     voiceStale?: boolean;
     music?: boolean;
   };

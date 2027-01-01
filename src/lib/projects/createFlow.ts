@@ -74,10 +74,20 @@ export function mergeBrief(
   return next;
 }
 
-export function previewSource({ video, video4k, scene }: { video: boolean; video4k?: boolean; scene: boolean }) {
+type VideoFiles = { video: boolean; video4k?: boolean; videoStale?: boolean; video4kStale?: boolean };
+
+export function freshVideos(has: VideoFiles) {
+  return { video: has.video && !has.videoStale, video4k: !!has.video4k && !has.video4kStale };
+}
+
+export function videoFile(has: VideoFiles) {
+  const { video, video4k } = freshVideos(has);
   if (video) return "output.mp4";
   if (video4k) return "output-4k.mp4";
-  return scene ? "live" : "none";
+}
+
+export function previewSource(has: VideoFiles & { scene: boolean }) {
+  return videoFile(has) ?? (has.scene ? "live" : "none");
 }
 
 // A manually edited direction follows the user. An untouched suggestion

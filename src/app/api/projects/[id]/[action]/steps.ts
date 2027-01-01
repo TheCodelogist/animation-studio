@@ -135,9 +135,9 @@ export const steps: Record<string, Step> = {
   },
   render: ({ id, p, body, base }) => {
     const cinematic = body.cinematic === undefined ? undefined : submittedCinematic(p, body.cinematic);
-    return Response.json(
-      startStep(id, "render", (log, step) => renderJob({ id, p, body, base, log, step, cinematic })),
-    );
+    const job = startStep(id, "render", (log, step) => renderJob({ id, p, body, base, log, step, cinematic }));
+    job.quality = body.quality === "4k" ? "4k" : "1080p";
+    return Response.json(job);
   },
   chat: ({ id, p, body, base }) => {
     if (typeof body?.text !== "string" || !body.text.trim()) return err("Message is empty.");

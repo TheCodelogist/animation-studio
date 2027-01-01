@@ -158,6 +158,7 @@ export function useEdits({
       return false;
     }
     setSaved(JSON.stringify(cur.shots));
+    await load();
     return true;
   };
   // camera edits save themselves, shortly after the last change (a drag sends many changes)

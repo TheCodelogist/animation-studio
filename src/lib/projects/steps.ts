@@ -5,6 +5,7 @@ import os from "node:os";
 import { dir, getProject, readJSON, saveProject, startJob, type Project } from "../core/server";
 import { putRecord, recordOf } from "./projectStore";
 import { hasScene, sceneTiming } from "../scene/sceneVersions";
+import { freshVideos } from "./createFlow";
 import { pendingCues } from "../sound/soundSync";
 
 export function stepState(p: Project) {
@@ -93,10 +94,39 @@ export async function withRollback<T>(id: string, names: string[], work: () => P
   }
 }
 
+export function videoFiles(p: Project) {
+  const hd = fs.statSync(path.join(dir(p.id), "output.mp4"), { throwIfNoEntry: false }),
+    k4 = fs.statSync(path.join(dir(p.id), "output-4k.mp4"), { throwIfNoEntry: false }),
+    video4kNewer = !!k4 && (!hd || k4.mtimeMs > hd.mtimeMs);
+  // Older projects had one mark. Only the last render is known to be current.
+  let stale = !!p.stale?.video,
+    stale4k = p.stale?.video4k ?? stale;
+  if (p.stale?.video4k === undefined && !stale && hd && k4) {
+    stale = video4kNewer;
+    stale4k = !stale;
+  }
+  return {
+    video: !!hd,
+    video4k: !!k4,
+    video4kNewer,
+    videoStale: !!hd && stale,
+    video4kStale: !!k4 && stale4k,
+  };
+}
+
+export const videoState = (p: Project) => freshVideos(videoFiles(p));
+
+export function markRendered(p: Project, quality: "1080p" | "4k", before = videoFiles(p)) {
+  const stale = (p.stale ??= {});
+  stale.video4k ??= !!stale.video || before.video4kStale;
+  if (before.videoStale) stale.video = true;
+  stale[quality === "4k" ? "video4k" : "video"] = false;
+}
+
 export function markChanged(id: string, action: string) {
   const p = getProject(id)!;
   const stale = (p.stale ??= {});
-  stale.video = action !== "render";
+  if (action !== "render") stale.video = stale.video4k = true;
   if (action === "narration" || action === "script") {
     stale.voice = true;
     stale.scene = hasScene(id);
