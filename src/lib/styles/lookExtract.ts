@@ -594,7 +594,10 @@ export function extractLook(options: Options): LookProfile {
     return structuredClone(hit.profile);
   const dependencies: Dependency[] = [];
   const profile = analyse(options, dependencies);
-  if (cache.size >= 48) cache.delete(cache.keys().next().value);
+  if (cache.size >= 48) {
+    const oldest = cache.keys().next();
+    if (!oldest.done) cache.delete(oldest.value);
+  }
   cache.set(key, { dependencies, profile: structuredClone(profile) });
   return profile;
 }

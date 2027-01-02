@@ -93,6 +93,10 @@ export function layoutNarration(text, { start = 0, wps = 3, fps = 30, maxWords =
 // result.frames = video length that ends `tail` seconds after the last word (0.05-0.3 s; default 0.3 = 9 frames, so the payoff on the last word is SEEN and its hit rings out) - use it as plan.frames.
 // A chunk that would last under minFrames joins the next one (up to 3 words).
 //   chunks: ['You see,', 'he waved', 'at a', ...] = your own grouping of the same words (to raise the swap rate or rescue a stranded "a")
+/**
+ * @param {{word: string, start: number, end: number}[]} words
+ * @param {{fps?: number, maxWords?: number, maxChars?: number, minFrames?: number, tail?: number, frames?: number, chunks?: string[]}} [options]
+ */
 export function captionsFromWords(words, { fps = 30, maxWords = 2, maxChars = 9, minFrames = 3, tail = 0.3, frames, chunks: own } = {}) {
   const on = (w) => Math.round(w.start * fps), text = (c) => c.map((w) => w.word).join(' ');
   let chunks = [], cur = [], k = 0;

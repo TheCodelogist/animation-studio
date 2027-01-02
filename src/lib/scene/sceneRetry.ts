@@ -81,7 +81,10 @@ export function sceneRetry(project: string, brief: string, examples: string, sty
       const current = key();
       pending.delete(project);
       if (!current) return;
-      if (pending.size >= 64) pending.delete(pending.keys().next().value);
+      if (pending.size >= 64) {
+        const oldest = pending.keys().next();
+        if (!oldest.done) pending.delete(oldest.value);
+      }
       pending.set(project, { key: current, round, changed, skipped: [...skipped] });
     },
     clear() {
